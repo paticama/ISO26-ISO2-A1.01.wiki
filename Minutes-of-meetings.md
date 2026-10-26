@@ -1,6 +1,6 @@
 # 📅 Minutes of Meetings
 
-This section contains the formal minutes (*actas de reunión*) for all collaborative sessions conducted by team **ISO26-ISO2-A1.01** for the SESCAM Radiodiagnostics and Medical Imaging project.
+This section contains the formal minutes for all collaborative sessions conducted by team **ISO26-ISO2-A1.01** for the SESCAM Radiodiagnostics and Medical Imaging project.
 
 ---
 
