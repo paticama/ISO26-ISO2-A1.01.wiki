@@ -9,7 +9,8 @@ This section contains the formal minutes (*actas de reunión*) for all collabora
 | # | Title / Focus | Date | Time | Location | Status |
 | :-: | :--- | :-: | :-: | :-: | :-: |
 | [**1**](#-meeting-1-introductory--project-kick-off) | **Introductory & Project Kick-off** | 13/10/2026 | 18:30 – 19:50 | DAI Meeting Room | ✅ Closed |
-| **2** | *Iterations Outline & Development Plan* | 21/10/2026 | 11:30 – 13:00 | Teams / In-Person | ⏳ Scheduled |
+| [**2**](#-meeting-2-iterations-outline-and-development-plan) | **Iterations Outline & Development Plan** | 21/10/2026 | 11:30 – 12:50 | DAI Meeting Room | ✅ Closed |
+| **3** | *Review of Decisions, POM Delegation & Iterations* | 28/10/2026 | 13:00 – 14:30 | DAI Meeting Room | ⏳ Scheduled |
 
 ---
 
@@ -47,11 +48,11 @@ This section contains the formal minutes (*actas de reunión*) for all collabora
 ---
 
 ### ⚖️ Ratified Decisions
-* **AI Tooling:** Selected **Google Gemini with Antigravity** as the primary AI agent framework for assisted development and spec-driven workflows.
-* **Core IDE:** **Visual Studio Code** chosen as the primary integrated development environment.
-* **Programming Language:** **Java** for core system development, adhering to course requirements and Maven modularization.
+* **AI Tooling:** Selected Google Gemini with Antigravity as the initial framework.
+* **Core IDE:** Visual Studio Code chosen as the primary development environment.
+* **Programming Language:** Java for core system development, adhering to course requirements and Maven modularization.
 * **Effort & Time Tracking:** All members agreed to record all individual hours dedicated to the project for accurate RADIT effort accounting.
-* **Recurring Meeting Cadence:** Fixed weekly coordination meetings established for **Wednesdays from 11:30 to 13:00**, starting October 21, 2026.
+* **Recurring Meeting Cadence:** Fixed weekly coordination meetings established for Wednesdays at DAI.
 * **Subsystem Specialization:** Antonio will lead the mobile client application module once the project reaches that architectural phase.
 * **Repository Architecture:** The architectural baseline and technological decisions will be tracked in `DECISIONS.md` on the `develop` branch.
 
@@ -62,8 +63,7 @@ This section contains the formal minutes (*actas de reunión*) for all collabora
 
 ---
 
-### 🚀 Action Items & Commitments (Due by Next Meeting: 21/10/2026)
-
+### 🚀 Action Items & Commitments (Due by 21/10/2026)
 | # | Task / Deliverable | Assignee(s) | Deadline |
 | :-: | :--- | :--- | :---: |
 | 1 | Define Patient user features and draft functional requirements | Alba | 21/10/2026 |
@@ -75,7 +75,96 @@ This section contains the formal minutes (*actas de reunión*) for all collabora
 
 ---
 
-### 🔮 Agenda for Next Meeting (21/10/2026, 11:30 – 13:00)
+### 🔮 Agenda for Next Meeting
 1. Consolidate functional requirements from all 4 user roles.
 2. Outline development iterations (Iteration 0 to Iteration N).
 3. Draft the initial development schedule and milestone calendar.
+
+---
+
+# 📝 Meeting #2: Iterations Outline and Development Plan
+
+### 📌 Overview
+- **Date:** October 21, 2026
+- **Time:** 11:30 – 12:50 (Duration: 1h 20m)
+- **Location:** DAI Meeting Room
+- **Objective:** Review initial requirements elicitation, define iteration outlines, establish team code of conduct, and adjust development tooling.
+
+---
+
+### 👥 Attendance
+| Member | Status | Role / Responsibility |
+| :--- | :---: | :--- |
+| **Patricia Camacho Rivallo** | Present | Project Coordinator / Issue Management |
+| **Åsta Emilie Bergum** | Present | Meeting Documentation & Agenda Lead |
+| **Antonio Natán Fechete Carpea** | Present | System Administrator Requirements |
+| **Alba De La Mata Domínguez** | Present | Patient Requirements & Standards Lead |
+| **Victoria Rodríguez Álamo** | Present | Physician Requirements & Wiki Lead |
+| **Rafael Camilo Rubio Quintero** | Present | Administrative Requirements & System Vision |
+
+- **Absences:** None (Full team present).
+
+---
+
+### 🔄 Review of Previous Tasks & Commitments
+- **Alba:** Completed — Successfully identified and specified 18 functional requirements and associated use cases for the Patient role.
+- **Victoria:** Completed — Successfully defined 6 comprehensive use cases for the Physician role.
+- **Antonio:** Incomplete / Delayed — Task not finished on schedule. Team leader held a motivational talk to reinforce collective responsibility, and team expectations were clarified to ensure this does not repeat.
+- **Rafa:** In progress — No use cases identified for the Administrator role yet; assigned the task of drafting the illustrative vision of the system.
+- **Patricia:** Completed — Initial `DECISIONS.md` created and integrated.
+
+---
+
+### 🎯 Agenda
+1. Review of tasks set to be finished by this meeting.
+2. Outline of development iterations.
+3. Draft of initial development schedule and milestone calendar.
+
+---
+
+### 💬 Topics Discussed
+1. **Class Feedback Review & Tooling Migration:** Reviewed feedback from the recent class. Decided to transition the team's official AI assistant from Antigravity to **GitHub Copilot**.
+2. **Team Code of Conduct:** Established foundational rules for internal communication: zero tolerance for insults, speaking respectfully to each other at all times, and maintaining professional collaboration.
+3. **Wiki Presentation:** Agreed to complete the team presentation on the Wiki, including professional photos and LinkedIn profile links for all members.
+4. **Git Branching Conventions:** Reached agreement on the creation and naming conventions for existing and future feature branches under Git Flow.
+5. **Requirements & Dependencies Structuring:** Alba presented an organized tabular layout for functional requirements, dependencies, and priority tiers. The team unanimously agreed to adopt this uniform standard across all user roles.
+6. **Postponement of Iterations Outline:** Due to pending use cases for the Administrator role and the need for a unified system overview, the formal outline of iterations was postponed to next week.
+7. **Schedule Optimization:** Decided to adjust the weekly meeting time for future sessions to better fit member availability.
+
+---
+
+### ⚖️ Ratified Decisions
+* **AI Tooling Transition:** Official adoption of **GitHub Copilot** as the primary AI coding assistant for the project.
+* **Weekly Emotional Monitoring:** Implementation of a weekly emotional check-in using the **Emotions Wheel** (to be conducted at the end of every meeting, starting next session).
+* **Requirements & Use Case Standard:** All team members must adhere to the standardized structure presented by Alba (tabular requirements with dependencies and priority levels).
+* **Issue Tracking Governance:** Patricia will create and formalize GitHub Issues for all team deliverables and task allocations.
+* **Maven Architecture:** Detailed delegation and structuring of the root `pom.xml` deferred to the next meeting.
+* **Updated Meeting Cadence:** Starting next week, regular meetings are rescheduled to **Wednesdays from 13:00 to 14:30** in the DAI meeting room.
+
+---
+
+### 🚀 Delegation of Tasks (Action Items)
+| Member | Assigned Task / Deliverable | Target Date | Related Issue |
+| :--- | :--- | :---: | :---: |
+| **Patricia Camacho Rivallo** | Create and assign GitHub Issues for all team members | 28/10/2026 | — |
+| **Alba De La Mata Domínguez** | Provide blank standardized template for use cases and requirements on the Wiki | 28/10/2026 | — |
+| **Antonio Natán Fechete Carpea** | Complete System Administrator functional requirements and use cases | 28/10/2026 | — |
+| **Rafael Camilo Rubio Quintero** | Define Administrative / Admissions use cases & draft illustrative system vision | 28/10/2026 | — |
+| **Victoria Rodríguez Álamo** | Adapt Physician functional requirements and use cases to the standardized template | 28/10/2026 | — |
+| **Åsta Emilie Bergum** | Take meeting minutes, structure agendas, and maintain meeting logs | 28/10/2026 | — |
+
+---
+
+### 💡 Acknowledgment of Errors & Corrective Actions
+- **Heterogeneous Formats:** Initial use cases were drafted with different structures across members. *Corrective action:* Ratified Alba's format as the team-wide template.
+- **Schedule Slippage on Admin Requirements:** Lack of Administrator use cases prevented completing the iteration plan on time. *Corrective action:* Realigned individual commitments with the coordinator and postponed iteration mapping to Meeting #3.
+
+---
+
+### 🔮 Agenda for Next Meeting (28/10/2026, 13:00 – 14:30 at DAI)
+1. Review of decisions and action items from prior meeting.
+2. Review and feedback of completed tasks (all 4 user roles finalized).
+3. Outline of development iterations and milestone calendar.
+4. Discussion and delegation of the root `pom.xml` multi-module setup.
+5. Q&A and team reflection.
+6. Emotional report using the Emotions Wheel.
