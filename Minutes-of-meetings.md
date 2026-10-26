@@ -107,11 +107,24 @@ This section contains the formal minutes for all collaborative sessions conducte
 ---
 
 ### 🔄 Review of Previous Tasks & Commitments
+
+| Task / Deliverable | Assignee(s) | Status | Related Issue |
+| :--- | :--- | :---: | :---: |
+| **Write introduction and presentation for the wiki** | All Members | ✅ Closed | [#14](https://github.com/paticama/ISO26-ISO2-A1.01/issues/14) |
+| **Review Excel timesheet with task timings and hours** | All Members | ✅ Closed | [#8](https://github.com/paticama/ISO26-ISO2-A1.01/issues/8) |
+| **Define Patient requirements (18 FRs & initial UCs)** | Alba | ✅ Completed | — |
+| **Define Physician use cases (6 core UCs)** | Victoria | ✅ Completed | — |
+| **Create architectural decision log (`DECISIONS.md`)** | Patricia | ✅ Completed | — |
+| **Define System Administrator requirements** | Antonio | ⚠️ Incomplete | — |
+| **Define Administrative / Admissions use cases** | Rafa | ⏳ In Progress | — |
+
+#### Detailed Member Follow-up:
 - **Alba:** Completed — Successfully identified and specified 18 functional requirements and associated use cases for the Patient role.
 - **Victoria:** Completed — Successfully defined 6 comprehensive use cases for the Physician role.
 - **Antonio:** Incomplete / Delayed — Task not finished on schedule. Team leader held a motivational talk to reinforce collective responsibility, and team expectations were clarified to ensure this does not repeat.
 - **Rafa:** In progress — No use cases identified for the Administrator role yet; assigned the task of drafting the illustrative vision of the system.
-- **Patricia:** Completed — Initial `DECISIONS.md` created and integrated.
+- **Patricia:** Completed — Initial `DECISIONS.md` created and integrated into the `develop` branch.
+- **All Members:** Finalized individual Wiki presentations with photos/LinkedIn ([#14](https://github.com/paticama/ISO26-ISO2-A1.01/issues/14)) and verified imputed project hours in the Excel tracker ([#8](https://github.com/paticama/ISO26-ISO2-A1.01/issues/8)).
 
 ---
 
