@@ -78,71 +78,48 @@ This page provides the standardized templates for team **ISO26-ISO2-A1.01**. All
 
 ---
 
-# 📋 Template 2: Use Case Specification Structure (Word Format)
+# 📋 Template 2: Use Case Specification Structure
 
-> **Purpose:** Formal template for specifying use cases, following the standard Word structure adapted to the **Client-Server architecture**.
+### System Functional Requirements for [Actor]
+| ID | Description | Dependencies | Priority |
+| :--- | :--- | :---: | :---: |
+| **FR-01** | The system must [action/behavior] | - | [0/1/2/3] |
+| **FR-02** | The system must [action/behavior] | FR-01 | [0/1/2/3] |
+| **FR-03** | The system must [action/behavior] | FR-01 | [0/1/2/3] |
 
-## Use Case Specification: [UC-CODE-XX] – [Use Case Name]
+---
 
-### 1. Identification and Categorization
-| Attribute | Specification |
-| :--- | :--- |
-| **Use Case ID** | `UC-[ROLE]-[NUMBER]` (e.g., `UC-PHY-01`, `UC-PAT-01`) |
-| **Use Case Name** | [Action Verb + Subject] |
-| **Iteration & Phase** | Iteration [X] ([Inception / Elaboration / Construction / Transition]) |
-| **Architectural Scope** | [Client / Server / Full-Stack] |
-| **Primary Actor** | [e.g., Physician User / Patient User] |
-| **Secondary Actors** | [e.g., EHR (HCE), RIS/PACS, Admissions System] |
-| **Generalization / Inheritance** | [Inherits from Base Actor, or N/A] |
-| **Mapped Requirements** | `FR-XX-01`, `FR-XX-02`, ... |
+### Actor Definition
+- **Actor Role:** [e.g., Physician User / Patient User]
+- **Generalization (Inheritance):** [e.g., Inherits all functional capabilities from Base User role, or None]
 
-### 2. Description
-[A concise summary explaining what the use case achieves from the actor's perspective and its clinical purpose.]
+---
 
-### 3. Preconditions
-1. The user is authenticated in the system via corporate Single Sign-On (SSO).
-2. [Precondition 2: e.g., Target patient is selected from EHR].
-3. [Precondition 3: e.g., Required technical resources are active].
+### [UC-ID]: [Use Case Name]
+- **ID:** `[UC-ID]` (e.g., `UC-PHY-01`)
+- **Primary Actor:** [Primary Actor Name]
+- **Secondary Actors:** [External systems or other roles, e.g., EHR / RIS/PACS]
+- **Description:** [Brief description of the action and goal]
 
-### 4. Postconditions
-- **Success End Condition:** [State of the system when the goal is achieved, e.g., order persisted in database, routed to Admissions worklist].
-- **Minimal Guarantee:** [State if the operation fails or is cancelled, e.g., no data persisted, audit log registered].
+#### Preconditions:
+1. [Precondition 1: e.g., User is authenticated via corporate SSO]
+2. [Precondition 2: e.g., Target record/patient is selected]
 
-### 5. Main Success Scenario (Client–Server Interaction Flow)
-| Step | Initiator | Subsystem | Action Description |
-| :-: | :---: | :---: | :--- |
-| **1** | Actor | **Client** | Actor requests the action from the UI interface. |
-| **2** | System | **Server** | Server processes request, queries data from domain/catalogue, and returns DTO to Client. |
-| **3** | Actor | **Client** | Client renders form/view; Actor enters input data and triggers submission. |
-| **4** | System | **Client** | Client executes local input validation (required fields, formats) and builds request payload. |
-| **5** | System | **Server** | Server receives DTO, validates clinical business rules & safety constraints against EHR. |
-| **6** | System | **Server** | Server persists entities to database, emits integration events (HL7/FHIR/DICOM), and generates audit record. |
-| **7** | System | **Client** | Client receives confirmation response and displays success notification with tracking ID. |
+#### Postconditions:
+1. [Postcondition 1: e.g., Action registered and persisted in system]
+2. [Postcondition 2: e.g., Next workflow/notification triggered]
 
-### 6. Alternative & Exception Flows
+#### Main Success Scenario:
+1. The [Actor] selects the option to [action].
+2. The system displays [information / catalogue / form].
+3. The [Actor] inputs or selects [data].
+4. The system validates [rules / constraints].
+5. The [Actor] confirms and submits [request].
+6. The system records [data] and updates the status to [Status].
 
-#### [Step #]a. [Alternative Scenario Name]
-- **Condition:** [What triggers this branch?]
-- **Flow:**
-  1. [Subsystem] [Action taken]
-  2. [Subsystem] [How execution recovers or terminates]
-
-#### [Step #]b. [Exception / Error Condition]
-- **Condition:** [e.g., Incompatible safety constraint detected, network timeout]
-- **Flow:**
-  1. **Server:** Detects error, halts transaction, and returns standardized error response code.
-  2. **Client:** Displays explicit error alert to the Actor and allows correction without loss of entered data.
-
-### 7. Non-Functional & Quality Constraints (ISO/IEC 25010)
-- **Security & Privacy:** Authentication token validation, role-based access control (RBAC), and immutable audit logging.
-- **Usability & Client Performance:** Client-side form validation response time $< 200$ ms; clear clinical error messages.
-- **Interoperability:** Data exchange conforming to DICOM, HL7 v2/v3, and FHIR standard payloads.
-
-### 8. Contracts, Interfaces & Traceability
-- **Java API Interfaces:** `es.uclm.esi.sescam.[module].api.[ServiceName]`
-- **DTOs Involved:** `[Action]RequestDTO`, `[Action]ResponseDTO`
-- **GitHub Issue:** `#[Issue_Number]`
-- **Visual Paradigm Diagram:** `[Diagram_Name.puml]`
+#### Alternative / Exception Flows:
+- **[Step #]a. [Condition / Special requirement]:** The system [alternative action].
+- **[Step #]b. [Exception / Error detected]:** The system warns the [Actor] of [issue] and [action required to recover or cancel].
 
 ---
 
