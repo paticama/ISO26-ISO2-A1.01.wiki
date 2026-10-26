@@ -146,12 +146,12 @@ This section contains the formal minutes for all collaborative sessions conducte
 ### 🚀 Delegation of Tasks (Action Items)
 | Member | Assigned Task / Deliverable | Target Date | Related Issue |
 | :--- | :--- | :---: | :---: |
-| **Patricia Camacho Rivallo** | Create and assign GitHub Issues for all team members | 28/10/2026 | — |
-| **Alba De La Mata Domínguez** | Provide blank standardized template for use cases and requirements on the Wiki | 28/10/2026 | — |
-| **Antonio Natán Fechete Carpea** | Complete System Administrator functional requirements and use cases | 28/10/2026 | — |
-| **Rafael Camilo Rubio Quintero** | Define Administrative / Admissions use cases & draft illustrative system vision | 28/10/2026 | — |
-| **Victoria Rodríguez Álamo** | Adapt Physician functional requirements and use cases to the standardized template | 28/10/2026 | — |
-| **Åsta Emilie Bergum** | Take meeting minutes, structure agendas, and maintain meeting logs | 28/10/2026 | — |
+| **Patricia Camacho Rivallo** | Coordinate, review and track issue assignments across modules | 28/10/2026 | — |
+| **Alba De La Mata Domínguez** | Provide blank standardized template on Wiki & restructure Patient requirements | 28/10/2026 | [#16](https://github.com/paticama/ISO26-ISO2-A1.01/issues/16), [#7](https://github.com/paticama/ISO26-ISO2-A1.01/issues/7) |
+| **Antonio Natán Fechete Carpea** | Complete System Administrator functional requirements and use cases | 28/10/2026 | [#5](https://github.com/paticama/ISO26-ISO2-A1.01/issues/5) |
+| **Rafael Camilo Rubio Quintero** | Define Administrative / Admissions use cases & draft illustrative system vision | 28/10/2026 | [#4](https://github.com/paticama/ISO26-ISO2-A1.01/issues/4) |
+| **Victoria Rodríguez Álamo** | Adapt Physician functional requirements and use cases to the standardized template | 28/10/2026 | [#6](https://github.com/paticama/ISO26-ISO2-A1.01/issues/6), [#17](https://github.com/paticama/ISO26-ISO2-A1.01/issues/17) |
+| **Åsta Emilie Bergum** | Take meeting minutes, structure agendas & upload weekly feelings report | 28/10/2026 | [#15](https://github.com/paticama/ISO26-ISO2-A1.01/issues/15) |
 
 ---
 
