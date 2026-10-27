@@ -1,6 +1,6 @@
 # Team and Roles
 
-Welcome to the team presentation page of **ISO26-ISO2-A1.01 group** for Software Engineering II (Academic Year 2026/2027) at the Superior School of Informatics (ESI), University of Castilla-La Mancha (UCLM).
+Welcome to the team presentation page of **ISO26-ISO2-A1.01 team** for Software Engineering II (Academic Year 2026/2027) at the Superior School of Informatics (ESI), University of Castilla-La Mancha (UCLM).
 
 ---
 
