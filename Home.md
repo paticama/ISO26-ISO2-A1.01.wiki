@@ -48,7 +48,7 @@ In strict adherence to the course specification, this repository wiki serves as 
 
 </div>
 
-> 💡 *Note: To explore individual biographies and detailed skill matrices, visit the [Team and Roles](Team-and-Roles) page.*
+> 💡 *Note: To explore individual biographies, detailed skill matrices, and the Code of Conduct, visit [Team-and-Roles](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Team-and-Roles).*
 
 ---
 
@@ -57,13 +57,13 @@ In strict adherence to the course specification, this repository wiki serves as 
 
 Navigate through the official pages of our project:
 
-* 👥 **[Team-and-Roles](Team-and-Roles):** Detailed team profiles, responsibilities, biographies, and internal code of conduct.
-* 📅 **[Minutes-of-meetings](Minutes-of-meetings):** Chronological log of weekly coordination sessions, ratified decisions, and task delegations.
-* 📑 **[Templates](Templates):** Reusable project templates (meeting minutes, use case specifications, and the Emotions Wheel).
-* 📋 **[Requirements-and-Use-Cases](Requirements-and-Use-Cases):** System functional requirements inventory, prioritization criteria, and formal use case specifications.
-* 📈 **[Planification](Planification):** RADIT effort estimation, project schedule, and milestone delivery calendar.
-* 🏛️ **[Decisions](Decisions):** Architectural decision records (ADRs) governing the client-server multi-module architecture.
-* 🌟 **[Self-assesment-and-experience](Self-assesment-and-experience):** Individual self-appraisals and critical reflections on engineering performance.
+* 👥 **[Team-and-Roles](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Team-and-Roles):** Detailed team profiles, responsibilities, biographies, and internal code of conduct.
+* 📅 **[Minutes-of-meetings](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Minutes-of-meetings):** Chronological log of weekly coordination sessions, ratified decisions, and task delegations.
+* 📑 **[Templates](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Templates):** Reusable project templates (meeting minutes, use case specifications, and the Emotions Wheel).
+* 📋 **[Requirements-and-Use-Cases](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Requirements-and-Use-Cases):** System functional requirements inventory, prioritization criteria, and formal use case specifications.
+* 📈 **[Planification](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Planification):** RADIT effort estimation, project schedule, and milestone delivery calendar.
+* 🏛️ **[Decisions](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Decisions):** Architectural decision records (ADRs) governing the client-server multi-module architecture.
+* 🌟 **[Self-assesment-and-experience](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Self-assesment-and-experience):** Individual self-appraisals and critical reflections on engineering performance.
 
 ---
 
@@ -79,6 +79,7 @@ Our development ecosystem combines proven engineering technologies with modern A
 | **Development Environment** | Visual Studio Code | Latest stable | Primary IDE for development and agentic workflows |
 | **AI Coding Assistant** | GitHub Copilot | Latest | Contract-compliant coding and boilerplate acceleration |
 | **CASE Modeling** | Visual Paradigm | 18.0 | Formal UML modeling and project tracking |
+| **Collaboration & Tracking** | GitHub | Cloud | Version control hosting, Issue tracking, Kanban board, and Wiki |
 
 ---
 
