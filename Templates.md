@@ -1,29 +1,29 @@
-# 📑 Project Templates & Standards
+# Project Templates and Standards
 
-This page provides the standardized templates for team **ISO26-ISO2-A1.01**. All team members must follow these templates when documenting meetings, capturing use cases, and conducting team check-ins.
-
----
-
-## 📑 Index of Templates
-1. [Template 1: Meeting Notes Structure](#-template-1-meeting-notes-structure)
-2. [Template 2: Use Case Specification Structure (Word Format)](#-template-2-use-case-specification-structure-word-format)
-3. [Template 3: Emotions Wheel ("How Do We Feel?")](#-template-3-emotions-wheel-team-check-in)
+This page provides the standardized templates for team **ISO26-ISO2-A1.01**. All team members must adhere to these templates when documenting meetings, capturing use cases, and conducting team check-ins.
 
 ---
 
-# 📝 Template 1: Meeting Notes Structure
+## Index of Templates
+1. [Template 1: Meeting Notes Structure](#template-1-meeting-notes-structure)
+2. [Template 2: Use Case Specification Structure](#template-2-use-case-specification-structure)
+3. [Template 3: Emotions Wheel](#template-3-emotions-wheel-team-check-in)
+
+---
+
+# Template 1: Meeting Notes Structure
 
 > **Purpose:** Standard layout to record every weekly coordination session in `Minutes-of-meetings`.
 
 ## Meeting #[X] - [Title of Meeting]
 
-### 📌 Overview
+### Overview
 - **Date:** [DD.MM.2026]
 - **Location:** DAI meeting room / [Teams / Discord]
 - **Start time:** [HH:MM]
 - **End time:** [HH:MM] (Duration: [X]h [Y]m)
 
-### 👥 Attendance
+### Attendance
 - **Patricia Camacho Rivallo:** [Present / Absent]
 - **Åsta Emilie Bergum:** [Present / Absent]
 - **Antonio Natán Fechete Carpea:** [Present / Absent]
@@ -31,8 +31,8 @@ This page provides the standardized templates for team **ISO26-ISO2-A1.01**. All
 - **Victoria Rodríguez Álamo:** [Present / Absent]
 - **Rafael Camilo Rubio Quintero:** [Present / Absent]
 
-### 🎭 Team Check-in ("How Do We Feel?")
-*Using the [Emotions Wheel](#-template-3-emotions-wheel-team-check-in):*
+### Team Check-in ("How Do We Feel?")
+*Using the Emotions Wheel:*
 - **Patricia:** [Emotion from wheel]
 - **Åsta:** [Emotion from wheel]
 - **Antonio:** [Emotion from wheel]
@@ -40,26 +40,26 @@ This page provides the standardized templates for team **ISO26-ISO2-A1.01**. All
 - **Victoria:** [Emotion from wheel]
 - **Rafael:** [Emotion from wheel]
 
-### 🔄 Review of Previous Decisions & Tasks
+### Review of Previous Decisions & Tasks
 - *Review of decisions and action items agreed upon in the previous meeting:*
 - [Task 1 Status: Completed / In Progress / Blocked]
 - [Task 2 Status: ...]
 
-### 🎯 Agenda
+### Agenda
 1. Review of weekly tasks
 2. [Point 2]
 3. [Point 3]
 
-### 💬 Topics Discussed
+### Topics Discussed
 - [Topic 1]
 - [Topic 2]
 - [Topic 3]
 
-### ⚖️ Decisions
+### Decisions
 - **Decision 1:** [Description and justification]
 - **Decision 2:** [...]
 
-### 🚀 Delegation of Tasks (Action Items)
+### Delegation of Tasks (Action Items)
 | Member | Assigned Task / Deliverable | Target Date | Related Issue |
 | :--- | :--- | :---: | :---: |
 | **Patricia Camacho Rivallo** | [Specific deliverable] | [DD.MM.2026] | #[Issue] |
@@ -69,23 +69,25 @@ This page provides the standardized templates for team **ISO26-ISO2-A1.01**. All
 | **Victoria Rodríguez Álamo** | [Specific deliverable] | [DD.MM.2026] | #[Issue] |
 | **Rafael Camilo Rubio Quintero** | [Specific deliverable] | [DD.MM.2026] | #[Issue] |
 
-### 💡 Acknowledgment of Errors & Lessons Learned
+### Acknowledgment of Errors & Lessons Learned
 - *Record any mistakes, misunderstandings, or scope deviations identified during the week, along with corrective actions taken.*
 
-### 🔮 Agenda of Next Meeting
+### Agenda of Next Meeting
 1. [Point 1 for next session]
 2. [Point 2 for next session]
 
 ---
 
-# 📋 Template 2: Use Case Specification Structure
+# Template 2: Use Case Specification Structure
+
+> **Purpose:** Formal template for specifying use cases, matching the team standard.
 
 ### System Functional Requirements for [Actor]
 | ID | Description | Dependencies | Priority |
 | :--- | :--- | :---: | :---: |
-| **FR-01** | The system must [action/behavior] | - | [0/1/2/3] |
-| **FR-02** | The system must [action/behavior] | FR-01 | [0/1/2/3] |
-| **FR-03** | The system must [action/behavior] | FR-01 | [0/1/2/3] |
+| **FR-01** | The system must [action/behavior] | - | [High / Medium / Low] |
+| **FR-02** | The system must [action/behavior] | FR-01 | [High / Medium / Low] |
+| **FR-03** | The system must [action/behavior] | FR-01 | [High / Medium / Low] |
 
 ---
 
@@ -123,18 +125,24 @@ This page provides the standardized templates for team **ISO26-ISO2-A1.01**. All
 
 ---
 
-# 🎭 Template 3: Emotions Wheel (Team Check-in)
+# Template 3: Emotions Wheel (Team Check-in)
 
 > **Purpose:** At the beginning of every meeting, each team member identifies their current emotional state on the wheel. This fosters open communication, detects early signs of burnout or workload stress, and ensures team well-being.
 
 ### How to Use the Wheel in Meetings:
-1. **Inner Circle (Core Emotion):** Start by identifying the primary feeling (*Happy, Sad, Disgusted, Angry, Fearful, Bad, Surprised*).
+1. **Inner Circle (Core Emotion):** Identify the primary feeling (*Happy, Sad, Disgusted, Angry, Fearful, Bad, Surprised*).
 2. **Middle Circle (Nuance):** Narrow down the general feeling (*e.g., Tired, Stressed, Overwhelmed, Optimistic, Confident*).
-3. **Outer Circle (Specific State):** Select the exact word that describes how you feel right now regarding the project workload (*e.g., Pressured, Eager, Hopeful, Confused*).
+3. **Outer Circle (Specific State):** Select the exact word describing current project workload feeling (*e.g., Pressured, Eager, Hopeful, Confused*).
 4. Record your chosen word in the **Team Check-in** section of the meeting notes.
 
 ### Emotions Wheel Reference Chart
 
 <div align="center">
-  <img width="505" height="501" alt="EmotionsWheel" src="https://github.com/user-attachments/assets/77c42f7c-f2a4-456d-881a-a120440be3fb" />
+  <img width="420" alt="Emotions Wheel" src="https://github.com/user-attachments/assets/77c42f7c-f2a4-456d-881a-a120440be3fb" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
 </div>
