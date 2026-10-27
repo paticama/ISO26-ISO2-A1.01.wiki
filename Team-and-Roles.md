@@ -15,7 +15,7 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01 rg** for Software En
 | **Antonio Natán Fechete Carpea** | — | — | — |
 | **Alba De La Mata Domínguez** | — | — | — |
 | **Victoria Rodríguez Álamo** | — | `victoria.rodriguez5@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/victoriardal14/) |
-| **Rafael Camilo Rubio Quintero** | — | — | — |
+| **Rafael Camilo Rubio Quintero** | — | `Rafaelcamilo.rubio1@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a) |
 
 </div>
 
@@ -65,8 +65,8 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01 rg** for Software En
 
 ### 👤 Rafael Camilo Rubio Quintero
 - **Role:** —
-- **Email:** 'Rafaelcamilo.rubio1@alu.uclm.es'
-- **LinkedIn:** —
+- **Email:** `Rafaelcamilo.rubio1@alu.uclm.es`
+- **LinkedIn:** [linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a)
 - **Focus Areas:** —
 
 ---
