@@ -7,9 +7,9 @@
   *Superior School of Informatics (ESI) – University of Castilla-La Mancha (UCLM)*
 
   <p align="center">
-    <a href="#-wiki-navigation"><img src="https://img.shields.io/badge/Wiki-Navigation-orange?style=for-the-badge&logo=gitbook&logoColor=white" /></a>
-    <a href="#-meet-the-team"><img src="https://img.shields.io/badge/Team-Members-blue?style=for-the-badge&logo=github&logoColor=white" /></a>
-    <a href="#-technologies--toolchain"><img src="https://img.shields.io/badge/Tech-Stack-green?style=for-the-badge&logo=java&logoColor=white" /></a>
+    <a href="#wiki-navigation"><img src="https://img.shields.io/badge/Wiki-Navigation-orange?style=for-the-badge&logo=gitbook&logoColor=white" /></a>
+    <a href="#meet-the-team"><img src="https://img.shields.io/badge/Team-Members-blue?style=for-the-badge&logo=github&logoColor=white" /></a>
+    <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech-Stack-green?style=for-the-badge&logo=java&logoColor=white" /></a>
     <a href="https://github.com/paticama/ISO26-ISO2-A1.01"><img src="https://img.shields.io/badge/Code-Repository-black?style=for-the-badge&logo=github" /></a>
   </p>
 </div>
@@ -32,6 +32,7 @@ In strict adherence to the course specification, this repository wiki serves as 
 
 ---
 
+<a id="meet-the-team"></a>
 ## 👥 Meet the Team
 
 <div align="center">
@@ -51,33 +52,33 @@ In strict adherence to the course specification, this repository wiki serves as 
 
 ---
 
+<a id="wiki-navigation"></a>
 ## 📂 Wiki Navigation
 
-Navigate through the key sections of our project documentation:
+Navigate through the official pages of our project:
 
-* 👥 **[Team & Roles](Team-and-Roles):** Detailed profiles, responsibilities, and team member presentation.
-* 📅 **[Minutes of Meetings](Minutes-of-meetings):** Chronological log of weekly coordination sessions, ratified decisions, and task delegations.
-* 📑 **[Templates & Standards](Templates):** Reusable project templates (meeting minutes, use case specifications, and the Emotions Wheel).
-* 📋 **[Requirements & Use Cases](Requirements-and-Use-Cases):** System functional requirements inventory, prioritization tiers, and formal use case specifications.
-* 📅 **[Planning & Estimations](Planification):** RADIT effort estimation, project schedule, and milestone delivery calendar.
-* 🏛️ **[Architectural Decisions](Decisions):** Architectural decision records (ADRs) governing the client-server multi-module architecture.
-* 🌟 **[Self-Assessment & Experience](Self-assesment-and-experience):** Individual self-appraisals and critical reflections on engineering performance.
+* 👥 **[Team-and-Roles](Team-and-Roles):** Detailed team profiles, responsibilities, biographies, and internal code of conduct.
+* 📅 **[Minutes-of-meetings](Minutes-of-meetings):** Chronological log of weekly coordination sessions, ratified decisions, and task delegations.
+* 📑 **[Templates](Templates):** Reusable project templates (meeting minutes, use case specifications, and the Emotions Wheel).
+* 📋 **[Requirements-and-Use-Cases](Requirements-and-Use-Cases):** System functional requirements inventory, prioritization criteria, and formal use case specifications.
+* 📈 **[Planification](Planification):** RADIT effort estimation, project schedule, and milestone delivery calendar.
+* 🏛️ **[Decisions](Decisions):** Architectural decision records (ADRs) governing the client-server multi-module architecture.
+* 🌟 **[Self-assesment-and-experience](Self-assesment-and-experience):** Individual self-appraisals and critical reflections on engineering performance.
 
 ---
 
+<a id="tech-stack"></a>
 ## 🛠️ Technologies & Toolchain
 
-Our development ecosystem combines proven enterprise engineering technologies with modern AI-augmented developer tooling:
+Our development ecosystem combines proven engineering technologies with modern AI-augmented developer tooling:
 
-| Category | Technology / Tool | Version / Standard | Purpose |
+| Category | Technology / Tool | Version | Purpose |
 | :--- | :--- | :---: | :--- |
-| **Programming Language** | Java SE | OpenJDK 17 LTS / 21 LTS | Core backend services and application domain |
+| **Programming Language** | Java SE | OpenJDK 17 LTS / 21 LTS | Core business domain and application services |
 | **Build Automation** | Apache Maven | 3.9+ | Multi-module build lifecycle and dependency management |
-| **Development Environments** | Visual Studio Code / Eclipse | Latest stable | Primary IDEs for development and refactoring |
+| **Development Environment** | Visual Studio Code | Latest stable | Primary IDE for development and agentic workflows |
 | **AI Coding Assistant** | GitHub Copilot | Latest | Contract-compliant coding and boilerplate acceleration |
-| **CASE Modeling** | Visual Paradigm & PlantUML | VP 17+ / PlantUML | UML modeling (Use Case, Class, Sequence diagrams) |
-| **Version Control & SCM** | Git & GitHub | Git Flow standard | Branching model (`main`, `develop`, `feature/*`) and PR reviews |
-| **Interoperability Standards** | DICOM / HL7 / FHIR | Standard specs | Medical imaging and hospital EHR integration |
+| **CASE Modeling** | Visual Paradigm | 18.0 | Formal UML modeling and project tracking |
 
 ---
 
