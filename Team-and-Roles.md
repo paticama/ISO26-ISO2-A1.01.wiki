@@ -1,21 +1,21 @@
 # 👥 Team and Roles
 
-Welcome to the team presentation page of **Group A1.01** for Software Engineering II (Academic Year 2026/2027) at the Superior School of Informatics (ESI), University of Castilla-La Mancha (UCLM).
+Welcome to the team presentation page of **ISO26-ISO2-A1.01 rg** for Software Engineering II (Academic Year 2026/2027) at the Superior School of Informatics (ESI), University of Castilla-La Mancha (UCLM).
 
 ---
 
-## 📑 Executive Roles & Contact Matrix
+## Executive Roles & Contact Matrix
 
 <div align="center">
 
-| Member | Primary Role | Main Deliverables & Responsibilities | Contact | LinkedIn |
-| :--- | :--- | :--- | :---: | :---: |
-| **Patricia Camacho Rivallo** | **Project Coordinator** | Milestone tracking, GitHub Issues management, PR reviews, and `DECISIONS.md`. | `patricia.camacho@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com) |
-| **Åsta Emilie Bergum** | **Secretary** | Formal meeting minutes (*actas*), agenda structuring, meeting logistics, and feelings tracking. | `AstaEmilie.Bergum@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8) |
-| **Antonio Natán Fechete Carpea** | **Administrator & Mobile Lead** | System administrator features, global configuration parameters, and mobile client development. | `antonio.fechete@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com) |
-| **Alba De La Mata Domínguez** | **Patient Lead & Standards** | Patient functional requirements, specification standards, and Use Case diagrams. | `alba.mata@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com) |
-| **Victoria Rodríguez Álamo** | **Wiki Lead & Physician** | Wiki architecture, Physician functional requirements, DICOM/reporting use cases, and traceability. | `victoria.rodriguez5@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/victoriardal14/) |
-| **Rafael Camilo Rubio Quintero** | **Admissions & System Vision** | Administrative / Admissions requirements, scheduling worklists, and illustrative system vision. | `rafael.rubio@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com) |
+| Member | Role | Institutional Email | LinkedIn |
+| :--- | :---: | :---: | :---: |
+| **Patricia Camacho Rivallo** | **Project Coordinator** | — | — |
+| **Åsta Emilie Bergum** | **Secretary** | `AstaEmilie.Bergum@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8) |
+| **Antonio Natán Fechete Carpea** | — | — | — |
+| **Alba De La Mata Domínguez** | — | — | — |
+| **Victoria Rodríguez Álamo** | — | `victoria.rodriguez5@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/victoriardal14/) |
+| **Rafael Camilo Rubio Quintero** | — | — | — |
 
 </div>
 
@@ -24,14 +24,15 @@ Welcome to the team presentation page of **Group A1.01** for Software Engineerin
 ## 🧑‍💻 Individual Member Profiles
 
 ### 👤 Patricia Camacho Rivallo
-- **Project Role:** Project Coordinator
-- **Email:** `patricia.camacho@alu.uclm.es`
-- **Focus Areas:** General project supervision, coordination with instructors, repository governance under Git Flow, issue allocation, and SCM baseline enforcement.
+- **Role:** Project Coordinator
+- **Email:** —
+- **LinkedIn:** —
+- **Focus Areas:** General project supervision, coordination with instructors, repository governance under Git Flow, and issue tracking.
 
 ---
 
 ### 👤 Åsta Emilie Bergum
-- **Project Role:** Secretary
+- **Role:** Secretary
 - **Email:** `AstaEmilie.Bergum@alu.uclm.es`
 - **LinkedIn:** [linkedin.com/in/åsta-emilie-bergum-485b4a3a8](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8)
 - **Focus Areas:** Documentation integrity, capturing official minutes (*actas*) for collaborative sessions, structuring meeting agendas, monitoring weekly decisions, and recording team check-ins.
@@ -39,31 +40,34 @@ Welcome to the team presentation page of **Group A1.01** for Software Engineerin
 ---
 
 ### 👤 Antonio Natán Fechete Carpea
-- **Project Role:** Administrator Subsystem & Mobile Lead
-- **Email:** `antonio.fechete@alu.uclm.es`
-- **Focus Areas:** System administrator requirements (system parameters, examination types, security roles, audit logs), and leading mobile client architecture once that phase begins.
+- **Role:** —
+- **Email:** —
+- **LinkedIn:** —
+- **Focus Areas:** —
 
 ---
 
 ### 👤 Alba De La Mata Domínguez
-- **Project Role:** Patient Subsystem & Requirements Standards Lead
-- **Email:** `alba.mata@alu.uclm.es`
-- **Focus Areas:** Eliciting and structuring Patient functional requirements (appointments, notifications, historical records), UML Use Case modeling, and establishing team specification standards.
+- **Role:** —
+- **Email:** —
+- **LinkedIn:** —
+- **Focus Areas:** —
 
 ---
 
 ### 👤 Victoria Rodríguez Álamo
-- **Project Role:** Wiki Lead & Physician Subsystem
+- **Role:** —
 - **Email:** `victoria.rodriguez5@alu.uclm.es`
 - **LinkedIn:** [linkedin.com/in/victoriardal14](https://www.linkedin.com/in/victoriardal14/)
-- **Focus Areas:** Designing and maintaining the GitHub Wiki as the primary evaluation guide, structuring Physician requirements (procedure ordering, reporting, DICOM viewer), and bidirectional issue traceability.
+- **Focus Areas:** —
 
 ---
 
 ### 👤 Rafael Camilo Rubio Quintero
-- **Project Role:** Admissions Subsystem & Illustrative System Vision
-- **Email:** `rafael.rubio@alu.uclm.es`
-- **Focus Areas:** Specifying Administrative / Admissions workflows (patient demographics, waitlist management, appointment slot booking), and designing the architectural illustrative vision.
+- **Role:** —
+- **Email:** 'Rafaelcamilo.rubio1@alu.uclm.es'
+- **LinkedIn:** —
+- **Focus Areas:** —
 
 ---
 
