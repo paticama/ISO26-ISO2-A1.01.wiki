@@ -44,7 +44,7 @@ In strict adherence to the course specification, this repository wiki serves as 
 | **Antonio Natán Fechete Carpea** | Administrator Subsystem & Mobile Lead | `antonio.fechete@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com) |
 | **Alba De La Mata Domínguez** | Patient Subsystem & Standards Lead | `alba.mata@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com) |
 | **Victoria Rodríguez Álamo** | Wiki Lead & Physician Subsystem | `victoria.rodriguez5@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/victoriardal14/) |
-| **Rafael Camilo Rubio Quintero** | Admissions Subsystem & System Vision | `rafael.rubio@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com) |
+| **Rafael Camilo Rubio Quintero** | Admissions Subsystem & System Vision | `Rafaelcamilo.rubio1@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a?utm_source=share_via&utm_content=profile&utm_medium=member_android) |
 
 </div>
 
