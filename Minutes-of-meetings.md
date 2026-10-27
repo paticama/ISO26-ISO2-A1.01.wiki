@@ -1,22 +1,22 @@
-# 📅 Minutes of Meetings
+# Minutes of Meetings
 
-This section contains the formal minutes for all collaborative sessions conducted by team **ISO26-ISO2-A1.01** for the SESCAM Radiodiagnostics and Medical Imaging project.
+This section contains the formal minutes (*actas de reunión*) for all collaborative sessions conducted by team **ISO26-ISO2-A1.01** for the SESCAM Radiodiagnostics and Medical Imaging project.
 
 ---
 
-## 📑 Meetings Index
+## Meetings Index
 
 | # | Title / Focus | Date | Time | Location | Status |
 | :-: | :--- | :-: | :-: | :-: | :-: |
-| [**1**](#-meeting-1-introductory--project-kick-off) | **Introductory & Project Kick-off** | 13/10/2026 | 18:30 – 19:50 | DAI Meeting Room | ✅ Closed |
-| [**2**](#-meeting-2-iterations-outline-and-development-plan) | **Iterations Outline & Development Plan** | 21/10/2026 | 11:30 – 12:50 | DAI Meeting Room | ✅ Closed |
-| **3** | *Review of Decisions, POM Delegation & Iterations* | 28/10/2026 | 13:00 – 14:30 | DAI Meeting Room | ⏳ Scheduled |
+| [**1**](#meeting-1-introductory--project-kick-off) | **Introductory & Project Kick-off** | 13/10/2026 | 18:30 – 19:50 | DAI Meeting Room | Closed |
+| [**2**](#meeting-2-iterations-outline-and-development-plan) | **Iterations Outline & Development Plan** | 21/10/2026 | 11:30 – 12:50 | DAI Meeting Room | Closed |
+| **3** | *Review of Decisions, POM Delegation & Iterations* | 28/10/2026 | 13:00 – 14:30 | DAI Meeting Room | Scheduled |
 
 ---
 
-# 📝 Meeting #1: Introductory & Project Kick-off
+# Meeting #1: Introductory & Project Kick-off
 
-### 📌 Overview
+### Overview
 - **Date:** October 13, 2026
 - **Time:** 18:30 – 19:50 (Duration: 1h 20m)
 - **Location:** DAI Meeting Room
@@ -24,7 +24,7 @@ This section contains the formal minutes for all collaborative sessions conducte
 
 ---
 
-### 👥 Attendance
+### Attendance
 | Member | Status | Initial Task Focus |
 | :--- | :---: | :--- |
 | **Patricia Camacho Rivallo** | Present | Decisions documentation (`DECISIONS.md`) |
@@ -34,36 +34,36 @@ This section contains the formal minutes for all collaborative sessions conducte
 | **Victoria Rodríguez Álamo** | Present | Physician features, Use Case diagrams & Wiki |
 | **Rafael Camilo Rubio Quintero** | Present | Administrative / Admissions features |
 
-- **Absences:** None (Full team present).
+- **Absences:** None.
 
 ---
 
-### 💬 Topics Discussed
-1. **Course Project Scope:** Thorough walkthrough of the project specifications for the SESCAM Comprehensive Management System for Radiodiagnostics and Medical Imaging.
-2. **Toolchain & Tech Stack Selection:** Evaluation of development environments, programming language, and AI agent platforms.
+### Topics Discussed
+1. **Course Project Scope:** Walkthrough of the project specifications for the SESCAM Comprehensive Management System for Radiodiagnostics and Medical Imaging.
+2. **Toolchain & Tech Stack Selection:** Evaluation of development environments, programming languages, and AI agent platforms.
 3. **System Roles & Feature Breakdown:** Initial division of user categories (Patient, Physician, Administrative/Admissions, and System Administrator).
 4. **Git Flow & Repository Governance:** Structuring branches, pull request workflow, and tracking effort/hours.
 5. **Next Milestones:** Preparing the foundation for Iteration 0 (Inception phase).
 
 ---
 
-### ⚖️ Ratified Decisions
-* **AI Tooling:** Selected Google Gemini with Antigravity as the initial framework.
+### Ratified Decisions
+* **AI Tooling:** Selected Google Gemini with Antigravity as the initial exploratory framework.
 * **Core IDE:** Visual Studio Code chosen as the primary development environment.
 * **Programming Language:** Java for core system development, adhering to course requirements and Maven modularization.
 * **Effort & Time Tracking:** All members agreed to record all individual hours dedicated to the project for accurate RADIT effort accounting.
 * **Recurring Meeting Cadence:** Fixed weekly coordination meetings established for Wednesdays at DAI.
-* **Subsystem Specialization:** Antonio will lead the mobile client application module once the project reaches that architectural phase.
+* **Subsystem Specialization:** Antonio will lead the mobile client application module once that phase is reached.
 * **Repository Architecture:** The architectural baseline and technological decisions will be tracked in `DECISIONS.md` on the `develop` branch.
 
 ---
 
-### 🔄 Review of Previous Commitments
+### Review of Previous Commitments
 * *N/A — First coordination meeting.*
 
 ---
 
-### 🚀 Action Items & Commitments (Due by 21/10/2026)
+### Action Items & Commitments (Due by 21/10/2026)
 | # | Task / Deliverable | Assignee(s) | Deadline |
 | :-: | :--- | :--- | :---: |
 | 1 | Define Patient user features and draft functional requirements | Alba | 21/10/2026 |
@@ -75,16 +75,16 @@ This section contains the formal minutes for all collaborative sessions conducte
 
 ---
 
-### 🔮 Agenda for Next Meeting
+### Agenda for Next Meeting
 1. Consolidate functional requirements from all 4 user roles.
 2. Outline development iterations (Iteration 0 to Iteration N).
 3. Draft the initial development schedule and milestone calendar.
 
 ---
 
-# 📝 Meeting #2: Iterations Outline and Development Plan
+# Meeting #2: Iterations Outline and Development Plan
 
-### 📌 Overview
+### Overview
 - **Date:** October 21, 2026
 - **Time:** 11:30 – 12:50 (Duration: 1h 20m)
 - **Location:** DAI Meeting Room
@@ -92,7 +92,7 @@ This section contains the formal minutes for all collaborative sessions conducte
 
 ---
 
-### 👥 Attendance
+### Attendance
 | Member | Status | Role / Responsibility |
 | :--- | :---: | :--- |
 | **Patricia Camacho Rivallo** | Present | Project Coordinator / Issue Management |
@@ -102,21 +102,20 @@ This section contains the formal minutes for all collaborative sessions conducte
 | **Victoria Rodríguez Álamo** | Present | Physician Requirements & Wiki Lead |
 | **Rafael Camilo Rubio Quintero** | Present | Administrative Requirements & System Vision |
 
-- **Absences:** None (Full team present).
+- **Absences:** None.
 
 ---
 
-### 🔄 Review of Previous Tasks & Commitments
-
+### Review of Previous Tasks & Commitments
 | Task / Deliverable | Assignee(s) | Status | Related Issue |
 | :--- | :--- | :---: | :---: |
-| **Write introduction and presentation for the wiki** | All Members | ✅ Closed | [#14](https://github.com/paticama/ISO26-ISO2-A1.01/issues/14) |
-| **Review Excel timesheet with task timings and hours** | All Members | ✅ Closed | [#8](https://github.com/paticama/ISO26-ISO2-A1.01/issues/8) |
-| **Define Patient requirements (18 FRs & initial UCs)** | Alba | ✅ Completed | — |
-| **Define Physician use cases (6 core UCs)** | Victoria | ✅ Completed | — |
-| **Create architectural decision log (`DECISIONS.md`)** | Patricia | ✅ Completed | — |
-| **Define System Administrator requirements** | Antonio | ⚠️ Incomplete | — |
-| **Define Administrative / Admissions use cases** | Rafa | ⏳ In Progress | — |
+| **Write introduction and presentation for the wiki** | All Members | Closed | [#14](https://github.com/paticama/ISO26-ISO2-A1.01/issues/14) |
+| **Review Excel timesheet with task timings and hours** | All Members | Closed | [#8](https://github.com/paticama/ISO26-ISO2-A1.01/issues/8) |
+| **Define Patient requirements (18 FRs & initial UCs)** | Alba | Completed | — |
+| **Define Physician use cases (6 core UCs)** | Victoria | Completed | — |
+| **Create architectural decision log (`DECISIONS.md`)** | Patricia | Completed | — |
+| **Define System Administrator requirements** | Antonio | Incomplete | — |
+| **Define Administrative / Admissions use cases** | Rafa | In Progress | — |
 
 #### Detailed Member Follow-up:
 - **Alba:** Completed — Successfully identified and specified 18 functional requirements and associated use cases for the Patient role.
@@ -128,14 +127,14 @@ This section contains the formal minutes for all collaborative sessions conducte
 
 ---
 
-### 🎯 Agenda
+### Agenda
 1. Review of tasks set to be finished by this meeting.
 2. Outline of development iterations.
 3. Draft of initial development schedule and milestone calendar.
 
 ---
 
-### 💬 Topics Discussed
+### Topics Discussed
 1. **Class Feedback Review & Tooling Migration:** Reviewed feedback from the recent class. Decided to transition the team's official AI assistant from Antigravity to **GitHub Copilot**.
 2. **Team Code of Conduct:** Established foundational rules for internal communication: zero tolerance for insults, speaking respectfully to each other at all times, and maintaining professional collaboration.
 3. **Wiki Presentation:** Agreed to complete the team presentation on the Wiki, including professional photos and LinkedIn profile links for all members.
@@ -146,7 +145,7 @@ This section contains the formal minutes for all collaborative sessions conducte
 
 ---
 
-### ⚖️ Ratified Decisions
+### Ratified Decisions
 * **AI Tooling Transition:** Official adoption of **GitHub Copilot** as the primary AI coding assistant for the project.
 * **Weekly Emotional Monitoring:** Implementation of a weekly emotional check-in using the **Emotions Wheel** (to be conducted at the end of every meeting, starting next session).
 * **Requirements & Use Case Standard:** All team members must adhere to the standardized structure presented by Alba (tabular requirements with dependencies and priority levels).
@@ -156,7 +155,7 @@ This section contains the formal minutes for all collaborative sessions conducte
 
 ---
 
-### 🚀 Delegation of Tasks (Action Items)
+### Delegation of Tasks (Action Items)
 | Member | Assigned Task / Deliverable | Target Date | Related Issue |
 | :--- | :--- | :---: | :---: |
 | **Patricia Camacho Rivallo** | Coordinate, review and track issue assignments across modules | 28/10/2026 | — |
@@ -168,16 +167,22 @@ This section contains the formal minutes for all collaborative sessions conducte
 
 ---
 
-### 💡 Acknowledgment of Errors & Corrective Actions
+### Acknowledgment of Errors & Corrective Actions
 - **Heterogeneous Formats:** Initial use cases were drafted with different structures across members. *Corrective action:* Ratified Alba's format as the team-wide template.
 - **Schedule Slippage on Admin Requirements:** Lack of Administrator use cases prevented completing the iteration plan on time. *Corrective action:* Realigned individual commitments with the coordinator and postponed iteration mapping to Meeting #3.
 
 ---
 
-### 🔮 Agenda for Next Meeting (28/10/2026, 13:00 – 14:30 at DAI)
+### Agenda for Next Meeting (28/10/2026, 13:00 – 14:30 at DAI)
 1. Review of decisions and action items from prior meeting.
 2. Review and feedback of completed tasks (all 4 user roles finalized).
 3. Outline of development iterations and milestone calendar.
 4. Discussion and delegation of the root `pom.xml` multi-module setup.
 5. Q&A and team reflection.
 6. Emotional report using the Emotions Wheel.
+
+---
+
+<div align="center">
+  <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
+</div>
