@@ -1,39 +1,38 @@
-## 🎯 Prioritization Criteria & Guidelines (Unified Process & Project Specification)
+## 🎯 Use Case Prioritization Criteria
 
-In accordance with the course project specification (Sections *Topic 1 – Project Planning* and *Key Lessons Learned*), prioritization governs both the **clinical execution** of the hospital domain and the **iterative software development lifecycle**.
-
----
-
-### 1. Clinical Priority Tiers (Domain Level)
-When physician users prescribe radiological examinations and administrative staff manage appointment schedules, procedures are triaged according to three official priority levels:
-
-| Priority Level | Category | Clinical Definition & Operational Impact | Target Execution SLA |
-| :---: | :--- | :--- | :--- |
-| **P-STAT** | **Urgent / Stat** | Critical clinical indication requiring immediate radiological intervention to prevent life-threatening complications. Direct slot allocation bypassing standard waitlists. | Immediate / Same day |
-| **P-PREF** | **Preferential** | Clinically justified urgency where delayed diagnosis could worsen patient prognosis (e.g., suspected oncology, acute pain). Prioritized in slot openings. | Within 7 calendar days |
-| **P-ROUT** | **Routine** | Standard diagnostic procedures and periodic follow-up surveillance (e.g., screening, annual checkups). Allocated via standard waitlists. | Standard waitlist queue |
+In accordance with the Unified Software Development Process (UP), Use Cases are prioritized to govern their allocation across development iterations. Prioritization is established by evaluating each Use Case against three foundational engineering criteria:
 
 ---
 
-### 2. Use Case & Iteration Prioritization Criteria (Engineering Level)
-To allocate use cases across UP iterations under the baseline $1\text{ FR} : 1\text{ UC} : 1\text{ Iteration}$ rule, each use case is prioritized according to three foundational criteria:
+### 1. Evaluation Criteria
 
-#### Criterion A: Architectural Risk & Significance
-- **Highest Priority (Elaboration Phase):** Use cases that exercise critical architectural boundaries, validate client-server communication, or mitigate major technical risks (e.g., core examination catalogue, basic procedure ordering, and SSO authentication).
-- **Secondary Priority (Construction Phase):** Use cases that rely on established architectural patterns without introducing new technical risks (e.g., incident reporting, operational metrics).
+#### 🏗️ Criterion 1: Architectural Significance & Technical Risk
+- **High Priority:** Use cases that exercise core architectural boundaries, validate the Client–Server communication model, define foundational domain entities, or mitigate major technical unknowns. These must be addressed early (Elaboration phase) to stabilize the architectural baseline.
+- **Lower Priority:** Use cases that replicate established architectural patterns or apply standard CRUD mechanics without introducing technical risk.
 
-#### Criterion B: Core Stakeholder Value
-- Priority is granted to workflows that satisfy the primary mission of SESCAM (physician prescription and patient appointment visibility) before secondary tracking or analytical reporting capabilities.
+#### 💼 Criterion 2: Core Stakeholder Value
+- **High Priority:** Use cases that deliver the primary, non-negotiable capabilities of the system (e.g., ordering a diagnostic procedure, booking an appointment slot, or viewing completed diagnostic records).
+- **Lower Priority:** Use cases that provide administrative analytics, optional surveys, or secondary enhancements that do not block core operations.
 
-#### Criterion C: Precedence & Dependency Hierarchy
-- **Strict Precedence Rule:** If Use Case $B$ consumes data or services produced by Use Case $A$, then Use Case $A$ **must be scheduled in an earlier or concurrent iteration**.
-  - *Example:* `UC-PHY-01 (Order Procedure)` depends on `Catalogue Management`; therefore, the Catalogue must be established before order entry can be realized.
-  - *Example:* `UC-PHY-04 (Diagnostic Reporting)` depends on `UC-PHY-05 (Procedure Execution)`; reporting cannot be scheduled prior to execution.
+#### 🔗 Criterion 3: Dependency & Precedence Hierarchy
+- **Rule of Strict Precedence:** If Use Case $B$ requires domain data, state transitions, or interfaces produced by Use Case $A$, then Use Case $A$ **must be assigned a higher priority tier** and scheduled in an earlier iteration.
+  - *Example:* An order cannot be executed or reported if the procedure prescription use case has not been implemented first.
 
 ---
 
-### 3. Iteration Lifecycle Allocation Framework
-Following the course project guidelines:
-* **Iteration 0 (Inception Phase):** Architectural baseline, SCM plan (Git Flow, SemVer), toolchain setup, requirements inventory, and baseline budgeting (€1,000 fixed human cost).
-* **Iterations 1 to $N-1$ (Elaboration & Construction Phases):** Realization of individual, prioritized use cases as independent Maven submodules adhering to SOLID design principles and interface contracts.
-* **Iteration $N$ (Transition Phase):** Multi-module integration, end-to-end regression testing, deployment packaging, user manual authoring, and post-mortem analysis (€2,000 fixed human cost).
+### 2. Priority Levels
+
+Based on the combined evaluation of the three criteria above, each Use Case is categorized into one of three priority tiers:
+
+| Priority Level | Category | Criteria Definition | Iteration Target |
+| :---: | :--- | :--- | :---: |
+| **High** | **Architectural & Essential** | High architectural impact, high technical risk, or critical stakeholder value. Foundational for subsequent use cases. | **Early Iterations** (Elaboration Phase) |
+| **Medium** | **Operational & Workflows** | High stakeholder value with low/moderate technical risk. Builds directly upon the stabilized architectural baseline. | **Intermediate Iterations** (Construction Phase) |
+| **Low** | **Supplementary & Analytics** | Low technical risk, supplementary functionality, operational metrics, or enhancements. Can be deferred without impacting core system viability. | **Late Iterations** (Late Construction) |
+
+---
+
+### 3. Impact on Project Planning
+Under the project's $1\text{ UC} : 1\text{ Iteration}$ baseline heuristic:
+1. **Iterations 1 to $N-1$** are sorted strictly in descending order of priority, respecting technical dependencies.
+2. No iteration may be planned without all its prerequisite use cases having been implemented and tested in prior iterations.
