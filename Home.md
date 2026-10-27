@@ -19,7 +19,7 @@
 ## 📌 Project Overview
 Welcome to the official repository wiki of **Group A1.01**. We are a team of 3rd-year Computer Science and Engineering students at the Superior School of Informatics (ESI), Ciudad Real.
 
-Our objective is to design, architect, and develop a **Comprehensive Management System for Radiodiagnostics and Medical Imaging** for **SESCAM**. The system streamlines clinical departmental workflows, centralizes radiological examination management, enables multi-modality procedure ordering, incorporates DICOM-compliant medical image visualization, and interfaces seamlessly with hospital EHR platforms using international healthcare interoperability standards (HL7, FHIR, DICOM).
+Our objective is to design, architect, and develop a **Comprehensive Management System for Radiodiagnostics and Medical Imaging** for **SESCAM**. The system streamlines clinical departmental workflows, centralizes radiological examination management, enables multi-modality procedure ordering, incorporates DICOM-compliant medical image visualization, and interfaces seamlessly with hospital EHR platforms using international healthcare interoperability standards.
 
 ---
 
