@@ -39,16 +39,16 @@ In strict adherence to the course specification, this repository wiki serves as 
 
 | Member | Role / Primary Focus | Institutional Email | LinkedIn |
 | :--- | :--- | :---: | :---: |
-| **Patricia Camacho Rivallo** | Project Coordinator & SCM Lead | `patricia.camacho@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com) |
-| **Åsta Emilie Bergum** | Meeting Documentation & Planning Lead | `astaemilie.bergum@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com) |
+| **Patricia Camacho Rivallo** | Project Coordinator | `patricia.camacho@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com) |
+| **Åsta Emilie Bergum** | Secretary & Documentation | `AstaEmilie.Bergum@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8) |
 | **Antonio Natán Fechete Carpea** | Administrator Subsystem & Mobile Lead | `antonio.fechete@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com) |
 | **Alba De La Mata Domínguez** | Patient Subsystem & Standards Lead | `alba.mata@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com) |
-| **Victoria Rodríguez Álamo** | Physician Subsystem & Wiki Lead | `victoria.rodriguez5@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com) |
+| **Victoria Rodríguez Álamo** | Wiki Lead & Physician Subsystem | `victoria.rodriguez5@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/victoriardal14/) |
 | **Rafael Camilo Rubio Quintero** | Admissions Subsystem & System Vision | `rafael.rubio@alu.uclm.es` | [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com) |
 
 </div>
 
-> 💡 *Note: To explore individual biographies, detailed skill matrices, and the Code of Conduct, visit [Team-and-Roles](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Team-and-Roles).*
+> 💡 *Note: To explore individual biographies, detailed responsibilities, and our team Code of Conduct, visit [Team-and-Roles](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Team-and-Roles).*
 
 ---
 
