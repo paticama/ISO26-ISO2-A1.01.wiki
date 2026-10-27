@@ -6,15 +6,15 @@ In accordance with the Unified Software Development Process (UP), Use Cases are 
 
 ### 1. Evaluation Criteria
 
-#### 🏗️ Criterion 1: Architectural Significance & Technical Risk
+#### Criterion 1: Architectural Significance & Technical Risk
 - **High Priority:** Use cases that exercise core architectural boundaries, validate the Client–Server communication model, define foundational domain entities, or mitigate major technical unknowns. These must be addressed early (Elaboration phase) to stabilize the architectural baseline.
 - **Lower Priority:** Use cases that replicate established architectural patterns or apply standard CRUD mechanics without introducing technical risk.
 
-#### 💼 Criterion 2: Core Stakeholder Value
+#### Criterion 2: Core Stakeholder Value
 - **High Priority:** Use cases that deliver the primary, non-negotiable capabilities of the system (e.g., ordering a diagnostic procedure, booking an appointment slot, or viewing completed diagnostic records).
 - **Lower Priority:** Use cases that provide administrative analytics, optional surveys, or secondary enhancements that do not block core operations.
 
-#### 🔗 Criterion 3: Dependency & Precedence Hierarchy
+#### Criterion 3: Dependency & Precedence Hierarchy
 - **Rule of Strict Precedence:** If Use Case $B$ requires domain data, state transitions, or interfaces produced by Use Case $A$, then Use Case $A$ **must be assigned a higher priority tier** and scheduled in an earlier iteration.
   - *Example:* An order cannot be executed or reported if the procedure prescription use case has not been implemented first.
 
