@@ -1,6 +1,6 @@
 # Project Templates and Standards
 
-This page provides the standardized templates for team **ISO26-ISO2-A1.01**. All team members must adhere to these templates when documenting meetings, capturing use cases, and conducting team check-ins.
+This page provides the standardized templates for **ISO26-ISO2-A1.01 team**. All team members must adhere to these templates when documenting meetings, capturing use cases, and conducting team check-ins.
 
 ---
 
