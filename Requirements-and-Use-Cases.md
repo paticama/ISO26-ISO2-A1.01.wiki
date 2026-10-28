@@ -1,4 +1,4 @@
-## 🎯 Use Case Prioritization Criteria
+## Use Case Prioritization Criteria
 
 In accordance with the Unified Software Development Process (UP), Use Cases are prioritized to govern their allocation across development iterations. Prioritization is established by evaluating each Use Case against three foundational engineering criteria:
 
