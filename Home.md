@@ -41,7 +41,7 @@ In strict adherence to the course specification, this repository wiki serves as 
 | :--- | :---: | :---: | :---: |
 | **Patricia Camacho Rivallo** | Project Coordinator | — | — |
 | **Åsta Emilie Bergum** | Secretary | `AstaEmilie.Bergum@alu.uclm.es` | [Profile](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8) |
-| **Antonio Natán Fechete Carpea** | — | — | — |
+| **Antonio Natán Fechete Carpea** | — | `antonionatan.fechete1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/) |
 | **Alba De La Mata Domínguez** | — | — | — |
 | **Victoria Rodríguez Álamo** | — | `victoria.rodriguez5@alu.uclm.es` | [Profile](https://www.linkedin.com/in/victoriardal14/) |
 | **Rafael Camilo Rubio Quintero** | — | `Rafaelcamilo.rubio1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a) |
