@@ -80,48 +80,60 @@ This page provides the standardized templates for **ISO26-ISO2-A1.01 team**. All
 
 # Template 2: Use Case Specification Structure
 
-> **Purpose:** Formal template for specifying use cases, matching the team standard.
+> **Purpose:** Standard specification template for each use case, aligned with the repository's GitHub Issue template.
 
-### System Functional Requirements for [Actor]
-| ID | Description | Dependencies | Priority |
-| :--- | :--- | :---: | :---: |
-| **FR-01** | The system must [action/behavior] | - | [High / Medium / Low] |
-| **FR-02** | The system must [action/behavior] | FR-01 | [High / Medium / Low] |
-| **FR-03** | The system must [action/behavior] | FR-01 | [High / Medium / Low] |
+# CUxx – [Use Case Name] (module vX.Y.Z)
 
----
+## Use Case
+- **UC:** `UC-[ROLE]-[NUMBER]` (e.g., `UC-PHY-01`)
+- **RF:** `FR-[ROLE]-[XX]`, `FR-[ROLE]-[YY]`, ...
+- **Phase:** [Inception / Elaboration / Construction / Transition]
+- **Module:** `sescam-[module-name]` (vX.Y.Z)
+- **Minutes:** [Link to Meeting Minutes](Minutes-of-meetings)
+- **Actor:** [Primary Actor Name] (Generalization: [Inheritance or N/A])
+- **Secondary Actors:** [External systems, e.g., EHR, RIS/PACS, Admissions]
+- **Description:** [Concise description of what the use case achieves]
+- **Preconditions:**
+  1. [Precondition 1, e.g., User authenticated via corporate SSO]
+  2. [Precondition 2]
+- **Postconditions:**
+  1. [Postcondition 1, e.g., Entity persisted in database with status X]
+  2. [Postcondition 2, e.g., Event notification triggered]
+- **Main Success Scenario (Client–Server Interaction Flow):**
+  1. **[Client]** Actor requests the action from the UI interface.
+  2. **[Server]** System retrieves required data/catalogue and returns DTO to client.
+  3. **[Client]** Renders form/view; actor enters input data.
+  4. **[Client]** Performs local form validation and builds request payload.
+  5. **[Client -> Server]** Submits request DTO to the server.
+  6. **[Server]** Validates business rules, constraints, and security permissions.
+  7. **[Server]** Persists entity, logs audit record, and triggers integration events.
+  8. **[Client]** Receives response and displays success confirmation with ID.
+- **Alternative / Exception Flows:**
+  - **[Step #]a. [Alternative / Special condition]:** [Alternative flow description]
+  - **[Step #]b. [Exception / Error condition]:** [Error handling and recovery description]
 
-### Actor Definition
-- **Actor Role:** [e.g., Physician User / Patient User]
-- **Generalization (Inheritance):** [e.g., Inherits all functional capabilities from Base User role, or None]
+## RADIT Disciplines
+- [x] Requirements: Elicit, specify, and prioritize functional requirements and use case flows.
+- [ ] Architecture: Model domain class diagrams and sequence diagrams in Visual Paradigm / PlantUML.
+- [ ] Design: Define Java service interfaces (`api` package) and DTO contracts.
+- [ ] Implementation: Implement service classes and REST controllers in OpenJDK 17/21.
+- [ ] Testing: Automated unit and integration test suites (JUnit 5 + Mockito).
 
----
+## Contracts and Interfaces
+- `es.uclm.esi.sescam.[module].api.[ServiceName]`
+- `[Action]RequestDTO`, `[Action]ResponseDTO`
 
-### [UC-ID]: [Use Case Name]
-- **ID:** `[UC-ID]` (e.g., `UC-PHY-01`)
-- **Primary Actor:** [Primary Actor Name]
-- **Secondary Actors:** [External systems or other roles, e.g., EHR / RIS/PACS]
-- **Description:** [Brief description of the action and goal]
+## Acceptance Criteria
+- [ ] Specification approved in accordance with team template.
+- [ ] Business rules and safety constraints verified.
+- [ ] 100% passage of automated unit tests.
 
-#### Preconditions:
-1. [Precondition 1: e.g., User is authenticated via corporate SSO]
-2. [Precondition 2: e.g., Target record/patient is selected]
+## Decisions (DECISIONS.md)
+- Complies with **ADR-001** (Unified Process), **ADR-003** (Interface-Driven Decoupling), etc.
 
-#### Postconditions:
-1. [Postcondition 1: e.g., Action registered and persisted in system]
-2. [Postcondition 2: e.g., Next workflow/notification triggered]
-
-#### Main Success Scenario:
-1. The [Actor] selects the option to [action].
-2. The system displays [information / catalogue / form].
-3. The [Actor] inputs or selects [data].
-4. The system validates [rules / constraints].
-5. The [Actor] confirms and submits [request].
-6. The system records [data] and updates the status to [Status].
-
-#### Alternative / Exception Flows:
-- **[Step #]a. [Condition / Special requirement]:** The system [alternative action].
-- **[Step #]b. [Exception / Error detected]:** The system warns the [Actor] of [issue] and [action required to recover or cancel].
+## Effort Estimation
+- **Estimated effort without AI:** [X] hours
+- **Estimated effort with AI (Copilot):** [Y] hours
 
 ---
 
