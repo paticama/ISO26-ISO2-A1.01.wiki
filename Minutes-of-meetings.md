@@ -10,7 +10,8 @@ This section contains the formal minutes (*actas de reunión*) for all collabora
 | :-: | :--- | :-: | :-: | :-: | :-: |
 | [**1**](#meeting-1-introductory--project-kick-off) | **Introductory & Project Kick-off** | 13/10/2026 | 18:30 – 19:50 | DAI Meeting Room | Closed |
 | [**2**](#meeting-2-iterations-outline-and-development-plan) | **Iterations Outline & Development Plan** | 21/10/2026 | 11:30 – 12:50 | DAI Meeting Room | Closed |
-| **3** | *Review of Decisions, POM Delegation & Iterations* | 28/10/2026 | 13:00 – 14:30 | DAI Meeting Room | Scheduled |
+| [**3**](#meeting-3-planning-of-use-cases-and-experimental-planning) | **Planning of Use Cases & Experimental Planning** | 28/10/2026 | 13:20 – 14:50 | DAI Meeting Room | Closed |
+| **4** | *Use Cases Review & Iteration Backlog* | 11/11/2026 | 13:00 – 14:30 | DAI Meeting Room | Scheduled |
 
 ---
 
@@ -180,6 +181,97 @@ This section contains the formal minutes (*actas de reunión*) for all collabora
 4. Discussion and delegation of the root `pom.xml` multi-module setup.
 5. Q&A and team reflection.
 6. Emotional report using the Emotions Wheel.
+
+---
+
+# Meeting #3: Planning of Use Cases and Experimental Planning
+
+### Overview
+- **Date:** October 28, 2026
+- **Time:** 13:20 – 14:50 (Duration: 1h 30m)
+- **Location:** DAI Meeting Room
+- **Objective:** Plan use case breakdown, enforce standard ISO/IEC/IEEE 29148 prioritization, establish Git branching strategy, and structure official communication channels.
+
+---
+
+### Attendance
+| Member | Status | Role / Responsibility |
+| :--- | :---: | :--- |
+| **Patricia Camacho Rivallo** | Present | Project Coordinator / Non-functional Requirements |
+| **Åsta Emilie Bergum** | Present | Meeting Documentation & Agenda Lead |
+| **Antonio Natán Fechete Carpea** | Present | System Administrator Requirements |
+| **Alba De La Mata Domínguez** | Absent (Medical note) | Patient Requirements Lead |
+| **Victoria Rodríguez Álamo** | Present | Physician Requirements & Wiki Lead |
+| **Rafael Camilo Rubio Quintero** | Present | Administrative Requirements Lead |
+
+---
+
+### Review of Previous Decisions & Tasks
+- **Alba:** Finished initial requirements. Format requires restructuring to High/Medium/Low standard.
+- **Victoria:** Completed Physician requirements and initial 6 use cases.
+- **Antonio:** Requirements captured; format requires standardization to High/Medium/Low.
+- **Rafa:** Administrative requirements captured; format requires standardization to High/Medium/Low.
+- **Patricia:** Coordinating issue allocation and Non-Functional Requirements.
+
+---
+
+### Agenda
+1. Review of decisions and action items from prior meeting.
+2. Review and feedback of completed tasks (all 4 user roles finalized).
+3. Outline of development iterations and milestone calendar.
+4. Discussion and delegation of root `pom.xml` multi-module setup.
+5. Q&A and team reflection.
+6. Emotional report using the Emotions Wheel.
+
+---
+
+### Topics Discussed
+1. **Lecturer Feedback & Official Communication Channels:** Shifted all official team communications to Microsoft Teams. Patricia created the official Teams workspace.
+2. **Meeting Schedule Adjustment:** Due to the Santa Tecla festivities, no formal meeting will take place the following week unless an emergency arises. The next regular meeting is set for November 11, 2026, at 13:00–14:30 in the DAI room.
+3. **Estimated Weekly Workload:** Baseline expected project workload established at approximately 7 billable/study hours per member per week.
+4. **Functional Requirements Review:** Currently, 75 total requirements have been identified across the four user roles. Emphasized the necessity of documenting both Client and Server views for each requirement.
+5. **Prioritization Consistency (ISO/IEC/IEEE 29148):** Addressed inconsistencies in priority labeling. Mandated that all members use strict `High`, `Medium`, `Low` categories in compliance with ISO/IEC/IEEE 29148. Members with non-compliant tables (Alba, Antonio, Rafa) must correct them immediately (deadline: 28.10.2026 at 00:00).
+6. **Non-Functional Requirements:** Patricia assigned to elicit and structure the Non-Functional Requirements inventory by 00:00 tonight.
+7. **Use Case Delegation & Workload Estimation:** Moving from requirements to use cases. Preliminary estimate of ~120 use cases in total for the complete system. In full development, this implies ~30 use cases per week (~5 per person per week). Each use case will correspond to a GitHub Issue and will be verified by Patricia and Åsta.
+8. **Branching Workflow:** Ratified individual personal branches branched off `features` (`CU00-[Name]`). Reminded team to close issues with explanatory comments once deliverables are merged.
+
+---
+
+### Ratified Decisions
+* **Communication Channel:** All official project communication is consolidated in Microsoft Teams.
+* **Next Coordination Meeting:** November 11, 2026, 13:00–14:30 at DAI (emergency meetings only if strictly necessary).
+* **Prioritization Standard:** Adoption of ISO/IEC/IEEE 29148 priority categories: `High`, `Medium`, and `Low`.
+* **Templates & SCM Standards:** All use cases must strictly follow the repository template.
+* **Branching Model:** Each member must create their personal branch from `features` by November 4, 2026.
+
+---
+
+### Delegation of Tasks (Action Items)
+| Member | Assigned Task / Deliverable | Deadline | Related Issue |
+| :--- | :--- | :---: | :---: |
+| **Patricia Camacho Rivallo** | Elicit Non-Functional Requirements & create issue tickets | 28/10/2026 | — |
+| **Åsta Emilie Bergum** | Record and structure Meeting #3 minutes | 04/11/2026 | — |
+| **Antonio Natán Fechete Carpea** | Standardize requirements & specify Administrator use cases | 04/11/2026 | — |
+| **Alba De La Mata Domínguez** | Standardize requirements & specify Patient use cases | 04/11/2026 | — |
+| **Victoria Rodríguez Álamo** | Specify Physician use cases in repository and link to issues | 04/11/2026 | — |
+| **Rafael Camilo Rubio Quintero** | Standardize requirements & specify Administrative use cases | 04/11/2026 | — |
+
+---
+
+### Team Check-in (Emotional Report)
+- **Åsta:** Fearful, anxious, overwhelmed.
+- **Patricia:** Stressed-out yet collaborative and lucky with team dynamics.
+- **Rafael:** Stressed with multi-course workload, managing through hobbies/videogames.
+- **Antonio / Alba / Victoria:** Checked in with team.
+
+---
+
+### Agenda for Next Meeting (11/11/2026, 13:00 – 14:30 at DAI)
+1. Review of decisions and action items from prior meeting.
+2. Review and feedback of completed use case specifications across all 4 roles.
+3. Outline and plan of development regarding use cases and iteration milestones.
+4. Q&A and team reflection.
+5. Emotional report using the Emotions Wheel.
 
 ---
 
