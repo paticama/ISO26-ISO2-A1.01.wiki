@@ -262,7 +262,9 @@ This section contains the formal minutes (*actas de reunión*) for all collabora
 - **Åsta:** Fearful, anxious, overwhelmed.
 - **Patricia:** Stressed-out yet collaborative and lucky with team dynamics.
 - **Rafael:** Stressed with multi-course workload, managing through hobbies/videogames.
-- **Antonio / Alba / Victoria:** Checked in with team.
+- **Antonio:**
+- **Alba:**
+- **Victoria:** Lost, stressed.
 
 ---
 
