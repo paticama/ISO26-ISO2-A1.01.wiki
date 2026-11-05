@@ -10,12 +10,12 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01 team** for Software 
 
 | Member | Role | Institutional Email | LinkedIn |
 | :--- | :---: | :---: | :---: |
-| **Patricia Camacho Rivallo** | **Project Coordinator** | — | — |
+| **Patricia Camacho Rivallo** | **Project Coordinator** | `Patricia.Camacho4@alu.uclm.es` | [Profile](https://www.linkedin.com/in/patricia-camacho-rivallo-7985b227a) |
 | **Åsta Emilie Bergum** | **Secretary** | `AstaEmilie.Bergum@alu.uclm.es` | [Profile](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8) |
-| **Antonio Natán Fechete Carpea** | — | `antonionatan.fechete1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/) |
-| **Alba De La Mata Domínguez** | — | — | — |
-| **Victoria Rodríguez Álamo** | — | `victoria.rodriguez5@alu.uclm.es` | [Profile](https://www.linkedin.com/in/victoriardal14/) |
-| **Rafael Camilo Rubio Quintero** | — | `Rafaelcamilo.rubio1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a) |
+| **Antonio Natán Fechete Carpea** | **System Administrator Subsystem Lead** | `antonionatan.fechete1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/) |
+| **Alba De La Mata Domínguez** | **Patient Subsystem Lead** | — | — |
+| **Victoria Rodríguez Álamo** | **Physician Subsystem & Wiki Lead** | `victoria.rodriguez5@alu.uclm.es` | [Profile](https://www.linkedin.com/in/victoriardal14/) |
+| **Rafael Camilo Rubio Quintero** | **Administrative Subsystem Lead** | `Rafaelcamilo.rubio1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a) |
 
 </div>
 
@@ -25,9 +25,10 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01 team** for Software 
 
 ### Patricia Camacho Rivallo
 - **Role:** Project Coordinator
-- **Email:** —
-- **LinkedIn:** —
-- **Focus Areas:** General project supervision, instructor liaison, repository governance under Git Flow, and issue tracking.
+- **Email:** `Patricia.Camacho4@alu.uclm.es`
+- **LinkedIn:** [Profile](https://www.linkedin.com/in/patricia-camacho-rivallo-7985b227a)
+- **Focus Areas:** General project supervision, instructor liaison, repository governance under Git Flow, issue tracking, and non-functional requirements.
+- **Biography:** Hii! I'm Patricia Camacho Rivallo and I'm the coordinator for this project. I'm a third-year Computer Engineering student. I enjoy looking at the hardware side of computing, or, as I like to call it affectionately, *"Ingeniería de cacharritos / gadget engineering"*. When I'm not messing around with computers and devices, I enjoy painting, playing my bass guitar, and playing videogames. I'm also part of the Delegación de Alumnos de Informática (DAI).
 
 ---
 
@@ -36,38 +37,42 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01 team** for Software 
 - **Email:** `AstaEmilie.Bergum@alu.uclm.es`
 - **LinkedIn:** [Profile](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8)
 - **Focus Areas:** Documentation integrity, capturing official meeting minutes, structuring agendas, monitoring weekly decisions, and recording team check-ins.
+- **Biography:** 
 
 ---
 
 ### Antonio Natán Fechete Carpea
-- **Role:** —
+- **Role:** System Administrator Subsystem Lead
 - **Email:** `antonionatan.fechete1@alu.uclm.es`
 - **LinkedIn:** [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/)
-- **Focus Areas:** —
+- **Focus Areas:** System administrator functional requirements and use cases, system parameter configuration, role-based access control, security auditing, and external hospital integrations.
+- **Biography:** 
 
 ---
 
 ### Alba De La Mata Domínguez
-- **Role:** —
+- **Role:** Patient Subsystem Lead
 - **Email:** —
 - **LinkedIn:** —
-- **Focus Areas:** —
+- **Focus Areas:** Patient functional requirements and use cases, patient appointment portal, notifications, and satisfaction surveys.
+- **Biography:** 
 
 ---
 
 ### Victoria Rodríguez Álamo
-- **Role:** —
+- **Role:** Physician Subsystem & Wiki Lead
 - **Email:** `victoria.rodriguez5@alu.uclm.es`
 - **LinkedIn:** [Profile](https://www.linkedin.com/in/victoriardal14/)
-- **Focus Areas:** —
-
+- **Focus Areas:** Physician subsystem requirements and use cases, radiodiagnostic procedure prescription, clinical report authoring, bidirectional traceability, and repository wiki management.
+- **Biography:** 
 ---
 
 ### Rafael Camilo Rubio Quintero
-- **Role:** —
+- **Role:** Administrative Subsystem Lead
 - **Email:** `Rafaelcamilo.rubio1@alu.uclm.es`
 - **LinkedIn:** [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a)
-- **Focus Areas:** —
+- **Focus Areas:** Administrative subsystem functional requirements and use cases, patient admission/discharge management, physician worklist scheduling, and waitlist prioritization.
+- **Biography:** 
 
 ---
 
