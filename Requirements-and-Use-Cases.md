@@ -33,7 +33,7 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (Systems and software engineering
 
 ## 2. Functional Requirements Catalogue
 
-### 2.1 Patient Subsystem (Lead: Alba De La Mata Domínguez)
+### 2.1 Patient Subsystem
 
 | ID | Functional Requirement Description | Dependencies | Priority | Realizing Use Case(s) |
 | :--- | :--- | :---: | :---: | :--- |
@@ -57,7 +57,7 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (Systems and software engineering
 
 ---
 
-### 2.2 Physician Subsystem (Lead: Victoria Rodríguez Álamo)
+### 2.2 Physician Subsystem
 
 | ID | Functional Requirement Description | Dependencies | Priority | Realizing Use Case(s) |
 | :--- | :--- | :---: | :---: | :--- |
@@ -84,7 +84,7 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (Systems and software engineering
 
 ---
 
-### 2.3 Administrative Subsystem (Lead: Rafael Camilo Rubio Quintero)
+### 2.3 Administrative Subsystem
 
 | ID | Functional Requirement Description | Dependencies | Priority | Realizing Use Case(s) |
 | :--- | :--- | :---: | :---: | :--- |
@@ -103,7 +103,7 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (Systems and software engineering
 
 ---
 
-### 2.4 System Administrator Subsystem (Lead: Antonio Natán Fechete Carpea)
+### 2.4 System Administrator Subsystem
 
 | ID | Functional Requirement Description | Dependencies | Priority | Realizing Use Case(s) |
 | :--- | :--- | :---: | :---: | :--- |
@@ -140,7 +140,7 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (Systems and software engineering
 
 The complete inventory of 63 Use Cases registered across the team in GitHub Issues is structured as follows:
 
-### 3.1 Physicians (Victoria Rodríguez Álamo)
+### 3.1 Physicians
 | CU Code | GitHub Issue | Title | Module | Phase | Priority |
 | :---: | :---: | :--- | :--- | :---: | :---: |
 | `CU-PHY-01` | [#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19) | Order and Prescribe Diagnostic Procedure | `sescam-order-entry` | Inception | High |
@@ -150,7 +150,7 @@ The complete inventory of 63 Use Cases registered across the team in GitHub Issu
 | `CU-PHY-05` | [#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23) | Log Procedure Execution Details and Clinical/Operational Incidents | `sescam-execution-reporting` | Inception | High |
 | `CU-PHY-06` | [#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24) | Consult Operational Metrics on Orders | `sescam-analytics` | Inception | Low |
 
-### 3.2 Administrative Staff (Rafael Camilo Rubio Quintero)
+### 3.2 Administrative Staff
 | CU Code | GitHub Issue | Title | Module | Phase | Priority |
 | :---: | :---: | :--- | :--- | :---: | :---: |
 | `CU01` | [#25](https://github.com/paticama/ISO26-ISO2-A1.01/issues/25) | Register Patient | `Administrative` | Inception | High |
@@ -173,7 +173,7 @@ The complete inventory of 63 Use Cases registered across the team in GitHub Issu
 | `CU18` | [#42](https://github.com/paticama/ISO26-ISO2-A1.01/issues/42) | Cancel Appointment | `Administrative` | Inception | Medium |
 | `CU19` | [#43](https://github.com/paticama/ISO26-ISO2-A1.01/issues/43) | View Patient Calendar | `Administrative` | Inception | Medium |
 
-### 3.3 System Administrators (Antonio Natán Fechete Carpea)
+### 3.3 System Administrators
 | CU Code | GitHub Issue | Title | Module | Phase | Priority |
 | :---: | :---: | :--- | :--- | :---: | :---: |
 | `CU01` | [#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44) | Configure System Parameters | `Administrators` | Inception | High |
@@ -203,7 +203,7 @@ The complete inventory of 63 Use Cases registered across the team in GitHub Issu
 | `CU25` | [#68](https://github.com/paticama/ISO26-ISO2-A1.01/issues/68) | View Usage Analytics | `Administrators` | Inception | High |
 | `CU26` | [#69](https://github.com/paticama/ISO26-ISO2-A1.01/issues/69) | Export Aggregated Reports | `Administrators` | Inception | Medium |
 
-### 3.4 Patients (Alba De La Mata Domínguez)
+### 3.4 Patients
 | CU Code | GitHub Issue | Title | Module | Phase | Priority |
 | :---: | :---: | :--- | :--- | :---: | :---: |
 | `CU01` | [#71](https://github.com/paticama/ISO26-ISO2-A1.01/issues/71) | View Scheduled Appointments | `Patient` | Inception | High |
