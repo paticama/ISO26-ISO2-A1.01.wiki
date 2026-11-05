@@ -39,12 +39,12 @@ In strict adherence to the course specification, this repository wiki serves as 
 
 | Member | Role | Institutional Email | LinkedIn |
 | :--- | :---: | :---: | :---: |
-| **Patricia Camacho Rivallo** | Project Coordinator | — | — |
+| **Patricia Camacho Rivallo** | Project Coordinator | — | [Profile](https://www.linkedin.com/in/patricia-camacho-rivallo-7985b227a) |
 | **Åsta Emilie Bergum** | Secretary | `AstaEmilie.Bergum@alu.uclm.es` | [Profile](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8) |
-| **Antonio Natán Fechete Carpea** | — | `antonionatan.fechete1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/) |
-| **Alba De La Mata Domínguez** | — | — | — |
-| **Victoria Rodríguez Álamo** | — | `victoria.rodriguez5@alu.uclm.es` | [Profile](https://www.linkedin.com/in/victoriardal14/) |
-| **Rafael Camilo Rubio Quintero** | — | `Rafaelcamilo.rubio1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a) |
+| **Antonio Natán Fechete Carpea** | System Administrator Subsystem Lead | `antonionatan.fechete1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/) |
+| **Alba De La Mata Domínguez** | Patient Subsystem Lead | — | — |
+| **Victoria Rodríguez Álamo** | Physician Subsystem & Wiki Lead | `victoria.rodriguez5@alu.uclm.es` | [Profile](https://www.linkedin.com/in/victoriardal14/) |
+| **Rafael Camilo Rubio Quintero** | Administrative Subsystem Lead | `Rafaelcamilo.rubio1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a) |
 
 </div>
 
