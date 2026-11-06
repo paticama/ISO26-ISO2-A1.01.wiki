@@ -264,7 +264,7 @@ This section contains the formal minutes (*actas de reunión*) for all collabora
 - **Rafael:** Stressed with multi-course workload, managing through hobbies/videogames.
 - **Antonio:**
 - **Alba:**
-- **Victoria:** Lost, stressed.
+- **Victoria:** Insecure, stressed.
 
 ---
 
