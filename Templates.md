@@ -45,6 +45,8 @@ This page provides the standardized templates for **ISO26-ISO2-A1.01 team**. All
 - [Task 1 Status: Completed / In Progress / Blocked]
 - [Task 2 Status: ...]
 
+### Acknowledgement of errors
+
 ### Agenda
 1. Review of weekly tasks
 2. [Point 2]
