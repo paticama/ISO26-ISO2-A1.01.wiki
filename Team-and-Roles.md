@@ -64,7 +64,7 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01 team** for Software 
 - **Email:** `victoria.rodriguez5@alu.uclm.es`
 - **LinkedIn:** [Profile](https://www.linkedin.com/in/victoriardal14/)
 - **Focus Areas:** Physician subsystem requirements and use cases, radiodiagnostic procedure prescription, clinical report authoring, bidirectional traceability, and repository wiki management.
-- **Biography:** Hi! I'm Victoria Rodríguez Álamo. 
+- **Biography:** Hi! I'm Victoria Rodríguez Álamo. I'm currently in the third course of Computer Engineering, doing the intensification in Software Engineering. Apart from computers, I also like to learn about science, doing sport and going outside to discover new things.
 
 ---
 
