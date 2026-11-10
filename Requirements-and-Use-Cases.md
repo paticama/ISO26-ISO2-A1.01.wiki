@@ -153,20 +153,20 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 
 ### 4.1 Patients
 
-| UC Identifier | GitHub Issue | Title | Submodule | Maven Module | Version | Priority (ISO 29148) |
+| UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) |
 | :---: | :---: | :--- | :--- | :--- | :---: | :---: |
-| `UC-PAT-01` | [#71](https://github.com/paticama/ISO26-ISO2-A1.01/issues/71) | View Scheduled Appointments | Appointment Management | `sescam-patient-portal` | `v0.1.0` | **High** |
-| `UC-PAT-02` | [#72](https://github.com/paticama/ISO26-ISO2-A1.01/issues/72) | Confirm Appointment | Appointment Management | `sescam-patient-portal` | `v0.3.0` | **Medium** |
-| `UC-PAT-03` | [#73](https://github.com/paticama/ISO26-ISO2-A1.01/issues/73) | Request Appointment Rescheduling | Appointment Management | `sescam-patient-portal` | `v0.5.0` | **Low** |
-| `UC-PAT-04` | [#74](https://github.com/paticama/ISO26-ISO2-A1.01/issues/74) | Cancel Appointment | Appointment Management | `sescam-patient-portal` | `v0.3.0` | **Medium** |
-| `UC-PAT-05` | [#75](https://github.com/paticama/ISO26-ISO2-A1.01/issues/75) | Receive Notifications and Reminders | Notification Management | `sescam-patient-portal` | `v0.3.0` | **Medium** |
-| `UC-PAT-06` | [#76](https://github.com/paticama/ISO26-ISO2-A1.01/issues/76) | View Pre-procedure Instructions | Procedure Information | `sescam-patient-portal` | `v0.4.0` | **Medium** |
-| `UC-PAT-07` | [#77](https://github.com/paticama/ISO26-ISO2-A1.01/issues/77) | Check Diagnostic Report Availability | Diagnostic Reports | `sescam-patient-portal` | `v0.2.0` | **High** |
-| `UC-PAT-08` | [#78](https://github.com/paticama/ISO26-ISO2-A1.01/issues/78) | View Historical Diagnostic Records | Diagnostic Records | `sescam-patient-portal` | `v0.2.0` | **High** |
-| `UC-PAT-09` | [#79](https://github.com/paticama/ISO26-ISO2-A1.01/issues/79) | Submit Incident Report | Patient Feedback | `sescam-patient-portal` | `v0.4.0` | **Medium** |
-| `UC-PAT-10` | [#80](https://github.com/paticama/ISO26-ISO2-A1.01/issues/80) | Complete Patient Satisfaction Survey | Patient Feedback | `sescam-patient-portal` | `v0.5.0` | **Low** |
-| `UC-PAT-11` | [#81](https://github.com/paticama/ISO26-ISO2-A1.01/issues/81) | View Clinical Guidelines | Clinical Information | `sescam-patient-portal` | `v0.5.0` | **Low** |
-| `UC-PAT-12` | [#82](https://github.com/paticama/ISO26-ISO2-A1.01/issues/82) | View Follow-up and Checkup Schedule | Follow-up Management | `sescam-patient-portal` | `v0.4.0` | **Medium** |
+| `UC-PAT-01` | [#71](https://github.com/paticama/ISO26-ISO2-A1.01/issues/71) | View Scheduled Appointments | `sescam-patient-portal` | `v0.1.0` | **High** |
+| `UC-PAT-02` | [#72](https://github.com/paticama/ISO26-ISO2-A1.01/issues/72) | Confirm Appointment | `sescam-patient-portal` | `v0.3.0` | **Medium** |
+| `UC-PAT-03` | [#73](https://github.com/paticama/ISO26-ISO2-A1.01/issues/73) | Request Appointment Rescheduling | `sescam-patient-portal` | `v0.5.0` | **Low** |
+| `UC-PAT-04` | [#74](https://github.com/paticama/ISO26-ISO2-A1.01/issues/74) | Cancel Appointment | `sescam-patient-portal` | `v0.3.0` | **Medium** |
+| `UC-PAT-05` | [#75](https://github.com/paticama/ISO26-ISO2-A1.01/issues/75) | Receive Notifications and Reminders | `sescam-patient-portal` | `v0.3.0` | **Medium** |
+| `UC-PAT-06` | [#76](https://github.com/paticama/ISO26-ISO2-A1.01/issues/76) | View Pre-procedure Instructions | `sescam-patient-portal` | `v0.4.0` | **Medium** |
+| `UC-PAT-07` | [#77](https://github.com/paticama/ISO26-ISO2-A1.01/issues/77) | Check Diagnostic Report Availability | `sescam-patient-portal` | `v0.2.0` | **High** |
+| `UC-PAT-08` | [#78](https://github.com/paticama/ISO26-ISO2-A1.01/issues/78) | View Historical Diagnostic Records | `sescam-patient-portal` | `v0.2.0` | **High** |
+| `UC-PAT-09` | [#79](https://github.com/paticama/ISO26-ISO2-A1.01/issues/79) | Submit Incident Report | `sescam-patient-portal` | `v0.4.0` | **Medium** |
+| `UC-PAT-10` | [#80](https://github.com/paticama/ISO26-ISO2-A1.01/issues/80) | Complete Patient Satisfaction Survey | `sescam-patient-portal` | `v0.5.0` | **Low** |
+| `UC-PAT-11` | [#81](https://github.com/paticama/ISO26-ISO2-A1.01/issues/81) | View Clinical Guidelines | `sescam-patient-portal` | `v0.5.0` | **Low** |
+| `UC-PAT-12` | [#82](https://github.com/paticama/ISO26-ISO2-A1.01/issues/82) | View Follow-up and Checkup Schedule | `sescam-patient-portal` | `v0.4.0` | **Medium** |
 
 ---
 
