@@ -99,15 +99,15 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 | ID | Functional Requirement Description | Dependencies | Priority | Use Case(s) |
 | :--- | :--- | :---: | :---: | :--- |
-| **FR-01** | The system must manage patient registration | System of patients | High | `UC-AAD-01` (#84) |
-| **FR-02** | The system must manage patient discharge | FR-01 | Medium | `UC-AAD-01` (#84) |
-| **FR-03** | The system must modify patient data | FR-01 | Medium | `UC-AAD-01` (#84) |
-| **FR-04** | The system must manage the schedule of physicians | System of physicians | High | `UC-AAD-02` (#85) |
-| **FR-05** | The system must cancel the schedule of a physician | System of physicians & FR-04 | Medium | `UC-AAD-02` (#85) |
-| **FR-06** | The system must handle the rescheduling of a physician's schedule | System of physicians & FR-04 | Medium | `UC-AAD-02` (#85) |
-| **FR-07** | The system must manage the schedule of medical staff | — | Medium | `UC-AAD-02` (#85) |
-| **FR-08** | The system must manage the worklist of medical staff | — | High | `UC-AAD-04` (#87) |
-| **FR-09** | The system must generate reports evaluating schedule occupancy rates, patient waiting times, and appointment cancellations. | — | High | `UC-AAD-06` (#89) |
+| **FR-AAD-01** | The system must manage patient registration | System of patients | High | `UC-AAD-01` (#84) |
+| **FR-AAD-02** | The system must manage patient discharge | FR-01 | Medium | `UC-AAD-01` (#84) |
+| **FR-AAD-03** | The system must modify patient data | FR-01 | Medium | `UC-AAD-01` (#84) |
+| **FR-AAD-04** | The system must manage the schedule of physicians | System of physicians | High | `UC-AAD-02` (#85) |
+| **FR-AAD-05** | The system must cancel the schedule of a physician | System of physicians & FR-04 | Medium | `UC-AAD-02` (#85) |
+| **FR-AAD-06** | The system must handle the rescheduling of a physician's schedule | System of physicians & FR-04 | Medium | `UC-AAD-02` (#85) |
+| **FR-AAD-07** | The system must manage the schedule of medical staff | — | Medium | `UC-AAD-02` (#85) |
+| **FR-AAD-08** | The system must manage the worklist of medical staff | — | High | `UC-AAD-04` (#87) |
+| **FR-AAD-09** | The system must generate reports evaluating schedule occupancy rates, patient waiting times, and appointment cancellations. | — | High | `UC-AAD-06` (#89) |
 | **FR-10** | The system must manage the patient waitlist | FR-01 | Medium | `UC-AAD-03` (#86) |
 | **FR-11** | The system must manage patient priority | FR-10 | Low | `UC-AAD-03` (#86) |
 | **FR-12** | The system must manage the patient calendar | FR-01 | Medium | `UC-AAD-05` (#88) |
