@@ -40,11 +40,11 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 ---
 
-## 3. Functional Requirements Catalogue
+## 3. Functional Requirements
 
-### 3.1 Patient Subsystem (Lead: Alba De La Mata Domínguez)
+### 3.1 Patient
 
-| ID | Functional Requirement Description | Dependencies | Priority | Realizing Macro Use Case(s) |
+| ID | Functional Requirement Description | Dependencies | Priority | Use Case(s) |
 | :--- | :--- | :---: | :---: | :--- |
 | **FR-PAT-01** | The system must display the scheduled appointments of the patient | — | High | `UC-PAT-01` (#71) |
 | **FR-PAT-02** | The system must display information about a scheduled appointment | FR-PAT-01 | High | `UC-PAT-01` (#71) |
@@ -66,9 +66,9 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 ---
 
-### 3.2 Physician Subsystem (Lead: Victoria Rodríguez Álamo)
+### 3.2 Physician
 
-| ID | Functional Requirement Description | Dependencies | Priority | Realizing Macro Use Case(s) |
+| ID | Functional Requirement Description | Dependencies | Priority | Use Case(s) |
 | :--- | :--- | :---: | :---: | :--- |
 | **FR-PHY-01** | The system shall enable physicians to prescribe multi-modality diagnostic imaging procedures | — | High | `UC-PHY-01` (#19) |
 | **FR-PHY-02** | The system shall capture diagnostic procedure requests with priority levels and clinical justifications | FR-PHY-01 | High | `UC-PHY-01` (#19) |
@@ -93,9 +93,9 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 ---
 
-### 3.3 Administrative Subsystem (Lead: Rafael Camilo Rubio Quintero)
+### 3.3 Administrative
 
-| ID | Functional Requirement Description | Dependencies | Priority | Realizing Macro Use Case(s) |
+| ID | Functional Requirement Description | Dependencies | Priority | Use Case(s) |
 | :--- | :--- | :---: | :---: | :--- |
 | **FR-01** | The system must manage patient registration | System of patients | High | `UC-AAD-01` (#84) |
 | **FR-02** | The system must manage patient discharge | FR-01 | Medium | `UC-AAD-01` (#84) |
@@ -112,9 +112,9 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 ---
 
-### 3.4 System Administrator Subsystem (Lead: Antonio Natán Fechete Carpea)
+### 3.4 System Administrator
 
-| ID | Functional Requirement Description | Dependencies | Priority | Realizing Macro Use Case(s) |
+| ID | Functional Requirement Description | Dependencies | Priority | Use Case(s) |
 | :--- | :--- | :---: | :---: | :--- |
 | **FR-ADM-01** | The system must manage system parameter configurations | — | High | `UC-SYS-01` (#44) |
 | **FR-ADM-02** | The system must manage the catalogue and attributes of examination types | FR-ADM-01 | High | `UC-SYS-01` (#44) |
@@ -145,46 +145,11 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 ---
 
-## 4. Team Use Cases Master Index
+## 4. Use Cases
 
 The complete consolidated inventory of Macro Use Cases registered across the team in GitHub Issues is structured as follows:
 
-### 4.1 Physicians (Lead: Victoria Rodríguez Álamo)
-| UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) |
-| :---: | :---: | :--- | :--- | :---: | :---: |
-| `UC-PHY-01` | [#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19) | Order and Prescribe Diagnostic Procedure | `sescam-order-entry` | `v0.1.0` | **High** |
-| `UC-PHY-02` | [#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20) | Order Periodic Follow-up Surveillance Procedure | `sescam-order-entry` | `v0.2.0` | **Low** |
-| `UC-PHY-03` | [#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21) | Manage Orders and Consult Clinical Execution Schedules | `sescam-order-entry` | `v0.3.0` | **Medium** |
-| `UC-PHY-04` | [#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22) | Author, Edit, and Review Diagnostic Reports and Medical Images | `sescam-execution-reporting` | `v0.1.0` | **High** |
-| `UC-PHY-05` | [#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23) | Log Procedure Execution Details and Clinical/Operational Incidents | `sescam-execution-reporting` | `v0.2.0` | **Medium** |
-| `UC-PHY-06` | [#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24) | Consult Operational Metrics on Orders | `sescam-analytics` | `v0.1.0` | **Low** |
-
----
-
-### 4.2 Administrative / Admissions (Lead: Rafael Camilo Rubio Quintero)
-| UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) |
-| :---: | :---: | :--- | :--- | :---: | :---: |
-| `UC-AAD-01` | [#84](https://github.com/paticama/ISO26-ISO2-A1.01/issues/84) | Manage Patient | `sescam-administrative` | `v0.1.0` | **High** |
-| `UC-AAD-02` | [#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85) | Manage Schedules | `sescam-administrative` | `v0.2.0` | **High** |
-| `UC-AAD-03` | [#86](https://github.com/paticama/ISO26-ISO2-A1.01/issues/86) | Manage Waitlist and Priority | `sescam-administrative` | `v0.3.0` | **Medium** |
-| `UC-AAD-04` | [#87](https://github.com/paticama/ISO26-ISO2-A1.01/issues/87) | Manage Daily Worklist | `sescam-administrative` | `v0.4.0` | **High** |
-| `UC-AAD-05` | [#88](https://github.com/paticama/ISO26-ISO2-A1.01/issues/88) | Book Requested Examination | `sescam-administrative` | `v0.5.0` | **Medium** |
-| `UC-AAD-06` | [#89](https://github.com/paticama/ISO26-ISO2-A1.01/issues/89) | Generate Operational Reports | `sescam-administrative` | `v0.6.0` | **High** |
-
----
-
-### 4.3 System Administrators (Lead: Antonio Natán Fechete Carpea)
-| UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) |
-| :---: | :---: | :--- | :--- | :---: | :---: |
-| `UC-SYS-01` | [#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44) | Manage System Configurations & Parameters | `sescam-system-admin` | `v0.1.0` | **High** |
-| `UC-SYS-02` | [#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50) | Manage User Roles & Access Control | `sescam-system-admin` | `v0.2.0` | **High** |
-| `UC-SYS-03` | [#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54) | Audit & Compliance Management | `sescam-system-admin` | `v0.3.0` | **Medium** |
-| `UC-SYS-04` | [#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59) | Manage External Integrations & Interoperability | `sescam-system-admin` | `v0.4.0` | **High** |
-| `UC-SYS-05` | [#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65) | Generate Statistics & Usage Analytics | `sescam-system-admin` | `v0.5.0` | **Medium** |
-
----
-
-### 4.4 Patients (Lead: Alba De La Mata Domínguez)
+### 4.1 Patients
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) |
 | :---: | :---: | :--- | :--- | :---: | :---: |
 | `UC-PAT-01` | [#71](https://github.com/paticama/ISO26-ISO2-A1.01/issues/71) | View Scheduled Appointments | `sescam-patient-portal` | `v0.2.0` | **High** |
@@ -199,6 +164,41 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 | `UC-PAT-10` | [#80](https://github.com/paticama/ISO26-ISO2-A1.01/issues/80) | Complete Patient Satisfaction Survey | `sescam-patient-portal` | `v0.2.0` | **High** |
 | `UC-PAT-11` | [#81](https://github.com/paticama/ISO26-ISO2-A1.01/issues/81) | View Clinical Guidelines | `sescam-patient-portal` | `v0.2.0` | **Medium** |
 | `UC-PAT-12` | [#82](https://github.com/paticama/ISO26-ISO2-A1.01/issues/82) | View Follow-up and Checkup Schedule | `sescam-patient-portal` | `v0.2.0` | **High** |
+
+---
+
+### 4.2 Physicians
+| UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) |
+| :---: | :---: | :--- | :--- | :---: | :---: |
+| `UC-PHY-01` | [#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19) | Order and Prescribe Diagnostic Procedure | `sescam-order-entry` | `v0.1.0` | **High** |
+| `UC-PHY-02` | [#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20) | Order Periodic Follow-up Surveillance Procedure | `sescam-order-entry` | `v0.2.0` | **Low** |
+| `UC-PHY-03` | [#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21) | Manage Orders and Consult Clinical Execution Schedules | `sescam-order-entry` | `v0.3.0` | **Medium** |
+| `UC-PHY-04` | [#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22) | Author, Edit, and Review Diagnostic Reports and Medical Images | `sescam-execution-reporting` | `v0.1.0` | **High** |
+| `UC-PHY-05` | [#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23) | Log Procedure Execution Details and Clinical/Operational Incidents | `sescam-execution-reporting` | `v0.2.0` | **Medium** |
+| `UC-PHY-06` | [#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24) | Consult Operational Metrics on Orders | `sescam-analytics` | `v0.1.0` | **Low** |
+
+---
+
+### 4.3 Administrative / Admissions
+| UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) |
+| :---: | :---: | :--- | :--- | :---: | :---: |
+| `UC-AAD-01` | [#84](https://github.com/paticama/ISO26-ISO2-A1.01/issues/84) | Manage Patient | `sescam-administrative` | `v0.1.0` | **High** |
+| `UC-AAD-02` | [#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85) | Manage Schedules | `sescam-administrative` | `v0.2.0` | **High** |
+| `UC-AAD-03` | [#86](https://github.com/paticama/ISO26-ISO2-A1.01/issues/86) | Manage Waitlist and Priority | `sescam-administrative` | `v0.3.0` | **Medium** |
+| `UC-AAD-04` | [#87](https://github.com/paticama/ISO26-ISO2-A1.01/issues/87) | Manage Daily Worklist | `sescam-administrative` | `v0.4.0` | **High** |
+| `UC-AAD-05` | [#88](https://github.com/paticama/ISO26-ISO2-A1.01/issues/88) | Book Requested Examination | `sescam-administrative` | `v0.5.0` | **Medium** |
+| `UC-AAD-06` | [#89](https://github.com/paticama/ISO26-ISO2-A1.01/issues/89) | Generate Operational Reports | `sescam-administrative` | `v0.6.0` | **High** |
+
+---
+
+### 4.4 System Administrators
+| UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) |
+| :---: | :---: | :--- | :--- | :---: | :---: |
+| `UC-SYS-01` | [#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44) | Manage System Configurations & Parameters | `sescam-system-admin` | `v0.1.0` | **High** |
+| `UC-SYS-02` | [#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50) | Manage User Roles & Access Control | `sescam-system-admin` | `v0.2.0` | **High** |
+| `UC-SYS-03` | [#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54) | Audit & Compliance Management | `sescam-system-admin` | `v0.3.0` | **Medium** |
+| `UC-SYS-04` | [#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59) | Manage External Integrations & Interoperability | `sescam-system-admin` | `v0.4.0` | **High** |
+| `UC-SYS-05` | [#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65) | Generate Statistics & Usage Analytics | `sescam-system-admin` | `v0.5.0` | **Medium** |
 
 ---
 
