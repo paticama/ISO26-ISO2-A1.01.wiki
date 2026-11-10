@@ -39,10 +39,10 @@ In strict adherence to the course specification, this repository wiki serves as 
 
 | Member | Role | Institutional Email | LinkedIn |
 | :--- | :---: | :---: | :---: |
-| **Patricia Camacho Rivallo** | Project Coordinator | `Patricia.Camacho4@alu.uclm.es` | [Profile](https://www.linkedin.com/in/patricia-camacho-rivallo-7985b227a) |
+| **Patricia Camacho Rivallo** | Project Coordinator | `patricia.camacho4@alu.uclm.es` | [Profile](https://www.linkedin.com/in/patricia-camacho-rivallo-7985b227a) |
 | **Åsta Emilie Bergum** | Secretary | `AstaEmilie.Bergum@alu.uclm.es` | [Profile](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8) |
 | **Antonio Natán Fechete Carpea** | System Administrator Subsystem Lead | `antonionatan.fechete1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/) |
-| **Alba De La Mata Domínguez** | Patient Subsystem Lead | — | — |
+| **Alba de la Mata Domínguez** | Patient Subsystem Lead | `alba.mata2@alu.uclm.es` | [Profile](https://www.linkedin.com/in/alba-de-la-mata-domínguez-734b592a9?utm_source=share_via&utm_content=profile&utm_medium=member_android) |
 | **Victoria Rodríguez Álamo** | Physician Subsystem & Wiki Lead | `victoria.rodriguez5@alu.uclm.es` | [Profile](https://www.linkedin.com/in/victoriardal14/) |
 | **Rafael Camilo Rubio Quintero** | Administrative Subsystem Lead | `Rafaelcamilo.rubio1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a) |
 
