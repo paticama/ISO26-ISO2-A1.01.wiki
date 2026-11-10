@@ -46,23 +46,25 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 | ID | Functional Requirement Description | Dependencies | Priority | Use Case(s) |
 | :--- | :--- | :---: | :---: | :--- |
-| **FR-PAT-01** | The system must display the scheduled appointments of the patient | — | High | `UC-PAT-01` (#71) |
-| **FR-PAT-02** | The system must display information about a scheduled appointment | FR-PAT-01 | High | `UC-PAT-01` (#71) |
-| **FR-PAT-03** | The system must manage the confirmation of a scheduled appointment | FR-PAT-01 | Medium | `UC-PAT-02` (#72) |
-| **FR-PAT-04** | The system must manage the rescheduling requests of a scheduled appointment | FR-PAT-01 | Low | `UC-PAT-03` (#73) |
-| **FR-PAT-05** | The system must manage the cancellation of a scheduled appointment | FR-PAT-01 | Medium | `UC-PAT-04` (#74) |
-| **FR-PAT-06** | The system must send notifications and reminders | — | Medium | `UC-PAT-05` (#75) |
-| **FR-PAT-07** | The system must notify and provide reminders for appointment schedules | FR-PAT-06 | Medium | `UC-PAT-05` (#75) |
-| **FR-PAT-08** | The system must notify and provide reminders for pre-procedure preparation instructions | FR-PAT-06 | Low | `UC-PAT-06` (#76) |
-| **FR-PAT-09** | The system must notify and provide reminders for diagnosis report availability | FR-PAT-06 | Low | `UC-PAT-07` (#77) |
-| **FR-PAT-10** | The system must display the historical records of completed diagnostic procedures | — | High | `UC-PAT-08` (#78) |
-| **FR-PAT-11** | The system must display information about a historical record of completed diagnostic procedures | FR-PAT-10 | High | `UC-PAT-08` (#78) |
-| **FR-PAT-12** | The system must take in incident reports | — | High | `UC-PAT-09` (#79) |
-| **FR-PAT-13** | The system must take in satisfaction surveys | — | High | `UC-PAT-10` (#80) |
-| **FR-PAT-14** | The system must display scheduled follow-up examinations and periodic checkups | FR-PAT-01 | High | `UC-PAT-12` (#82) |
-| **FR-PAT-15** | The system must display information of a scheduled follow-up examination or periodic checkup | FR-PAT-14 | High | `UC-PAT-12` (#82) |
-| **FR-PAT-16** | The system must display clinical guidelines concerning a scheduled follow-up examination or periodic checkup | FR-PAT-15 | Medium | `UC-PAT-11` (#81) |
-| **FR-PAT-17** | The system must display information of a clinical guideline | FR-PAT-16 | Medium | `UC-PAT-11` (#81) |
+| **FR-PAT-01** | The system must display the list of scheduled appointments associated with the patient | — | High | `UC-PAT-01` (#71) |
+| **FR-PAT-02** | The system must display detailed information about a selected scheduled appointment | FR-PAT-01 | High | `UC-PAT-01` (#71) |
+| **FR-PAT-03** | The system must allow the patient to confirm a scheduled appointment | FR-PAT-01 | Medium | `UC-PAT-02` (#72) |
+| **FR-PAT-04** | The system must allow the patient to request the rescheduling of a scheduled appointment | FR-PAT-01 | Low | `UC-PAT-03` (#73) |
+| **FR-PAT-05** | The system must allow the patient to cancel a scheduled appointment | FR-PAT-01 | Medium | `UC-PAT-04` (#74) |
+| **FR-PAT-06** | The system must send automated notifications and reminders to patients regarding relevant events and updates | — | Medium | `UC-PAT-05` (#75) |
+| **FR-PAT-07** | The system must notify patients about their scheduled appointments and send appointment reminders | FR-PAT-06 | Medium | `UC-PAT-05` (#75) |
+| **FR-PAT-08** | The system must send notifications and reminders regarding pre-procedure preparation instructions | FR-PAT-06 | Medium | `UC-PAT-05` (#75) |
+| **FR-PAT-09** | The system must notify patients when their diagnostic reports become available | FR-PAT-06 | Medium | `UC-PAT-05` (#75) |
+| **FR-PAT-10** | The system must allow patients to view pre-procedure preparation instructions associated with their scheduled diagnostic procedures | — | Medium | `UC-PAT-06` (#76) |
+| **FR-PAT-11** | The system must allow patients to check the availability status of their diagnostic reports | — | High | `UC-PAT-07` (#77) |
+| **FR-PAT-12** | The system must display the list of historical records of completed diagnostic procedures associated with the patient | — | High | `UC-PAT-08` (#78) |
+| **FR-PAT-13** | The system must display detailed information about a selected historical diagnostic procedure | FR-PAT-12 | High | `UC-PAT-08` (#78) |
+| **FR-PAT-14** | The system must allow patients to submit incident reports | — | Medium | `UC-PAT-09` (#79) |
+| **FR-PAT-15** | The system must allow patients to complete and submit satisfaction surveys | — | Low | `UC-PAT-10` (#80) |
+| **FR-PAT-16** | The system must display the scheduled follow-up examinations and periodic checkups associated with the patient | FR-PAT-01 | Medium | `UC-PAT-12` (#82) |
+| **FR-PAT-17** | The system must display detailed information about a selected scheduled follow-up examination or periodic checkup | FR-PAT-16 | Medium | `UC-PAT-12` (#82) |
+| **FR-PAT-18** | The system must display clinical guidelines associated with a scheduled follow-up examination or periodic checkup | FR-PAT-17 | Low | `UC-PAT-11` (#81) |
+| **FR-PAT-19** | The system must display detailed information about a selected clinical guideline | FR-PAT-18 | Low | `UC-PAT-11` (#81) |
 
 ---
 
@@ -150,24 +152,26 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 The complete consolidated inventory of Macro Use Cases registered across the team in GitHub Issues is structured as follows:
 
 ### 4.1 Patients
-| UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) |
-| :---: | :---: | :--- | :--- | :---: | :---: |
-| `UC-PAT-01` | [#71](https://github.com/paticama/ISO26-ISO2-A1.01/issues/71) | View Scheduled Appointments | `sescam-patient-portal` | `v0.2.0` | **High** |
-| `UC-PAT-02` | [#72](https://github.com/paticama/ISO26-ISO2-A1.01/issues/72) | Confirm Appointment | `sescam-patient-portal` | `v0.3.0` | **Medium** |
-| `UC-PAT-03` | [#73](https://github.com/paticama/ISO26-ISO2-A1.01/issues/73) | Request Appointment Rescheduling | `sescam-patient-portal` | `v0.3.0` | **Low** |
-| `UC-PAT-04` | [#74](https://github.com/paticama/ISO26-ISO2-A1.01/issues/74) | Cancel Appointment | `sescam-patient-portal` | `v0.3.0` | **Medium** |
-| `UC-PAT-05` | [#75](https://github.com/paticama/ISO26-ISO2-A1.01/issues/75) | Receive Notifications and Reminders | `sescam-patient-portal` | `v0.3.0` | **Medium** |
-| `UC-PAT-06` | [#76](https://github.com/paticama/ISO26-ISO2-A1.01/issues/76) | View Pre-procedure Instructions | `sescam-patient-portal` | `v0.3.0` | **Low** |
-| `UC-PAT-07` | [#77](https://github.com/paticama/ISO26-ISO2-A1.01/issues/77) | Check Diagnostic Report Availability | `sescam-patient-portal` | `v0.2.0` | **Low** |
-| `UC-PAT-08` | [#78](https://github.com/paticama/ISO26-ISO2-A1.01/issues/78) | View Historical Diagnostic Records | `sescam-patient-portal` | `v0.2.0` | **High** |
-| `UC-PAT-09` | [#79](https://github.com/paticama/ISO26-ISO2-A1.01/issues/79) | Submit Incident Report | `sescam-patient-portal` | `v0.2.0` | **High** |
-| `UC-PAT-10` | [#80](https://github.com/paticama/ISO26-ISO2-A1.01/issues/80) | Complete Patient Satisfaction Survey | `sescam-patient-portal` | `v0.2.0` | **High** |
-| `UC-PAT-11` | [#81](https://github.com/paticama/ISO26-ISO2-A1.01/issues/81) | View Clinical Guidelines | `sescam-patient-portal` | `v0.2.0` | **Medium** |
-| `UC-PAT-12` | [#82](https://github.com/paticama/ISO26-ISO2-A1.01/issues/82) | View Follow-up and Checkup Schedule | `sescam-patient-portal` | `v0.2.0` | **High** |
+
+| UC Identifier | GitHub Issue | Title | Submodule | Maven Module | Version | Priority (ISO 29148) |
+| :---: | :---: | :--- | :--- | :--- | :---: | :---: |
+| `UC-PAT-01` | [#71](https://github.com/paticama/ISO26-ISO2-A1.01/issues/71) | View Scheduled Appointments | Appointment Management | `sescam-patient-portal` | `v0.1.0` | **High** |
+| `UC-PAT-02` | [#72](https://github.com/paticama/ISO26-ISO2-A1.01/issues/72) | Confirm Appointment | Appointment Management | `sescam-patient-portal` | `v0.3.0` | **Medium** |
+| `UC-PAT-03` | [#73](https://github.com/paticama/ISO26-ISO2-A1.01/issues/73) | Request Appointment Rescheduling | Appointment Management | `sescam-patient-portal` | `v0.5.0` | **Low** |
+| `UC-PAT-04` | [#74](https://github.com/paticama/ISO26-ISO2-A1.01/issues/74) | Cancel Appointment | Appointment Management | `sescam-patient-portal` | `v0.3.0` | **Medium** |
+| `UC-PAT-05` | [#75](https://github.com/paticama/ISO26-ISO2-A1.01/issues/75) | Receive Notifications and Reminders | Notification Management | `sescam-patient-portal` | `v0.3.0` | **Medium** |
+| `UC-PAT-06` | [#76](https://github.com/paticama/ISO26-ISO2-A1.01/issues/76) | View Pre-procedure Instructions | Procedure Information | `sescam-patient-portal` | `v0.4.0` | **Medium** |
+| `UC-PAT-07` | [#77](https://github.com/paticama/ISO26-ISO2-A1.01/issues/77) | Check Diagnostic Report Availability | Diagnostic Reports | `sescam-patient-portal` | `v0.2.0` | **High** |
+| `UC-PAT-08` | [#78](https://github.com/paticama/ISO26-ISO2-A1.01/issues/78) | View Historical Diagnostic Records | Diagnostic Records | `sescam-patient-portal` | `v0.2.0` | **High** |
+| `UC-PAT-09` | [#79](https://github.com/paticama/ISO26-ISO2-A1.01/issues/79) | Submit Incident Report | Patient Feedback | `sescam-patient-portal` | `v0.4.0` | **Medium** |
+| `UC-PAT-10` | [#80](https://github.com/paticama/ISO26-ISO2-A1.01/issues/80) | Complete Patient Satisfaction Survey | Patient Feedback | `sescam-patient-portal` | `v0.5.0` | **Low** |
+| `UC-PAT-11` | [#81](https://github.com/paticama/ISO26-ISO2-A1.01/issues/81) | View Clinical Guidelines | Clinical Information | `sescam-patient-portal` | `v0.5.0` | **Low** |
+| `UC-PAT-12` | [#82](https://github.com/paticama/ISO26-ISO2-A1.01/issues/82) | View Follow-up and Checkup Schedule | Follow-up Management | `sescam-patient-portal` | `v0.4.0` | **Medium** |
 
 ---
 
 ### 4.2 Physicians
+
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) |
 | :---: | :---: | :--- | :--- | :---: | :---: |
 | `UC-PHY-01` | [#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19) | Order and Prescribe Diagnostic Procedure | `sescam-order-entry` | `v0.1.0` | **High** |
@@ -180,6 +184,7 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 ---
 
 ### 4.3 Administrative / Admissions
+
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) |
 | :---: | :---: | :--- | :--- | :---: | :---: |
 | `UC-AAD-01` | [#84](https://github.com/paticama/ISO26-ISO2-A1.01/issues/84) | Manage Patient | `sescam-administrative` | `v0.1.0` | **High** |
@@ -192,6 +197,7 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 ---
 
 ### 4.4 System Administrators
+
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) |
 | :---: | :---: | :--- | :--- | :---: | :---: |
 | `UC-SYS-01` | [#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44) | Manage System Configurations & Parameters | `sescam-system-admin` | `v0.1.0` | **High** |
