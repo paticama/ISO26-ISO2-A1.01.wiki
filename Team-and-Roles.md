@@ -10,12 +10,12 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01** for Software Engin
 
 | Photo | Member | Role | Institutional Email | LinkedIn |
 | :---: | :--- | :---: | :---: | :---: |
-| <img src="images/patricia.jpg" alt="Patricia Camacho Rivallo" width="70" style="border-radius:50%;" /> | **Patricia Camacho Rivallo** | **Project Coordinator** | — | [Profile](https://www.linkedin.com/in/patricia-camacho-rivallo-7985b227a) |
-| <img src="images/asta.jpg" alt="Åsta Emilie Bergum" width="70" style="border-radius:50%;" /> | **Åsta Emilie Bergum** | **Secretary** | `AstaEmilie.Bergum@alu.uclm.es` | [Profile](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8) |
-| <img src="images/antonio.jpg" alt="Antonio Natán Fechete Carpea" width="70" style="border-radius:50%;" /> | **Antonio Natán Fechete Carpea** | **System Administrator Subsystem Lead** | `antonionatan.fechete1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/) |
-| <img src="images/alba.jpg" alt="Alba De La Mata Domínguez" width="70" style="border-radius:50%;" /> | **Alba De La Mata Domínguez** | **Patient Subsystem Lead** | — | — |
-| <img src="images/victoria.jpg" alt="Victoria Rodríguez Álamo" width="70" style="border-radius:50%;" /> | **Victoria Rodríguez Álamo** | **Physician Subsystem & Wiki Lead** | `victoria.rodriguez5@alu.uclm.es` | [Profile](https://www.linkedin.com/in/victoriardal14/) |
-| <img src="images/rafael.jpg" alt="Rafael Camilo Rubio Quintero" width="70" style="border-radius:50%;" /> | **Rafael Camilo Rubio Quintero** | **Administrative Subsystem Lead** | `Rafaelcamilo.rubio1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a) |
+| <img width="768" height="1024" alt="patricia" src="https://github.com/user-attachments/assets/98b424db-6efe-46b0-9f8e-babb72232f94" /> | **Patricia Camacho Rivallo** | **Project Coordinator** | — | [Profile](https://www.linkedin.com/in/patricia-camacho-rivallo-7985b227a) |
+| <img width="682" height="1024" alt="asta" src="https://github.com/user-attachments/assets/cb626063-4556-401a-acd5-86f8087c60f3" /> | **Åsta Emilie Bergum** | **Secretary** | `AstaEmilie.Bergum@alu.uclm.es` | [Profile](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8) |
+| <img width="303" height="368" alt="antonio" src="https://github.com/user-attachments/assets/b490b11e-a32e-4584-b5d2-f4bf2b02005a" /> | **Antonio Natán Fechete Carpea** | **System Administrator Subsystem Lead** | `antonionatan.fechete1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/) |
+| <img width="576" height="1024" alt="alba" src="https://github.com/user-attachments/assets/310e02f0-2c56-4107-9f94-fca365fbaebe" /> | **Alba De La Mata Domínguez** | **Patient Subsystem Lead** | — | — |
+| <img width="576" height="1024" alt="victoria" src="https://github.com/user-attachments/assets/9040ed84-262a-4915-949f-26bdc58973b1" /> | **Victoria Rodríguez Álamo** | **Physician Subsystem & Wiki Lead** | `victoria.rodriguez5@alu.uclm.es` | [Profile](https://www.linkedin.com/in/victoriardal14/) |
+| <img width="1024" height="768" alt="rafael" src="https://github.com/user-attachments/assets/627ef976-9d62-43f0-a5b7-6a422ca58b36" /> | **Rafael Camilo Rubio Quintero** | **Administrative Subsystem Lead** | `Rafaelcamilo.rubio1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a) |
 
 </div>
 
