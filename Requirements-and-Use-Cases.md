@@ -118,32 +118,32 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 | ID | Functional Requirement Description | Dependencies | Priority | Use Case(s) |
 | :--- | :--- | :---: | :---: | :--- |
-| **FR-ADM-01** | The system must manage system parameter configurations | — | High | `UC-SYS-01` (#44) |
-| **FR-ADM-02** | The system must manage the catalogue and attributes of examination types | FR-ADM-01 | High | `UC-SYS-01` (#44) |
-| **FR-ADM-03** | The system must manage imaging procedure clinical protocols and guidelines | FR-ADM-01 | High | `UC-SYS-01` (#44) |
-| **FR-ADM-04** | The system must manage room and modality operating schedules | FR-ADM-01 | High | `UC-SYS-01` (#44) |
-| **FR-ADM-05** | The system must manage appointment scheduling and slot allocation policies | FR-ADM-01 | High | `UC-SYS-01` (#44) |
-| **FR-ADM-06** | The system must manage clinical triage and priority tiers | FR-ADM-01 | High | `UC-SYS-01` (#44) |
-| **FR-ADM-07** | The system must manage user roles and security permissions | — | High | `UC-SYS-02` (#50) |
-| **FR-ADM-08** | The system must manage role definitions and access capability profiles | FR-ADM-07 | High | `UC-SYS-02` (#50) |
-| **FR-ADM-09** | The system must assign and revoke roles for system users | FR-ADM-07 | High | `UC-SYS-02` (#50) |
-| **FR-ADM-10** | The system must enforce access control policies across system features | FR-ADM-07 | Medium | `UC-SYS-02` (#50) |
-| **FR-ADM-11** | The system must audit system activities and clinical data access | — | High | `UC-SYS-03` (#54) |
-| **FR-ADM-12** | The system must record audit logs of clinical data consultations | FR-ADM-11 | High | `UC-SYS-03` (#54) |
-| **FR-ADM-13** | The system must record audit logs of diagnostic report modifications and order status changes | FR-ADM-11 | High | `UC-SYS-03` (#54) |
-| **FR-ADM-14** | The system must display audit trail records and query filters for security inspections | FR-ADM-11 | High | `UC-SYS-03` (#54) |
-| **FR-ADM-15** | The system must export audit reports for compliance and data protection inspections | FR-ADM-14 | Medium | `UC-SYS-03` (#54) |
-| **FR-ADM-16** | The system must manage integrations with external hospital systems | — | High | `UC-SYS-04` (#59) |
-| **FR-ADM-17** | The system must configure and authenticate via corporate Single Sign-On (SSO) | FR-ADM-16 | High | `UC-SYS-04` (#59) |
-| **FR-ADM-18** | The system must configure data exchange with Electronic Health Record (EHR / HCE) | FR-ADM-16 | High | `UC-SYS-04` (#59) |
-| **FR-ADM-19** | The system must configure data synchronization with patient admission and administration systems | FR-ADM-16 | High | `UC-SYS-04` (#59) |
-| **FR-ADM-20** | The system must configure interoperability interfaces with departmental RIS/PACS platforms | FR-ADM-16 | High | `UC-SYS-04` (#59) |
-| **FR-ADM-21** | The system must monitor status and communication health of external integration endpoints | FR-ADM-16 | Medium | `UC-SYS-04` (#59) |
-| **FR-ADM-22** | The system must generate global statistics and usage reports | — | High | `UC-SYS-05` (#65) |
-| **FR-ADM-23** | The system must generate operational statistics on resource utilization and waiting times | FR-ADM-22 | High | `UC-SYS-05` (#65) |
-| **FR-ADM-24** | The system must generate global reports on examination throughput and order fulfillment | FR-ADM-22 | High | `UC-SYS-05` (#65) |
-| **FR-ADM-25** | The system must generate system usage and user activity analytics | FR-ADM-22 | High | `UC-SYS-05` (#65) |
-| **FR-ADM-26** | The system must export aggregated statistical reports in standard document formats | FR-ADM-22 | Medium | `UC-SYS-05` (#65) |
+| **FR-ADM-01** | The system must manage system parameter configurations | — | High | `UC-ADM-01` (#44) |
+| **FR-ADM-02** | The system must manage the catalogue and attributes of examination types | FR-ADM-01 | High | `UC-ADM-01` (#44) |
+| **FR-ADM-03** | The system must manage imaging procedure clinical protocols and guidelines | FR-ADM-01 | High | `UC-ADM-01` (#44) |
+| **FR-ADM-04** | The system must manage room and modality operating schedules | FR-ADM-01 | High | `UC-ADM-01` (#44) |
+| **FR-ADM-05** | The system must manage appointment scheduling and slot allocation policies | FR-ADM-01 | High | `UC-ADM-01` (#44) |
+| **FR-ADM-06** | The system must manage clinical triage and priority tiers | FR-ADM-01 | High | `UC-ADM-01` (#44) |
+| **FR-ADM-07** | The system must manage user roles and security permissions | — | High | `UC-ADM-02` (#50) |
+| **FR-ADM-08** | The system must manage role definitions and access capability profiles | FR-ADM-07 | High | `UC-ADM-02` (#50) |
+| **FR-ADM-09** | The system must assign and revoke roles for system users | FR-ADM-07 | High | `UC-ADM-02` (#50) |
+| **FR-ADM-10** | The system must enforce access control policies across system features | FR-ADM-07 | Medium | `UC-ADM-02` (#50) |
+| **FR-ADM-11** | The system must audit system activities and clinical data access | — | High | `UC-ADM-03` (#54) |
+| **FR-ADM-12** | The system must record audit logs of clinical data consultations | FR-ADM-11 | High | `UC-ADM-03` (#54) |
+| **FR-ADM-13** | The system must record audit logs of diagnostic report modifications and order status changes | FR-ADM-11 | High | `UC-ADM-03` (#54) |
+| **FR-ADM-14** | The system must display audit trail records and query filters for security inspections | FR-ADM-11 | High | `UC-ADM-03` (#54) |
+| **FR-ADM-15** | The system must export audit reports for compliance and data protection inspections | FR-ADM-14 | Medium | `UC-ADM-03` (#54) |
+| **FR-ADM-16** | The system must manage integrations with external hospital systems | — | High | `UC-ADM-04` (#59) |
+| **FR-ADM-17** | The system must configure and authenticate via corporate Single Sign-On (SSO) | FR-ADM-16 | High | `UC-ADM-04` (#59) |
+| **FR-ADM-18** | The system must configure data exchange with Electronic Health Record (EHR / HCE) | FR-ADM-16 | High | `UC-ADM-04` (#59) |
+| **FR-ADM-19** | The system must configure data synchronization with patient admission and administration systems | FR-ADM-16 | High | `UC-ADM-04` (#59) |
+| **FR-ADM-20** | The system must configure interoperability interfaces with departmental RIS/PACS platforms | FR-ADM-16 | High | `UC-ADM-04` (#59) |
+| **FR-ADM-21** | The system must monitor status and communication health of external integration endpoints | FR-ADM-16 | Medium | `UC-ADM-04` (#59) |
+| **FR-ADM-22** | The system must generate global statistics and usage reports | — | High | `UC-ADM-05` (#65) |
+| **FR-ADM-23** | The system must generate operational statistics on resource utilization and waiting times | FR-ADM-22 | High | `UC-ADM-05` (#65) |
+| **FR-ADM-24** | The system must generate global reports on examination throughput and order fulfillment | FR-ADM-22 | High | `UC-ADM-05` (#65) |
+| **FR-ADM-25** | The system must generate system usage and user activity analytics | FR-ADM-22 | High | `UC-ADM-05` (#65) |
+| **FR-ADM-26** | The system must export aggregated statistical reports in standard document formats | FR-ADM-22 | Medium | `UC-ADM-05` (#65) |
 
 ---
 
@@ -200,11 +200,11 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) |
 | :---: | :---: | :--- | :--- | :---: | :---: |
-| `UC-SYS-01` | [#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44) | Manage System Configurations & Parameters | `sescam-system-admin` | `v0.1.0` | **High** |
-| `UC-SYS-02` | [#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50) | Manage User Roles & Access Control | `sescam-system-admin` | `v0.2.0` | **High** |
-| `UC-SYS-03` | [#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54) | Audit & Compliance Management | `sescam-system-admin` | `v0.3.0` | **Medium** |
-| `UC-SYS-04` | [#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59) | Manage External Integrations & Interoperability | `sescam-system-admin` | `v0.4.0` | **High** |
-| `UC-SYS-05` | [#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65) | Generate Statistics & Usage Analytics | `sescam-system-admin` | `v0.5.0` | **Medium** |
+| `UC-ADM-01` | [#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44) | Manage System Configurations & Parameters | `sescam-system-admin` | `v0.1.0` | **High** |
+| `UC-ADM-02` | [#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50) | Manage User Roles & Access Control | `sescam-system-admin` | `v0.2.0` | **High** |
+| `UC-ADM-03` | [#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54) | Audit & Compliance Management | `sescam-system-admin` | `v0.3.0` | **Medium** |
+| `UC-ADM-04` | [#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59) | Manage External Integrations & Interoperability | `sescam-system-admin` | `v0.4.0` | **High** |
+| `UC-ADM-05` | [#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65) | Generate Statistics & Usage Analytics | `sescam-system-admin` | `v0.5.0` | **Medium** |
 
 ---
 
