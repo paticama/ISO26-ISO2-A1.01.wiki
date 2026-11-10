@@ -46,7 +46,7 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01 team** for Software 
 - **Email:** `antonionatan.fechete1@alu.uclm.es`
 - **LinkedIn:** [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/)
 - **Focus Areas:** System administrator functional requirements and use cases, system parameter configuration, role-based access control, security auditing, and external hospital integrations.
-- **Biography:** 
+- **Biography:** Hey! I'm Antonio Natan Fechete Carpea, an aspiring Linux, Hardware and Computer Networks expert. I am an advocate for free and open source software, and I try to use it as much as possible, including work projects like this one. Computers aside, I enjoy spending outside time in nature, doing excercise, and tinkering around with old hardware outside my work time.  
 
 ---
 
