@@ -205,7 +205,7 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 ## 5. Cross-Subsystem Dependency Graph & Precedence Hierarchy
 
 In strict compliance with **Criterion 3 (Dependency & Precedence Hierarchy)** of our ISO/IEC/IEEE 29148 prioritization methodology, the following global dependency graph maps the inter-subsystem execution precedence across all four user roles:
-- **System Administrator (SYS):** Parameter baseline, RBAC, integrations, and audit.
+- **System Administrator (ADM):** Parameter baseline, RBAC, integrations, and audit.
 - **Administrative / Admissions (AAD):** Patient master index, physician schedules, and worklists.
 - **Physician (PHY):** Multi-modality prescription, execution logging, and diagnostic reporting.
 - **Patient (PAT):** Appointment portal, clinical guidance, notifications, and satisfaction surveys.
@@ -218,7 +218,7 @@ In strict compliance with **Criterion 3 (Dependency & Precedence Hierarchy)** of
 </p>
 
 ### Architectural Insights of the Dependency Graph:
-1. **Foundation Level (Levels 0–2):** `SYS-02` (Roles & Access Control) and `SYS-01` (System Configurations) act as the foundational dependency root for the entire system; no clinical or administrative workflow can execute without security scopes and catalog parameters.
+1. **Foundation Level (Levels 0–2):** `ADM-02` (Roles & Access Control) and `ADM-01` (System Configurations) act as the foundational dependency root for the entire system; no clinical or administrative workflow can execute without security scopes and catalog parameters.
 2. **Clinical Order Precedence (Levels 3–6):** A patient cannot have an imaging appointment booked (`AAD-05`) or a waitlist ticket created (`AAD-03`) without an active, certified diagnostic order prescribed by a physician (`PHY-01`).
 3. **Execution & Reporting Pipeline (Levels 7–10):** Diagnostic reporting (`PHY-04`) and incident logging (`PHY-05`) strictly require confirmed execution data from the daily worklist (`AAD-04`). In turn, patient report availability notifications (`PAT-03`) and historical record consultations (`PAT-02`) depend on finalized report signatures.
 4. **Resolution of Circular Dependencies:** Red connectors (e.g., between schedule availability `AAD-02`, booking `AAD-05`, and order management `PHY-03`) are decoupled via asynchronous status flags and event-driven notifications to prevent deadlock in transaction boundaries.
