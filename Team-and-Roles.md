@@ -10,12 +10,12 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01** for Software Engin
 
 | Photo | Member | Role | Institutional Email | LinkedIn |
 | :---: | :--- | :---: | :---: | :---: |
-| <img width="768" height="1024" alt="patricia" src="https://github.com/user-attachments/assets/98b424db-6efe-46b0-9f8e-babb72232f94" /> | **Patricia Camacho Rivallo** | **Project Coordinator** | — | [Profile](https://www.linkedin.com/in/patricia-camacho-rivallo-7985b227a) |
-| <img width="682" height="1024" alt="asta" src="https://github.com/user-attachments/assets/cb626063-4556-401a-acd5-86f8087c60f3" /> | **Åsta Emilie Bergum** | **Secretary** | `AstaEmilie.Bergum@alu.uclm.es` | [Profile](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8) |
-| <img width="303" height="368" alt="antonio" src="https://github.com/user-attachments/assets/b490b11e-a32e-4584-b5d2-f4bf2b02005a" /> | **Antonio Natán Fechete Carpea** | **System Administrator Subsystem Lead** | `antonionatan.fechete1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/) |
-| <img width="576" height="1024" alt="alba" src="https://github.com/user-attachments/assets/310e02f0-2c56-4107-9f94-fca365fbaebe" /> | **Alba De La Mata Domínguez** | **Patient Subsystem Lead** | — | — |
-| <img width="576" height="1024" alt="victoria" src="https://github.com/user-attachments/assets/9040ed84-262a-4915-949f-26bdc58973b1" /> | **Victoria Rodríguez Álamo** | **Physician Subsystem & Wiki Lead** | `victoria.rodriguez5@alu.uclm.es` | [Profile](https://www.linkedin.com/in/victoriardal14/) |
-| <img width="1024" height="768" alt="rafael" src="https://github.com/user-attachments/assets/627ef976-9d62-43f0-a5b7-6a422ca58b36" /> | **Rafael Camilo Rubio Quintero** | **Administrative Subsystem Lead** | `Rafaelcamilo.rubio1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a) |
+| <img src="https://github.com/user-attachments/assets/98b424db-6efe-46b0-9f8e-babb72232f94" alt="Patricia Camacho Rivallo" width="80" height="80" style="object-fit: cover; border-radius: 50%;" /> | **Patricia Camacho Rivallo** | **Project Coordinator** | `patricia.camacho4@alu.uclm.es` | [Profile](https://www.linkedin.com/in/patricia-camacho-rivallo-7985b227a) |
+| <img src="https://github.com/user-attachments/assets/cb626063-4556-401a-acd5-86f8087c60f3" alt="Åsta Emilie Bergum" width="80" height="80" style="object-fit: cover; border-radius: 50%;" /> | **Åsta Emilie Bergum** | **Secretary** | `AstaEmilie.Bergum@alu.uclm.es` | [Profile](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8) |
+| <img src="https://github.com/user-attachments/assets/b490b11e-a32e-4584-b5d2-f4bf2b02005a" alt="Antonio Natán Fechete Carpea" width="80" height="80" style="object-fit: cover; border-radius: 50%;" /> | **Antonio Natán Fechete Carpea** | **System Administrator Subsystem Lead** | `antonionatan.fechete1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/) |
+| <img src="https://github.com/user-attachments/assets/310e02f0-2c56-4107-9f94-fca365fbaebe" alt="Alba de la Mata Domínguez" width="80" height="80" style="object-fit: cover; border-radius: 50%;" /> | **Alba de la Mata Domínguez** | **Patient Subsystem Lead** | `alba.mata2@alu.uclm.es` | [Profile](https://www.linkedin.com/in/alba-de-la-mata-domínguez-734b592a9?utm_source=share_via&utm_content=profile&utm_medium=member_android) |
+| <img src="https://github.com/user-attachments/assets/9040ed84-262a-4915-949f-26bdc58973b1" alt="Victoria Rodríguez Álamo" width="80" height="80" style="object-fit: cover; border-radius: 50%;" /> | **Victoria Rodríguez Álamo** | **Physician Subsystem & Wiki Lead** | `victoria.rodriguez5@alu.uclm.es` | [Profile](https://www.linkedin.com/in/victoriardal14/) |
+| <img src="https://github.com/user-attachments/assets/627ef976-9d62-43f0-a5b7-6a422ca58b36" alt="Rafael Camilo Rubio Quintero" width="80" height="80" style="object-fit: cover; border-radius: 50%;" /> | **Rafael Camilo Rubio Quintero** | **Administrative Subsystem Lead** | `Rafaelcamilo.rubio1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a) |
 
 </div>
 
@@ -24,10 +24,10 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01** for Software Engin
 ## Individual Member Profiles
 
 ### Patricia Camacho Rivallo
-<img src="images/patricia.jpg" alt="Patricia Camacho Rivallo" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
+<img src="https://github.com/user-attachments/assets/98b424db-6efe-46b0-9f8e-babb72232f94" alt="Patricia Camacho Rivallo" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
 
 - **Role:** Project Coordinator
-- **Institutional Email:** —
+- **Institutional Email:** `patricia.camacho4@alu.uclm.es`
 - **LinkedIn:** [Profile](https://www.linkedin.com/in/patricia-camacho-rivallo-7985b227a)
 - **Focus Areas:** General project supervision, instructor liaison, repository governance under Git Flow, issue tracking, non-functional requirements elicitation, and cross-subsystem integration.
 - **Biography:** Hii! I'm Patricia Camacho Rivallo and I'm the coordinator for this project. I'm a third-year Computer Engineering student. I enjoy looking at the hardware side of computing, or, as I like to call it affectionately, *"Ingeniería de cacharritos / gadget engineering"*. When I'm not messing around with computers and devices, I enjoy painting, playing my bass guitar, and playing videogames. I'm also part of the Delegación de Alumnos de Informática (DAI).
@@ -37,7 +37,7 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01** for Software Engin
 ---
 
 ### Åsta Emilie Bergum
-<img src="images/asta.jpg" alt="Åsta Emilie Bergum" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
+<img src="https://github.com/user-attachments/assets/cb626063-4556-401a-acd5-86f8087c60f3" alt="Åsta Emilie Bergum" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
 
 - **Role:** Secretary
 - **Institutional Email:** `AstaEmilie.Bergum@alu.uclm.es`
@@ -50,7 +50,7 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01** for Software Engin
 ---
 
 ### Antonio Natán Fechete Carpea
-<img src="images/antonio.jpg" alt="Antonio Natán Fechete Carpea" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
+<img src="https://github.com/user-attachments/assets/b490b11e-a32e-4584-b5d2-f4bf2b02005a" alt="Antonio Natán Fechete Carpea" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
 
 - **Role:** System Administrator Subsystem Lead
 - **Institutional Email:** `antonionatan.fechete1@alu.uclm.es`
@@ -62,12 +62,13 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01** for Software Engin
 
 ---
 
-### Alba De La Mata Domínguez
-<img src="images/alba.jpg" alt="Alba De La Mata Domínguez" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
+### Alba de la Mata Domínguez
+<img src="https://github.com/user-attachments/assets/310e02f0-2c56-4107-9f94-fca365fbaebe" alt="Alba de la Mata Domínguez" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
 
+- **Full Name:** Alba de la Mata Domínguez
 - **Role:** Patient Subsystem Lead
-- **Institutional Email:** —
-- **LinkedIn:** —
+- **Institutional Email:** `alba.mata2@alu.uclm.es`
+- **LinkedIn:** [Profile](https://www.linkedin.com/in/alba-de-la-mata-domínguez-734b592a9?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - **Focus Areas:** Patient functional requirements and use cases (`UC-PAT-01` to `UC-PAT-12`), patient appointment portal, notifications and reminder workflows, pre-procedure clinical guidelines, and satisfaction survey evaluations.
 - **Biography:** Third-year Computer Engineering student at the Superior School of Informatics of Ciudad Real (UCLM), dedicated to user-centered software design, frontend usability, and structured requirement engineering for healthcare systems.
 
@@ -76,7 +77,7 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01** for Software Engin
 ---
 
 ### Victoria Rodríguez Álamo
-<img src="images/victoria.jpg" alt="Victoria Rodríguez Álamo" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
+<img src="https://github.com/user-attachments/assets/9040ed84-262a-4915-949f-26bdc58973b1" alt="Victoria Rodríguez Álamo" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
 
 - **Role:** Physician Subsystem Lead & Wiki Lead
 - **Institutional Email:** `victoria.rodriguez5@alu.uclm.es`
@@ -89,7 +90,7 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01** for Software Engin
 ---
 
 ### Rafael Camilo Rubio Quintero
-<img src="images/rafael.jpg" alt="Rafael Camilo Rubio Quintero" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
+<img src="https://github.com/user-attachments/assets/627ef976-9d62-43f0-a5b7-6a422ca58b36" alt="Rafael Camilo Rubio Quintero" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
 
 - **Role:** Administrative Subsystem Lead
 - **Institutional Email:** `Rafaelcamilo.rubio1@alu.uclm.es`
