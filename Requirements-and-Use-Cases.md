@@ -154,7 +154,7 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 ### 4.1 Patients
 
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) |
-| :---: | :---: | :--- | :--- | :--- | :---: | :---: |
+| :---: | :---: | :--- | :--- | :--- | :---: |
 | `UC-PAT-01` | [#71](https://github.com/paticama/ISO26-ISO2-A1.01/issues/71) | View Scheduled Appointments | `sescam-patient-portal` | `v0.1.0` | **High** |
 | `UC-PAT-02` | [#72](https://github.com/paticama/ISO26-ISO2-A1.01/issues/72) | Confirm Appointment | `sescam-patient-portal` | `v0.3.0` | **Medium** |
 | `UC-PAT-03` | [#73](https://github.com/paticama/ISO26-ISO2-A1.01/issues/73) | Request Appointment Rescheduling | `sescam-patient-portal` | `v0.5.0` | **Low** |
