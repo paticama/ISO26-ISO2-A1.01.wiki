@@ -22,13 +22,24 @@ In accordance with course guidelines, this section documents the individualized 
 
 ---
 
-#### Åsta Emilie Bergum
-> *Status recorded in Meeting #3: Fearful, anxious, overwhelmed with initial workload.*
+#### Victoria Rodríguez Álamo
+> *"I feel insecure. This is a completely different way of working to the ones I'm used to, and that really scares as I am out of my comfort zone. It makes me feel lost sometimes and others motivated as I'm trying to take this as a challenge and an opportunity to learn. It feels a little bit better to know that the goal of this project is not to have the code working perfectly, but learning how things work outside of the university."*
 
 ---
 
-#### Victoria Rodríguez Álamo
-> *"I feel insecure. This is a completely different way of working to the ones I'm used to, and that really scares as I am out of my comfort zone. It makes me feel lost sometimes and others motivated as I'm trying to take this as a challenge and an opportunity to learn. It feels a little bit better to know that the goal of this project is not to have the code working perfectly, but learning how things work outside of the university."*
+#### Antonio Natán Fechete Carpea
+> *"I find quite odd that we have to write a text with our feelings, but I guess this is a good starting point to reflect out personal view on the team.*
+>
+> *I am neither feeling great or terrible regarding the project, I would say I feel inbetween. I am motivated because the working group is super organized and coordinated, even if I am feeling overwhelmed by all the tasks that are pending to complete the project & the amount of time and effort it will take. I sometimes feel all I do might be wrong, and it even becomes frustrating when I have made a major fail where I need to rebuild a lot of work I did. But, I guess this is the process of learning."*
+
+---
+
+#### Åsta Emilie Bergum
+- **28.10.2026 — Fearful / Anxious / Overwhelmed:**
+  > *"I am feeling very stressed in regards to the project as i do feel like we are very behind. It is a big project and i am already overthinking the amount of work we have to do going forward."*
+
+- **09.11.2026 — Bad / Tired / Unfocused:**
+  > *"Today i feel very tired and unfocused since i did not get enough sleep, however i do feel more hopeful of the project as the meeting was very efficient and we cleared up a lot of stuff. Still very stressed, but not as much as last time"*
 
 ---
 
