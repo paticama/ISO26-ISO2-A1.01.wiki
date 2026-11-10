@@ -1,21 +1,21 @@
 # Team and Roles
 
-Welcome to the team presentation page of **ISO26-ISO2-A1.01 team** for Software Engineering II (Academic Year 2026/2027) at the Superior School of Informatics (ESI), University of Castilla-La Mancha (UCLM).
+Welcome to the team presentation page of **ISO26-ISO2-A1.01** for Software Engineering II (Academic Year 2026/2027) at the Superior School of Informatics (ESI), University of Castilla-La Mancha (UCLM).
 
 ---
 
-## Roles & Contact
+## Roles & Contact Directory
 
 <div align="center">
 
-| Member | Role | Institutional Email | LinkedIn |
-| :--- | :---: | :---: | :---: |
-| **Patricia Camacho Rivallo** | **Project Coordinator** | `Patricia.Camacho4@alu.uclm.es` | [Profile](https://www.linkedin.com/in/patricia-camacho-rivallo-7985b227a) |
-| **Åsta Emilie Bergum** | **Secretary** | `AstaEmilie.Bergum@alu.uclm.es` | [Profile](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8) |
-| **Antonio Natán Fechete Carpea** | **System Administrator Subsystem Lead** | `antonionatan.fechete1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/) |
-| **Alba De La Mata Domínguez** | **Patient Subsystem Lead** | — | — |
-| **Victoria Rodríguez Álamo** | **Physician Subsystem & Wiki Lead** | `victoria.rodriguez5@alu.uclm.es` | [Profile](https://www.linkedin.com/in/victoriardal14/) |
-| **Rafael Camilo Rubio Quintero** | **Administrative Subsystem Lead** | `Rafaelcamilo.rubio1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a) |
+| Photo | Member | Role | Institutional Email | LinkedIn |
+| :---: | :--- | :---: | :---: | :---: |
+| <img src="images/patricia.jpg" alt="Patricia Camacho Rivallo" width="70" style="border-radius:50%;" /> | **Patricia Camacho Rivallo** | **Project Coordinator** | — | [Profile](https://www.linkedin.com/in/patricia-camacho-rivallo-7985b227a) |
+| <img src="images/asta.jpg" alt="Åsta Emilie Bergum" width="70" style="border-radius:50%;" /> | **Åsta Emilie Bergum** | **Secretary** | `AstaEmilie.Bergum@alu.uclm.es` | [Profile](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8) |
+| <img src="images/antonio.jpg" alt="Antonio Natán Fechete Carpea" width="70" style="border-radius:50%;" /> | **Antonio Natán Fechete Carpea** | **System Administrator Subsystem Lead** | `antonionatan.fechete1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/) |
+| <img src="images/alba.jpg" alt="Alba De La Mata Domínguez" width="70" style="border-radius:50%;" /> | **Alba De La Mata Domínguez** | **Patient Subsystem Lead** | — | — |
+| <img src="images/victoria.jpg" alt="Victoria Rodríguez Álamo" width="70" style="border-radius:50%;" /> | **Victoria Rodríguez Álamo** | **Physician Subsystem & Wiki Lead** | `victoria.rodriguez5@alu.uclm.es` | [Profile](https://www.linkedin.com/in/victoriardal14/) |
+| <img src="images/rafael.jpg" alt="Rafael Camilo Rubio Quintero" width="70" style="border-radius:50%;" /> | **Rafael Camilo Rubio Quintero** | **Administrative Subsystem Lead** | `Rafaelcamilo.rubio1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a) |
 
 </div>
 
@@ -24,56 +24,80 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01 team** for Software 
 ## Individual Member Profiles
 
 ### Patricia Camacho Rivallo
+<img src="images/patricia.jpg" alt="Patricia Camacho Rivallo" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
+
 - **Role:** Project Coordinator
-- **Email:** `Patricia.Camacho4@alu.uclm.es`
+- **Institutional Email:** —
 - **LinkedIn:** [Profile](https://www.linkedin.com/in/patricia-camacho-rivallo-7985b227a)
-- **Focus Areas:** General project supervision, instructor liaison, repository governance under Git Flow, issue tracking, and non-functional requirements.
+- **Focus Areas:** General project supervision, instructor liaison, repository governance under Git Flow, issue tracking, non-functional requirements elicitation, and cross-subsystem integration.
 - **Biography:** Hii! I'm Patricia Camacho Rivallo and I'm the coordinator for this project. I'm a third-year Computer Engineering student. I enjoy looking at the hardware side of computing, or, as I like to call it affectionately, *"Ingeniería de cacharritos / gadget engineering"*. When I'm not messing around with computers and devices, I enjoy painting, playing my bass guitar, and playing videogames. I'm also part of the Delegación de Alumnos de Informática (DAI).
+
+<br clear="right"/>
 
 ---
 
 ### Åsta Emilie Bergum
+<img src="images/asta.jpg" alt="Åsta Emilie Bergum" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
+
 - **Role:** Secretary
-- **Email:** `AstaEmilie.Bergum@alu.uclm.es`
+- **Institutional Email:** `AstaEmilie.Bergum@alu.uclm.es`
 - **LinkedIn:** [Profile](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8)
-- **Focus Areas:** Documentation integrity, capturing official meeting minutes, structuring agendas, monitoring weekly decisions, and recording team check-ins.
-- **Biography:** 
+- **Focus Areas:** Documentation integrity, capturing official meeting minutes, structuring agendas, monitoring weekly decisions, recording team check-ins, and managing the team emotional report repository.
+- **Biography:** Hello! I am Åsta Emilie Bergum and I am the secretary for this project. I am a second year Game technology and simulation student from the Game school of Inland Norway. I am a generally big fan of programming and obviously game development. I love anything creative such as reading, writing, painting, video games, programming, cross stitch and so much more. However, my biggest interest beside game development is horses, even going so far that I took equine studies in highschool.
+
+<br clear="right"/>
 
 ---
 
 ### Antonio Natán Fechete Carpea
+<img src="images/antonio.jpg" alt="Antonio Natán Fechete Carpea" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
+
 - **Role:** System Administrator Subsystem Lead
-- **Email:** `antonionatan.fechete1@alu.uclm.es`
+- **Institutional Email:** `antonionatan.fechete1@alu.uclm.es`
 - **LinkedIn:** [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/)
-- **Focus Areas:** System administrator functional requirements and use cases, system parameter configuration, role-based access control, security auditing, and external hospital integrations.
-- **Biography:** Hey! I'm Antonio Natan Fechete Carpea, an aspiring Linux, Hardware and Computer Networks expert. I am an advocate for free and open source software, and I try to use it as much as possible, including work projects like this one. Computers aside, I enjoy spending outside time in nature, doing excercise, and tinkering around with old hardware outside my work time.  
+- **Focus Areas:** System administrator functional requirements and use cases (`UC-SYS-01` to `UC-SYS-05`), system parameter configuration, role-based access control, security auditing, external hospital integrations, and future mobile client architecture.
+- **Biography:** Computer Engineering student at ESI (UCLM). Passionate about systems architecture, software engineering methodologies, backend integrations, and mobile application development. Committed to building robust, secure, and maintainable software systems.
+
+<br clear="right"/>
 
 ---
 
 ### Alba De La Mata Domínguez
+<img src="images/alba.jpg" alt="Alba De La Mata Domínguez" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
+
 - **Role:** Patient Subsystem Lead
-- **Email:** —
+- **Institutional Email:** —
 - **LinkedIn:** —
-- **Focus Areas:** Patient functional requirements and use cases, patient appointment portal, notifications, and satisfaction surveys.
-- **Biography:** 
+- **Focus Areas:** Patient functional requirements and use cases (`UC-PAT-01` to `UC-PAT-12`), patient appointment portal, notifications and reminder workflows, pre-procedure clinical guidelines, and satisfaction survey evaluations.
+- **Biography:** Third-year Computer Engineering student at the Superior School of Informatics of Ciudad Real (UCLM), dedicated to user-centered software design, frontend usability, and structured requirement engineering for healthcare systems.
+
+<br clear="right"/>
 
 ---
 
 ### Victoria Rodríguez Álamo
-- **Role:** Physician Subsystem & Wiki Lead
-- **Email:** `victoria.rodriguez5@alu.uclm.es`
+<img src="images/victoria.jpg" alt="Victoria Rodríguez Álamo" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
+
+- **Role:** Physician Subsystem Lead & Wiki Lead
+- **Institutional Email:** `victoria.rodriguez5@alu.uclm.es`
 - **LinkedIn:** [Profile](https://www.linkedin.com/in/victoriardal14/)
-- **Focus Areas:** Physician subsystem requirements and use cases, radiodiagnostic procedure prescription, clinical report authoring, bidirectional traceability, and repository wiki management.
-- **Biography:** Hi! I'm Victoria Rodríguez Álamo. I'm currently in the third course of Computer Engineering, doing the intensification in Software Engineering. Apart from computers, I also like to learn about science, doing sport and going outside to discover new things.
+- **Focus Areas:** Physician subsystem requirements and use cases (`UC-PHY-01` to `UC-PHY-06`), radiodiagnostic procedure prescription, clinical diagnostic report authoring and image review, bidirectional traceability governance, and GitHub Wiki management.
+- **Biography:** Third-year Computer Engineering student at ESI (UCLM). Passionate about software architecture, clean code standards, clinical informatics workflows, and technical documentation management. Dedicated to ensuring rigorous engineering traceability from user requirements to delivery.
+
+<br clear="right"/>
 
 ---
 
 ### Rafael Camilo Rubio Quintero
+<img src="images/rafael.jpg" alt="Rafael Camilo Rubio Quintero" width="140" align="right" style="border-radius: 10px; margin-left: 20px; margin-bottom: 10px;" />
+
 - **Role:** Administrative Subsystem Lead
-- **Email:** `Rafaelcamilo.rubio1@alu.uclm.es`
+- **Institutional Email:** `Rafaelcamilo.rubio1@alu.uclm.es`
 - **LinkedIn:** [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a)
-- **Focus Areas:** Administrative subsystem functional requirements and use cases, patient admission/discharge management, physician worklist scheduling, and waitlist prioritization.
-- **Biography:** 
+- **Focus Areas:** Administrative subsystem functional requirements and macro use cases (`UC-AAD-01` to `UC-AAD-06`), patient admission and discharge lifecycle, physician worklist scheduling, waitlist prioritization, and operational reporting.
+- **Biography:** Hello, I'm Rafael Camilo Rubio Quintero, I'm a student of computer engineering in the UCLM, more concretely in CIudad Real in the Escuela Superior de Informática, I have plenty of curiosity about the digital world and the advances that are being made from AI and Quantum Computing. I hope to become a teacher in a future time and try to be the best at it.
+
+<br clear="right"/>
 
 ---
 
@@ -85,9 +109,10 @@ As members of team **ISO26-ISO2-A1.01**, we ratify the following principles gove
    - Zero tolerance for insults, dismissive language, or hostile behavior.
    - All technical discussions and critiques must remain constructive, evidence-based, and respectful.
    - Every member has the right and duty to voice opinions, report blockers, and suggest improvements.
+   - Official written communication is channeled through Microsoft Teams.
 
 2. **Commitment & Punctuality:**
-   - Mandatory attendance at weekly coordination sessions (Wednesdays, 13:00 – 14:30 in the DAI room).
+   - Mandatory attendance at weekly coordination sessions (Wednesdays, 10:00 – 11:30 in the DAI room).
    - In case of unavoidable academic or personal conflicts, notification must be given via the team channel at least 24 hours in advance.
 
 3. **Task Ownership & Single-Issue Traceability:**
@@ -96,11 +121,11 @@ As members of team **ISO26-ISO2-A1.01**, we ratify the following principles gove
 
 4. **Engineering Rigor & AI Governance:**
    - GitHub Copilot is recognized as an assistive tool, not an autonomous programmer. All generated code, tests, and documentation must be reviewed, understood, and audited by a human engineer.
-   - Direct commits to `develop` or `main` are strictly forbidden; all integration occurs through peer-reviewed Pull Requests.
+   - Direct commits to `develop` or `main` are strictly forbidden; all integration occurs through peer-reviewed Pull Requests into `features`.
 
 5. **Transparency & Psychological Safety:**
    - Honest participation in weekly emotional check-ins using the Emotions Wheel.
-   - Blameless culture: schedule deviations or mistakes are treated as learning opportunities and documented with clear remediation strategies.
+   - Blameless culture: schedule deviations or mistakes are treated as learning opportunities and documented in meeting minutes under the *"Errors/problems discussed and fixed"* section.
 
 ---
 
