@@ -64,19 +64,19 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (Systems and software engineering
 | **FR-PHY-01** | The system shall enable physicians to prescribe multi-modality diagnostic imaging procedures | — | High | `UC-PHY-01` ([#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19)) |
 | **FR-PHY-02** | The system shall capture diagnostic procedure requests with priority levels and clinical justifications | FR-PHY-01 | High | `UC-PHY-01` ([#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19)) |
 | **FR-PHY-03** | The system shall record anatomical regions, lateralities, and examination modalities | FR-PHY-01 | High | `UC-PHY-01` ([#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19)) |
-| **FR-PHY-04** | The system shall allow physicians to schedule periodic surveillance follow-ups | FR-PHY-01 | Medium | `UC-PHY-02` ([#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20)) |
-| **FR-PHY-05** | The system shall generate automated alerts for pending periodic checkups | FR-PHY-04 | Medium | `UC-PHY-02` ([#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20)) |
-| **FR-PHY-06** | The system shall provide consult interfaces for examination schedules | — | High | `UC-PHY-03` ([#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21)) |
-| **FR-PHY-07** | The system shall support modifying, rescheduling, and cancelling prescribed orders | FR-PHY-01 | High | `UC-PHY-03` ([#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21)) |
-| **FR-PHY-08** | The system shall enforce reason capture and audit logging for order cancellations | FR-PHY-07 | High | `UC-PHY-03` ([#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21)) |
-| **FR-PHY-09** | The system shall allow physicians to record detailed execution data of procedures | FR-PHY-01 | High | `UC-PHY-05` ([#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23)) |
+| **FR-PHY-04** | The system shall allow physicians to schedule periodic surveillance follow-ups | FR-PHY-01 | Low | `UC-PHY-02` ([#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20)) |
+| **FR-PHY-05** | The system shall generate automated alerts for pending periodic checkups | FR-PHY-04 | Low | `UC-PHY-02` ([#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20)) |
+| **FR-PHY-06** | The system shall provide consult interfaces for examination schedules | — | Medium | `UC-PHY-03` ([#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21)) |
+| **FR-PHY-07** | The system shall support modifying, rescheduling, and cancelling prescribed orders | FR-PHY-01 | Medium | `UC-PHY-03` ([#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21)) |
+| **FR-PHY-08** | The system shall enforce reason capture and audit logging for order cancellations | FR-PHY-07 | Medium | `UC-PHY-03` ([#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21)) |
+| **FR-PHY-09** | The system shall allow physicians to record detailed execution data of procedures | FR-PHY-01 | Medium | `UC-PHY-05` ([#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23)) |
 | **FR-PHY-10** | The system shall record radiopharmaceutical/contrast agent administration details | FR-PHY-09 | Medium | `UC-PHY-05` ([#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23)) |
-| **FR-PHY-11** | The system shall capture adverse reactions and procedural complications | FR-PHY-09 | High | `UC-PHY-05` ([#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23)) |
+| **FR-PHY-11** | The system shall capture adverse reactions and procedural complications | FR-PHY-09 | Medium | `UC-PHY-05` ([#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23)) |
 | **FR-PHY-12** | The system shall provide structured authoring tools for diagnostic reports | FR-PHY-09 | High | `UC-PHY-04` ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
 | **FR-PHY-13** | The system shall support preliminary drafting and final digital signing of reports | FR-PHY-12 | High | `UC-PHY-04` ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
 | **FR-PHY-14** | The system shall integrate medical image viewing capabilities linked to reports | FR-PHY-12 | High | `UC-PHY-04` ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
 | **FR-PHY-15** | The system shall support addenda and amendments to finalized diagnostic reports | FR-PHY-13 | Medium | `UC-PHY-04` ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
-| **FR-PHY-16** | The system shall maintain complete audit history of all report revisions | FR-PHY-15 | High | `UC-PHY-04` ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
+| **FR-PHY-16** | The system shall maintain complete audit history of all report revisions | FR-PHY-15 | Medium | `UC-PHY-04` ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
 | **FR-PHY-17** | The system shall record and categorize clinical incidents | — | Medium | `UC-PHY-05` ([#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23)) |
 | **FR-PHY-18** | The system shall provide operational metric dashboards on order status | — | Low | `UC-PHY-06` ([#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24)) |
 | **FR-PHY-19** | The system shall generate statistical reports on procedure turn-around times | FR-PHY-18 | Low | `UC-PHY-06` ([#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24)) |
@@ -138,17 +138,25 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (Systems and software engineering
 
 ## 3. Team Use Cases Master Index
 
-The complete inventory of canonical Use Cases registered across the team in GitHub Issues and version-controlled specifications is structured as follows:
+> [!IMPORTANT]
+> ### Methodological Evolution: Transition from Granular Requisites to Macro Business Use Cases
+> During the initial Inception phase, an exploratory approach was drafted where individual Use Cases were conceived for nearly each granular Functional Requirement. 
+> 
+> Following peer reviews, instructor feedback, and the formal tenets of the **Unified Software Development Process (UP)** and Ivar Jacobson's use-case driven design, the team recognized that a Use Case must represent an **end-to-end, cohesive business transaction** that delivers measurable value to a primary actor—rather than isolated UI buttons or single field updates.
+> 
+> Consequently, the Use Case catalogue has been refactored into **canonical Macro Use Cases** (e.g., 6 for Physicians, 6 for Admissions). Each macro use case cohesively realizes multiple interrelated functional requirements (e.g., `UC-PHY-01` encapsulates patient identification, catalogue consultation, safety constraint verification, priority assignment, and order persistence). This consolidation establishes an optimal, realistic $1\text{ Use Case} : 1\text{ Developer} : 1\text{ Sprint}$ cadence.
+
+---
 
 ### 3.1 Physicians (Victoria Rodríguez Álamo)
 | CU Code | GitHub Issue | Title | Module | Phase | Priority | Specification File |
 | :---: | :---: | :--- | :--- | :---: | :---: | :---: |
-| `UC-PHY-01` | [#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19) | Order and Prescribe Diagnostic Procedure | `Physicians` (v0.1.0) | Elaboration | High | [`UC-PHY-01.md`](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/docs/use-cases/UC-PHY-01.md) |
-| `UC-PHY-02` | [#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20) | Order Periodic Follow-up Surveillance Procedure | `Physicians` (v0.2.0) | Elaboration | Medium | [`UC-PHY-02.md`](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/docs/use-cases/UC-PHY-02.md) |
-| `UC-PHY-03` | [#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21) | Manage Orders and Consult Clinical Execution Schedules | `Physicians` (v0.3.0) | Elaboration | High | [`UC-PHY-03.md`](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/docs/use-cases/UC-PHY-03.md) |
-| `UC-PHY-04` | [#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22) | Author, Edit, and Review Diagnostic Reports and Medical Images | `Physicians` (v0.1.0) | Elaboration | High | [`UC-PHY-04.md`](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/docs/use-cases/UC-PHY-04.md) |
-| `UC-PHY-05` | [#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23) | Log Procedure Execution Details and Clinical/Operational Incidents | `Physicians` (v0.2.0) | Elaboration | High | [`UC-PHY-05.md`](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/docs/use-cases/UC-PHY-05.md) |
-| `UC-PHY-06` | [#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24) | Consult Operational Metrics on Orders | `Physicians` (v0.1.0) | Elaboration | Low | [`UC-PHY-06.md`](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/docs/use-cases/UC-PHY-06.md) |
+| `UC-PHY-01` | [#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19) | Order and Prescribe Diagnostic Procedure | `sescam-order-entry` (v0.1.0) | Elaboration | **High** | [`UC-PHY-01.md`](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/docs/use-cases/UC-PHY-01.md) |
+| `UC-PHY-02` | [#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20) | Order Periodic Follow-up Surveillance Procedure | `sescam-order-entry` (v0.2.0) | Late Construction | **Low** | [`UC-PHY-02.md`](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/docs/use-cases/UC-PHY-02.md) |
+| `UC-PHY-03` | [#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21) | Manage Orders and Consult Clinical Execution Schedules | `sescam-order-entry` (v0.3.0) | Construction | **Medium** | [`UC-PHY-03.md`](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/docs/use-cases/UC-PHY-03.md) |
+| `UC-PHY-04` | [#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22) | Author, Edit, and Review Diagnostic Reports and Medical Images | `sescam-execution-reporting` (v0.1.0) | Elaboration | **High** | [`UC-PHY-04.md`](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/docs/use-cases/UC-PHY-04.md) |
+| `UC-PHY-05` | [#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23) | Log Procedure Execution Details and Clinical/Operational Incidents | `sescam-execution-reporting` (v0.2.0) | Construction | **Medium** | [`UC-PHY-05.md`](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/docs/use-cases/UC-PHY-05.md) |
+| `UC-PHY-06` | [#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24) | Consult Operational Metrics on Orders | `sescam-analytics` (v0.1.0) | Late Construction | **Low** | [`UC-PHY-06.md`](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/docs/use-cases/UC-PHY-06.md) |
 
 ### 3.2 Administrative Staff / Admissions (Rafael Camilo Rubio Quintero)
 | CU Code | GitHub Issue | Title | Module | Phase | Priority | Specification File |
