@@ -210,11 +210,12 @@ In strict compliance with **Criterion 3 (Dependency & Precedence Hierarchy)** of
 - **Physician (PHY):** Multi-modality prescription, execution logging, and diagnostic reporting.
 - **Patient (PAT):** Appointment portal, clinical guidance, notifications, and satisfaction surveys.
 
-<div align="center">
-<img width="1024" height="717" alt="use-case-dependencies-graph" src="https://github.com/user-attachments/assets/512eef24-ad1f-4074-85ad-6f551162411f" />  alt="Global Use Case Dependency Graph" width="950" style="border-radius: 8px; border: 1px solid #d0d7de; box-shadow: 0 4px 6px rgba(0,0,0,0.05);" />
-  <br/>
-  <sub><strong>Figure 5.1:</strong> Global Use Case Dependency and Execution Precedence Graph (Levels 0 through 11). Solid lines denote explicit document dependencies; dashed lines denote architectural service inferences; red connectors identify resolved circular dependencies.</sub>
-</div>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/512eef24-ad1f-4074-85ad-6f551162411f" alt="Global Use Case Dependency Graph" width="920" />
+</p>
+<p align="center">
+  <sub><b>Figure 5.1:</b> Global Use Case Dependency and Execution Precedence Graph (Levels 0 through 11). Solid lines denote explicit document dependencies; dashed lines denote architectural service inferences; red connectors identify resolved circular dependencies.</sub>
+</p>
 
 ### Architectural Insights of the Dependency Graph:
 1. **Foundation Level (Levels 0–2):** `SYS-02` (Roles & Access Control) and `SYS-01` (System Configurations) act as the foundational dependency root for the entire system; no clinical or administrative workflow can execute without security scopes and catalog parameters.
