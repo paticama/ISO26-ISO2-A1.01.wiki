@@ -147,7 +147,7 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 ---
 
-## Non-Functional Requirements
+## 4. Non-Functional Requirements
 
 This page records the non-functional requirements of the **Comprehensive Management System for Radiodiagnostics and Medical Imaging (SESCAM)**, developed by team **ISO26-ISO2-A1.01**.
 
@@ -157,7 +157,7 @@ Priorities follow the [prioritization methodology](https://github.com/paticama/I
 
 ---
 
-### 1. Product Quality Requirements
+### 4.1 Product Quality Requirements
 
 | ID | ISO Characteristic | Requirement | Priority |
 | :---: | :--- | :--- | :---: |
@@ -174,7 +174,7 @@ Priorities follow the [prioritization methodology](https://github.com/paticama/I
 
 ---
 
-### 2. Development Constraints
+### 4.2 Development Constraints
 
 The following requirements are imposed by the course specification on **how the system is built**, not on the quality of the product itself. They are listed here for traceability and are also governed by the Software Configuration Management Plan and `DECISIONS.md`.
 
@@ -191,11 +191,11 @@ The following requirements are imposed by the course specification on **how the 
 
 ---
 
-## 4. Use Cases
+## 5. Use cases
 
 The complete consolidated inventory of Macro Use Cases registered across the team in GitHub Issues is structured as follows:
 
-### 4.1 Patients
+### 5.1 Patients
 
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) | Phase |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- |
@@ -208,7 +208,7 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 
 ---
 
-### 4.2 Physicians
+### 5.2 Physicians
 
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) | Phase |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- |
@@ -221,7 +221,7 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 
 ---
 
-### 4.3 Administrative / Admissions
+### 5.3 Administrative / Admissions
 
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) | Phase |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- |
@@ -234,7 +234,7 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 
 ---
 
-### 4.4 System Administrators
+### 5.4 System Administrators
 
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) | Phase |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- |
@@ -246,7 +246,7 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 
 ---
 
-## 5. Cross-Subsystem Dependency Graph & Precedence Hierarchy
+## 6. Cross-Subsystem Dependency Graph & Precedence Hierarchy
 
 In strict compliance with **Criterion 3 (Dependency & Precedence Hierarchy)** of our ISO/IEC/IEEE 29148 prioritization methodology, the following global dependency graph maps the inter-subsystem execution precedence across all four user roles:
 - **System Administrator (ADM):** Parameter baseline, RBAC, integrations, and audit.
