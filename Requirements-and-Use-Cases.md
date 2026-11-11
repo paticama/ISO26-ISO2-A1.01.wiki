@@ -76,12 +76,12 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 | **FR-PHY-02** | The system shall capture diagnostic procedure requests with priority levels and clinical justifications | FR-PHY-01 | High | `UC-PHY-01` ([#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19)) |
 | **FR-PHY-03** | The system shall record anatomical regions, lateralities, and examination modalities | FR-PHY-01 | High | `UC-PHY-01` ([#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19)) |
 | **FR-PHY-04** | The system shall allow physicians to schedule periodic surveillance follow-ups | FR-PHY-01 | Low | `UC-PHY-02` ([#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20)) |
-| FR-PHY-05 | The system shall automatically generate the future scheduling requests of a periodic follow-up | FR-PHY-04 | Low | UC-PHY-02 ([#20](<copilot-ref kind="issue" target-id="https://github.com/paticama/ISO26-ISO2-A1.01/issues/20" label="Issue #20" />)) |
+| **FR-PHY-05** | The system shall automatically generate the future scheduling requests of a periodic follow-up | FR-PHY-04 | Low | `UC-PHY-02` ([#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20)) |
 | **FR-PHY-06** | The system shall provide consult interfaces for examination schedules | — | Medium | `UC-PHY-03` ([#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21)) |
-| FR-PHY-07 | The system shall allow physicians to modify the clinical details and priority of, or cancel, a prescribed order | FR-PHY-01 | Medium | UC-PHY-03 ([#21](<copilot-ref kind="issue" target-id="https://github.com/paticama/ISO26-ISO2-A1.01/issues/21" label="Issue #21" />)) |
+| **FR-PHY-07** | The system shall allow physicians to modify the clinical details and priority of, or cancel, a prescribed order | FR-PHY-01 | Medium | `UC-PHY-03` ([#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21)) |
 | **FR-PHY-08** | The system shall enforce reason capture and audit logging for order cancellations | FR-PHY-07 | Medium | `UC-PHY-03` ([#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21)) |
 | **FR-PHY-09** | The system shall allow physicians to record detailed execution data of procedures | FR-PHY-01 | High | `UC-PHY-05` ([#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23)) |
-| FR-PHY-10 | The system shall record the contrast medium details administered during a procedure | FR-PHY-09 | Medium | UC-PHY-05 ([#23](<copilot-ref kind="issue" target-id="https://github.com/paticama/ISO26-ISO2-A1.01/issues/23" label="Issue #23" />)) |
+| **FR-PHY-10** | The system shall record the contrast medium details administered during a procedure | FR-PHY-09 | Medium | `UC-PHY-05` ([#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23)) |
 | **FR-PHY-11** | The system shall capture adverse reactions and procedural complications | FR-PHY-09 | Medium | `UC-PHY-05` ([#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23)) |
 | **FR-PHY-12** | The system shall provide structured authoring tools for diagnostic reports | FR-PHY-09 | High | `UC-PHY-04` ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
 | **FR-PHY-13** | The system shall support preliminary drafting and final digital signing of reports | FR-PHY-12 | High | `UC-PHY-04` ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
@@ -110,7 +110,7 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 | **FR-AAD-09** | The system must generate reports evaluating schedule occupancy rates, patient waiting times, and appointment cancellations. | FR-AAD-04, FR-AAD-08, FR-AAD-10, FR-AAD-12 | High | `UC-AAD-06` ([#89](https://github.com/paticama/ISO26-ISO2-A1.01/issues/89)) |
 | **FR-AAD-10** | The system must manage the patient waitlist | FR-AAD-01 | Medium | `UC-AAD-03` ([#86](https://github.com/paticama/ISO26-ISO2-A1.01/issues/86)) |
 | **FR-AAD-11** | The system must manage patient priority | FR-AAD-10 | Low | `UC-AAD-03` ([#86](https://github.com/paticama/ISO26-ISO2-A1.01/issues/86)) |
-| FR-AAD-12 | The system must allow admissions staff to book physician-ordered examinations into available slots, and to reschedule or cancel appointments, including those requested by patients. | FR-AAD-01, FR-AAD-04 | High | UC-AAD-05 ([#88](<copilot-ref kind="issue" target-id="https://github.com/paticama/ISO26-ISO2-A1.01/issues/88" label="Issue #88" />)) |
+| **FR-AAD-12** | The system must allow admissions staff to book physician-ordered examinations into available slots, and to reschedule or cancel appointments, including those requested by patients. | FR-AAD-01, FR-AAD-04 | High | `UC-AAD-05` ([#88](https://github.com/paticama/ISO26-ISO2-A1.01/issues/88)) |
 
 ---
 
