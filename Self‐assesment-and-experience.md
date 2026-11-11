@@ -48,7 +48,8 @@ In accordance with course guidelines, this section documents the individualized 
 ---
 
 #### Victoria Rodríguez Álamo
-> *" "*
+> *"This week I feel tired as we have lot of work from several subjects, but I'm more postive with this project now as I think that we're finding a way of getting this project done."*
+
 ---
 
 #### Antonio Natán Fechete Carpea
