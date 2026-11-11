@@ -35,11 +35,28 @@ In accordance with course guidelines, this section documents the individualized 
 ---
 
 #### Åsta Emilie Bergum
-- **28.10.2026 — Fearful / Anxious / Overwhelmed:**
-  > *"I am feeling very stressed in regards to the project as i do feel like we are very behind. It is a big project and i am already overthinking the amount of work we have to do going forward."*
+> *"I am feeling very stressed in regards to the project as i do feel like we are very behind. It is a big project and i am already overthinking the amount of work we have to do going forward."*
 
-- **09.11.2026 — Bad / Tired / Unfocused:**
-  > *"Today i feel very tired and unfocused since i did not get enough sleep, however i do feel more hopeful of the project as the meeting was very efficient and we cleared up a lot of stuff. Still very stressed, but not as much as last time"*
+### Week 09/11/2026 – 15/11/2026
+
+#### Patricia Camacho Rivallo
+
+---
+
+#### Rafael Camilo Rubio Quintero
+
+---
+
+#### Victoria Rodríguez Álamo
+
+---
+
+#### Antonio Natán Fechete Carpea
+
+---
+
+#### Åsta Emilie Bergum
+> *"Today i feel very tired and unfocused since i did not get enough sleep, however i do feel more hopeful of the project as the meeting was very efficient and we cleared up a lot of stuff. Still very stressed, but not as much as last time"*
 
 ---
 
