@@ -46,25 +46,25 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 | ID | Functional Requirement Description | Dependencies | Priority | Use Case(s) |
 | :--- | :--- | :---: | :---: | :--- |
-| <a id="fr-pat-01"></a>**FR-PAT-01** | The system must display the list of scheduled appointments associated with the patient | — | High | [`UC-PAT-01`](#fr-pat-01) ([#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102)) |
-| <a id="fr-pat-02"></a>**FR-PAT-02** | The system must display detailed information about a selected scheduled appointment | FR-PAT-01 | High | [`UC-PAT-01`](#fr-pat-02) ([#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102)) |
-| <a id="fr-pat-03"></a>**FR-PAT-03** | The system must allow the patient to confirm a scheduled appointment | FR-PAT-01 | Medium | [`UC-PAT-01`](#fr-pat-03) ([#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102)) |
-| <a id="fr-pat-04"></a>**FR-PAT-04** | The system must allow the patient to request the rescheduling of a scheduled appointment | FR-PAT-01 | Low | [`UC-PAT-01`](#fr-pat-04) ([#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102)) |
-| <a id="fr-pat-05"></a>**FR-PAT-05** | The system must allow the patient to cancel a scheduled appointment | FR-PAT-01 | Medium | [`UC-PAT-01`](#fr-pat-05) ([#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102)) |
-| <a id="fr-pat-06"></a>**FR-PAT-06** | The system must send automated notifications and reminders to patients regarding relevant events and updates | — | Medium | [`UC-PAT-03`](#fr-pat-06) ([#105](https://github.com/paticama/ISO26-ISO2-A1.01/issues/105)) |
-| <a id="fr-pat-07"></a>**FR-PAT-07** | The system must notify patients about their scheduled appointments and send appointment reminders | FR-PAT-06 | Medium | [`UC-PAT-03`](#fr-pat-07) ([#105](https://github.com/paticama/ISO26-ISO2-A1.01/issues/105)) |
-| <a id="fr-pat-08"></a>**FR-PAT-08** | The system must send notifications and reminders regarding pre-procedure preparation instructions | FR-PAT-06 | Medium | [`UC-PAT-03`](#fr-pat-08) ([#105](https://github.com/paticama/ISO26-ISO2-A1.01/issues/105)) |
-| <a id="fr-pat-09"></a>**FR-PAT-09** | The system must notify patients when their diagnostic reports become available | FR-PAT-06 | Medium | [`UC-PAT-03`](#fr-pat-09) ([#105](https://github.com/paticama/ISO26-ISO2-A1.01/issues/105)) |
-| <a id="fr-pat-10"></a>**FR-PAT-10** | The system must allow patients to view pre-procedure preparation instructions associated with their scheduled diagnostic procedures | — | Medium | [`UC-PAT-01`](#fr-pat-10) ([#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102)) |
-| <a id="fr-pat-11"></a>**FR-PAT-11** | The system must allow patients to check the availability status of their diagnostic reports | — | High | [`UC-PAT-02`](#fr-pat-11) ([#106](https://github.com/paticama/ISO26-ISO2-A1.01/issues/106)) |
-| <a id="fr-pat-12"></a>**FR-PAT-12** | The system must display the list of historical records of completed diagnostic procedures associated with the patient | — | High | [`UC-PAT-02`](#fr-pat-12) ([#106](https://github.com/paticama/ISO26-ISO2-A1.01/issues/106)) |
-| <a id="fr-pat-13"></a>**FR-PAT-13** | The system must display detailed information about a selected historical diagnostic procedure | FR-PAT-12 | High | [`UC-PAT-02`](#fr-pat-13) ([#106](https://github.com/paticama/ISO26-ISO2-A1.01/issues/106)) |
-| <a id="fr-pat-14"></a>**FR-PAT-14** | The system must allow patients to submit incident reports | — | Medium | [`UC-PAT-05`](#fr-pat-14) ([#103](https://github.com/paticama/ISO26-ISO2-A1.01/issues/103)) |
-| <a id="fr-pat-15"></a>**FR-PAT-15** | The system must allow patients to complete and submit satisfaction surveys | — | Low | [`UC-PAT-06`](#fr-pat-15) ([#104](https://github.com/paticama/ISO26-ISO2-A1.01/issues/104)) |
-| <a id="fr-pat-16"></a>**FR-PAT-16** | The system must display the scheduled follow-up examinations and periodic checkups associated with the patient | FR-PAT-01 | Medium | [`UC-PAT-04`](#fr-pat-16) ([#101](https://github.com/paticama/ISO26-ISO2-A1.01/issues/101)) |
-| <a id="fr-pat-17"></a>**FR-PAT-17** | The system must display detailed information about a selected scheduled follow-up examination or periodic checkup | FR-PAT-16 | Medium | [`UC-PAT-04`](#fr-pat-17) ([#101](https://github.com/paticama/ISO26-ISO2-A1.01/issues/101)) |
-| <a id="fr-pat-18"></a>**FR-PAT-18** | The system must display clinical guidelines associated with a scheduled follow-up examination or periodic checkup | FR-PAT-17 | Low | [`UC-PAT-04`](#fr-pat-18) ([#101](https://github.com/paticama/ISO26-ISO2-A1.01/issues/101)) |
-| <a id="fr-pat-19"></a>**FR-PAT-19** | The system must display detailed information about a selected clinical guideline | FR-PAT-18 | Low | [`UC-PAT-04`](#fr-pat-19) ([#101](https://github.com/paticama/ISO26-ISO2-A1.01/issues/101)) |
+| **FR-PAT-01** | The system must display the list of scheduled appointments associated with the patient | — | High | `UC-PAT-01` ([#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102)) |
+| **FR-PAT-02** | The system must display detailed information about a selected scheduled appointment | FR-PAT-01 | High | `UC-PAT-01` ([#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102)) |
+| **FR-PAT-03** | The system must allow the patient to confirm a scheduled appointment | FR-PAT-01 | Medium | `UC-PAT-01` ([#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102)) |
+| **FR-PAT-04** | The system must allow the patient to request the rescheduling of a scheduled appointment | FR-PAT-01 | Low | `UC-PAT-01` ([#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102)) |
+| **FR-PAT-05** | The system must allow the patient to cancel a scheduled appointment | FR-PAT-01 | Medium | `UC-PAT-01` ([#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102)) |
+| **FR-PAT-06** | The system must send automated notifications and reminders to patients regarding relevant events and updates | — | Medium | `UC-PAT-03` ([#105](https://github.com/paticama/ISO26-ISO2-A1.01/issues/105)) |
+| **FR-PAT-07** | The system must notify patients about their scheduled appointments and send appointment reminders | FR-PAT-06 | Medium | `UC-PAT-03` ([#105](https://github.com/paticama/ISO26-ISO2-A1.01/issues/105)) |
+| **FR-PAT-08** | The system must send notifications and reminders regarding pre-procedure preparation instructions | FR-PAT-06 | Medium | `UC-PAT-03` ([#105](https://github.com/paticama/ISO26-ISO2-A1.01/issues/105)) |
+| **FR-PAT-09** | The system must notify patients when their diagnostic reports become available | FR-PAT-06 | Medium | `UC-PAT-03` ([#105](https://github.com/paticama/ISO26-ISO2-A1.01/issues/105)) |
+| **FR-PAT-10** | The system must allow patients to view pre-procedure preparation instructions associated with their scheduled diagnostic procedures | — | Medium | `UC-PAT-01` ([#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102)) |
+| **FR-PAT-11** | The system must allow patients to check the availability status of their diagnostic reports | — | High | `UC-PAT-02` ([#106](https://github.com/paticama/ISO26-ISO2-A1.01/issues/106)) |
+| **FR-PAT-12** | The system must display the list of historical records of completed diagnostic procedures associated with the patient | — | High | `UC-PAT-02` ([#106](https://github.com/paticama/ISO26-ISO2-A1.01/issues/106)) |
+| **FR-PAT-13** | The system must display detailed information about a selected historical diagnostic procedure | FR-PAT-12 | High | `UC-PAT-02` ([#106](https://github.com/paticama/ISO26-ISO2-A1.01/issues/106)) |
+| **FR-PAT-14** | The system must allow patients to submit incident reports | — | Medium | `UC-PAT-05` ([#103](https://github.com/paticama/ISO26-ISO2-A1.01/issues/103)) |
+| **FR-PAT-15** | The system must allow patients to complete and submit satisfaction surveys | — | Low | `UC-PAT-06` ([#104](https://github.com/paticama/ISO26-ISO2-A1.01/issues/104)) |
+| **FR-PAT-16** | The system must display the scheduled follow-up examinations and periodic checkups associated with the patient | FR-PAT-01 | Medium | `UC-PAT-04` ([#101](https://github.com/paticama/ISO26-ISO2-A1.01/issues/101)) |
+| **FR-PAT-17** | The system must display detailed information about a selected scheduled follow-up examination or periodic checkup | FR-PAT-16 | Medium | `UC-PAT-04` ([#101](https://github.com/paticama/ISO26-ISO2-A1.01/issues/101)) |
+| **FR-PAT-18** | The system must display clinical guidelines associated with a scheduled follow-up examination or periodic checkup | FR-PAT-17 | Low | `UC-PAT-04` ([#101](https://github.com/paticama/ISO26-ISO2-A1.01/issues/101)) |
+| **FR-PAT-19** | The system must display detailed information about a selected clinical guideline | FR-PAT-18 | Low | `UC-PAT-04` ([#101](https://github.com/paticama/ISO26-ISO2-A1.01/issues/101)) |
 
 ---
 
@@ -72,26 +72,26 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 | ID | Functional Requirement Description | Dependencies | Priority | Use Case(s) |
 | :--- | :--- | :---: | :---: | :--- |
-| <a id="fr-phy-01"></a>**FR-PHY-01** | The system shall enable physicians to prescribe multi-modality diagnostic imaging procedures | — | High | [`UC-PHY-01`](#fr-phy-01) ([#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19)) |
-| <a id="fr-phy-02"></a>**FR-PHY-02** | The system shall capture diagnostic procedure requests with priority levels and clinical justifications | FR-PHY-01 | High | [`UC-PHY-01`](#fr-phy-02) ([#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19)) |
-| <a id="fr-phy-03"></a>**FR-PHY-03** | The system shall record anatomical regions, lateralities, and examination modalities | FR-PHY-01 | High | [`UC-PHY-01`](#fr-phy-03) ([#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19)) |
-| <a id="fr-phy-04"></a>**FR-PHY-04** | The system shall allow physicians to schedule periodic surveillance follow-ups | FR-PHY-01 | Low | [`UC-PHY-02`](#fr-phy-04) ([#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20)) |
-| <a id="fr-phy-05"></a>**FR-PHY-05** | The system shall automatically generate the future scheduling requests of a periodic follow-up | FR-PHY-04 | Low | [`UC-PHY-02`](#fr-phy-05) ([#20](<copilot-ref kind="issue" target-id="https://github.com/paticama/ISO26-ISO2-A1.01/issues/20" label="Issue #20" />)) |
-| <a id="fr-phy-06"></a>**FR-PHY-06** | The system shall provide consult interfaces for examination schedules | — | Medium | [`UC-PHY-03`](#fr-phy-06) ([#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21)) |
-| <a id="fr-phy-07"></a>**FR-PHY-07** | The system shall allow physicians to modify the clinical details and priority of, or cancel, a prescribed order | FR-PHY-01 | Medium | [`UC-PHY-03`](#fr-phy-07) ([#21](<copilot-ref kind="issue" target-id="https://github.com/paticama/ISO26-ISO2-A1.01/issues/21" label="Issue #21" />)) |
-| <a id="fr-phy-08"></a>**FR-PHY-08** | The system shall enforce reason capture and audit logging for order cancellations | FR-PHY-07 | Medium | [`UC-PHY-03`](#fr-phy-08) ([#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21)) |
-| <a id="fr-phy-09"></a>**FR-PHY-09** | The system shall allow physicians to record detailed execution data of procedures | FR-PHY-01 | High | [`UC-PHY-05`](#fr-phy-09) ([#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23)) |
-| <a id="fr-phy-10"></a>**FR-PHY-10** | The system shall record the contrast medium details administered during a procedure | FR-PHY-09 | Medium | [`UC-PHY-05`](#fr-phy-10) ([#23](<copilot-ref kind="issue" target-id="https://github.com/paticama/ISO26-ISO2-A1.01/issues/23" label="Issue #23" />)) |
-| <a id="fr-phy-11"></a>**FR-PHY-11** | The system shall capture adverse reactions and procedural complications | FR-PHY-09 | Medium | [`UC-PHY-05`](#fr-phy-11) ([#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23)) |
-| <a id="fr-phy-12"></a>**FR-PHY-12** | The system shall provide structured authoring tools for diagnostic reports | FR-PHY-09 | High | [`UC-PHY-04`](#fr-phy-12) ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
-| <a id="fr-phy-13"></a>**FR-PHY-13** | The system shall support preliminary drafting and final digital signing of reports | FR-PHY-12 | High | [`UC-PHY-04`](#fr-phy-13) ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
-| <a id="fr-phy-14"></a>**FR-PHY-14** | The system shall integrate medical image viewing capabilities linked to reports | FR-PHY-12 | High | [`UC-PHY-04`](#fr-phy-14) ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
-| <a id="fr-phy-15"></a>**FR-PHY-15** | The system shall support addenda and amendments to finalized diagnostic reports | FR-PHY-13 | High | [`UC-PHY-04`](#fr-phy-15) ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
-| <a id="fr-phy-16"></a>**FR-PHY-16** | The system shall maintain complete audit history of all report revisions | FR-PHY-15 | High | [`UC-PHY-04`](#fr-phy-16) ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
-| <a id="fr-phy-17"></a>**FR-PHY-17** | The system shall record and categorize clinical incidents | — | Medium | [`UC-PHY-05`](#fr-phy-17) ([#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23)) |
-| <a id="fr-phy-18"></a>**FR-PHY-18** | The system shall provide operational metric dashboards on order status | — | Low | [`UC-PHY-06`](#fr-phy-18) ([#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24)) |
-| <a id="fr-phy-19"></a>**FR-PHY-19** | The system shall generate statistical reports on procedure turn-around times | FR-PHY-18 | Low | [`UC-PHY-06`](#fr-phy-19) ([#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24)) |
-| <a id="fr-phy-20"></a>**FR-PHY-20** | The system shall allow physicians to export clinical and statistical summaries | FR-PHY-18 | Low | [`UC-PHY-06`](#fr-phy-20) ([#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24)) |
+| **FR-PHY-01** | The system shall enable physicians to prescribe multi-modality diagnostic imaging procedures | — | High | `UC-PHY-01` ([#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19)) |
+| **FR-PHY-02** | The system shall capture diagnostic procedure requests with priority levels and clinical justifications | FR-PHY-01 | High | `UC-PHY-01` ([#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19)) |
+| **FR-PHY-03** | The system shall record anatomical regions, lateralities, and examination modalities | FR-PHY-01 | High | `UC-PHY-01` ([#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19)) |
+| **FR-PHY-04** | The system shall allow physicians to schedule periodic surveillance follow-ups | FR-PHY-01 | Low | `UC-PHY-02` ([#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20)) |
+| FR-PHY-05 | The system shall automatically generate the future scheduling requests of a periodic follow-up | FR-PHY-04 | Low | UC-PHY-02 ([#20](<copilot-ref kind="issue" target-id="https://github.com/paticama/ISO26-ISO2-A1.01/issues/20" label="Issue #20" />)) |
+| **FR-PHY-06** | The system shall provide consult interfaces for examination schedules | — | Medium | `UC-PHY-03` ([#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21)) |
+| FR-PHY-07 | The system shall allow physicians to modify the clinical details and priority of, or cancel, a prescribed order | FR-PHY-01 | Medium | UC-PHY-03 ([#21](<copilot-ref kind="issue" target-id="https://github.com/paticama/ISO26-ISO2-A1.01/issues/21" label="Issue #21" />)) |
+| **FR-PHY-08** | The system shall enforce reason capture and audit logging for order cancellations | FR-PHY-07 | Medium | `UC-PHY-03` ([#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21)) |
+| **FR-PHY-09** | The system shall allow physicians to record detailed execution data of procedures | FR-PHY-01 | High | `UC-PHY-05` ([#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23)) |
+| FR-PHY-10 | The system shall record the contrast medium details administered during a procedure | FR-PHY-09 | Medium | UC-PHY-05 ([#23](<copilot-ref kind="issue" target-id="https://github.com/paticama/ISO26-ISO2-A1.01/issues/23" label="Issue #23" />)) |
+| **FR-PHY-11** | The system shall capture adverse reactions and procedural complications | FR-PHY-09 | Medium | `UC-PHY-05` ([#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23)) |
+| **FR-PHY-12** | The system shall provide structured authoring tools for diagnostic reports | FR-PHY-09 | High | `UC-PHY-04` ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
+| **FR-PHY-13** | The system shall support preliminary drafting and final digital signing of reports | FR-PHY-12 | High | `UC-PHY-04` ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
+| **FR-PHY-14** | The system shall integrate medical image viewing capabilities linked to reports | FR-PHY-12 | High | `UC-PHY-04` ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
+| **FR-PHY-15** | The system shall support addenda and amendments to finalized diagnostic reports | FR-PHY-13 | High | `UC-PHY-04` ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
+| **FR-PHY-16** | The system shall maintain complete audit history of all report revisions | FR-PHY-15 | High | `UC-PHY-04` ([#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22)) |
+| **FR-PHY-17** | The system shall record and categorize clinical incidents | — | Medium | `UC-PHY-05` ([#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23)) |
+| **FR-PHY-18** | The system shall provide operational metric dashboards on order status | — | Low | `UC-PHY-06` ([#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24)) |
+| **FR-PHY-19** | The system shall generate statistical reports on procedure turn-around times | FR-PHY-18 | Low | `UC-PHY-06` ([#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24)) |
+| **FR-PHY-20** | The system shall allow physicians to export clinical and statistical summaries | FR-PHY-18 | Low | `UC-PHY-06` ([#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24)) |
 
 ---
 
@@ -99,18 +99,18 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 | ID | Functional Requirement Description | Dependencies | Priority | Use Case(s) |
 | :--- | :--- | :---: | :---: | :--- |
-| <a id="fr-aad-01"></a>**FR-AAD-01** | The system must manage patient registration | — | High | [`UC-AAD-01`](#fr-aad-01) ([#84](https://github.com/paticama/ISO26-ISO2-A1.01/issues/84)) |
-| <a id="fr-aad-02"></a>**FR-AAD-02** | The system must manage patient discharge | FR-AAD-01 | Medium | [`UC-AAD-01`](#fr-aad-02) ([#84](https://github.com/paticama/ISO26-ISO2-A1.01/issues/84)) |
-| <a id="fr-aad-03"></a>**FR-AAD-03** | The system must modify patient data | FR-AAD-01 | Medium | [`UC-AAD-01`](#fr-aad-03) ([#84](https://github.com/paticama/ISO26-ISO2-A1.01/issues/84)) |
-| <a id="fr-aad-04"></a>**FR-AAD-04** | The system must manage the schedule of physicians | — | High | [`UC-AAD-02`](#fr-aad-04) ([#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85)) |
-| <a id="fr-aad-05"></a>**FR-AAD-05** | The system must cancel the schedule of a physician | FR-AAD-04 | Medium | [`UC-AAD-02`](#fr-aad-05) ([#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85)) |
-| <a id="fr-aad-06"></a>**FR-AAD-06** | The system must handle the rescheduling of a physician's schedule | FR-AAD-04 | Medium | [`UC-AAD-02`](#fr-aad-06) ([#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85)) |
-| <a id="fr-aad-07"></a>**FR-AAD-07** | The system must manage the schedule of medical staff | — | Medium | [`UC-AAD-02`](#fr-aad-07) ([#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85)) |
-| <a id="fr-aad-08"></a>**FR-AAD-08** | The system must manage the worklist of medical staff | FR-AAD-07, FR-AAD-12 | High | [`UC-AAD-04`](#fr-aad-08) ([#87](https://github.com/paticama/ISO26-ISO2-A1.01/issues/87)) |
-| <a id="fr-aad-09"></a>**FR-AAD-09** | The system must generate reports evaluating schedule occupancy rates, patient waiting times, and appointment cancellations. | FR-AAD-04, FR-AAD-08, FR-AAD-10, FR-AAD-12 | High | [`UC-AAD-06`](#fr-aad-09) ([#89](https://github.com/paticama/ISO26-ISO2-A1.01/issues/89)) |
-| <a id="fr-aad-10"></a>**FR-AAD-10** | The system must manage the patient waitlist | FR-AAD-01 | Medium | [`UC-AAD-03`](#fr-aad-10) ([#86](https://github.com/paticama/ISO26-ISO2-A1.01/issues/86)) |
-| <a id="fr-aad-11"></a>**FR-AAD-11** | The system must manage patient priority | FR-AAD-10 | Low | [`UC-AAD-03`](#fr-aad-11) ([#86](https://github.com/paticama/ISO26-ISO2-A1.01/issues/86)) |
-| <a id="fr-aad-12"></a>**FR-AAD-12** | The system must allow admissions staff to book physician-ordered examinations into available slots, and to reschedule or cancel appointments, including those requested by patients. | FR-AAD-01, FR-AAD-04 | High | [`UC-AAD-05`](#fr-aad-12) ([#88](<copilot-ref kind="issue" target-id="https://github.com/paticama/ISO26-ISO2-A1.01/issues/88" label="Issue #88" />)) |
+| **FR-AAD-01** | The system must manage patient registration | — | High | `UC-AAD-01` ([#84](https://github.com/paticama/ISO26-ISO2-A1.01/issues/84)) |
+| **FR-AAD-02** | The system must manage patient discharge | FR-AAD-01 | Medium | `UC-AAD-01` ([#84](https://github.com/paticama/ISO26-ISO2-A1.01/issues/84)) |
+| **FR-AAD-03** | The system must modify patient data | FR-AAD-01 | Medium | `UC-AAD-01` ([#84](https://github.com/paticama/ISO26-ISO2-A1.01/issues/84)) |
+| **FR-AAD-04** | The system must manage the schedule of physicians | — | High | `UC-AAD-02` ([#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85)) |
+| **FR-AAD-05** | The system must cancel the schedule of a physician | FR-AAD-04 | Medium | `UC-AAD-02` ([#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85)) |
+| **FR-AAD-06** | The system must handle the rescheduling of a physician's schedule | FR-AAD-04 | Medium | `UC-AAD-02` ([#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85)) |
+| **FR-AAD-07** | The system must manage the schedule of medical staff | — | Medium | `UC-AAD-02` ([#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85)) |
+| **FR-AAD-08** | The system must manage the worklist of medical staff | FR-AAD-07, FR-AAD-12 | High | `UC-AAD-04` ([#87](https://github.com/paticama/ISO26-ISO2-A1.01/issues/87)) |
+| **FR-AAD-09** | The system must generate reports evaluating schedule occupancy rates, patient waiting times, and appointment cancellations. | FR-AAD-04, FR-AAD-08, FR-AAD-10, FR-AAD-12 | High | `UC-AAD-06` ([#89](https://github.com/paticama/ISO26-ISO2-A1.01/issues/89)) |
+| **FR-AAD-10** | The system must manage the patient waitlist | FR-AAD-01 | Medium | `UC-AAD-03` ([#86](https://github.com/paticama/ISO26-ISO2-A1.01/issues/86)) |
+| **FR-AAD-11** | The system must manage patient priority | FR-AAD-10 | Low | `UC-AAD-03` ([#86](https://github.com/paticama/ISO26-ISO2-A1.01/issues/86)) |
+| FR-AAD-12 | The system must allow admissions staff to book physician-ordered examinations into available slots, and to reschedule or cancel appointments, including those requested by patients. | FR-AAD-01, FR-AAD-04 | High | UC-AAD-05 ([#88](<copilot-ref kind="issue" target-id="https://github.com/paticama/ISO26-ISO2-A1.01/issues/88" label="Issue #88" />)) |
 
 ---
 
@@ -118,32 +118,32 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 | ID | Functional Requirement Description | Dependencies | Priority | Use Case(s) |
 | :--- | :--- | :---: | :---: | :--- |
-| <a id="fr-adm-01"></a>**FR-ADM-01** | The system must manage system parameter configurations | — | High | [`UC-ADM-01`](#fr-adm-01) ([#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44)) |
-| <a id="fr-adm-02"></a>**FR-ADM-02** | The system must manage the catalogue and attributes of examination types | FR-ADM-01 | High | [`UC-ADM-01`](#fr-adm-02) ([#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44)) |
-| <a id="fr-adm-03"></a>**FR-ADM-03** | The system must manage imaging procedure clinical protocols and guidelines | FR-ADM-01 | High | [`UC-ADM-01`](#fr-adm-03) ([#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44)) |
-| <a id="fr-adm-04"></a>**FR-ADM-04** | The system must manage room and modality operating schedules | FR-ADM-01 | High | [`UC-ADM-01`](#fr-adm-04) ([#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44)) |
-| <a id="fr-adm-05"></a>**FR-ADM-05** | The system must manage appointment scheduling and slot allocation policies | FR-ADM-01 | High | [`UC-ADM-01`](#fr-adm-05) ([#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44)) |
-| <a id="fr-adm-06"></a>**FR-ADM-06** | The system must manage clinical triage and priority tiers | FR-ADM-01 | High | [`UC-ADM-01`](#fr-adm-06) ([#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44)) |
-| <a id="fr-adm-07"></a>**FR-ADM-07** | The system must manage user roles and security permissions | — | High | [`UC-ADM-02`](#fr-adm-07) ([#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50)) |
-| <a id="fr-adm-08"></a>**FR-ADM-08** | The system must manage role definitions and access capability profiles | FR-ADM-07 | High | [`UC-ADM-02`](#fr-adm-08) ([#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50)) |
-| <a id="fr-adm-09"></a>**FR-ADM-09** | The system must assign and revoke roles for system users | FR-ADM-07 | High | [`UC-ADM-02`](#fr-adm-09) ([#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50)) |
-| <a id="fr-adm-10"></a>**FR-ADM-10** | The system must enforce access control policies across system features | FR-ADM-07 | Medium | [`UC-ADM-02`](#fr-adm-10) ([#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50)) |
-| <a id="fr-adm-11"></a>**FR-ADM-11** | The system must audit system activities and clinical data access | — | High | [`UC-ADM-03`](#fr-adm-11) ([#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54)) |
-| <a id="fr-adm-12"></a>**FR-ADM-12** | The system must record audit logs of clinical data consultations | FR-ADM-11 | High | [`UC-ADM-03`](#fr-adm-12) ([#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54)) |
-| <a id="fr-adm-13"></a>**FR-ADM-13** | The system must record audit logs of diagnostic report modifications and order status changes | FR-ADM-11 | High | [`UC-ADM-03`](#fr-adm-13) ([#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54)) |
-| <a id="fr-adm-14"></a>**FR-ADM-14** | The system must display audit trail records and query filters for security inspections | FR-ADM-11 | High | [`UC-ADM-03`](#fr-adm-14) ([#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54)) |
-| <a id="fr-adm-15"></a>**FR-ADM-15** | The system must export audit reports for compliance and data protection inspections | FR-ADM-14 | Medium | [`UC-ADM-03`](#fr-adm-15) ([#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54)) |
-| <a id="fr-adm-16"></a>**FR-ADM-16** | The system must manage integrations with external hospital systems | — | High | [`UC-ADM-04`](#fr-adm-16) ([#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59)) |
-| <a id="fr-adm-17"></a>**FR-ADM-17** | The system must configure and authenticate via corporate Single Sign-On (SSO) | FR-ADM-16 | High | [`UC-ADM-04`](#fr-adm-17) ([#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59)) |
-| <a id="fr-adm-18"></a>**FR-ADM-18** | The system must configure data exchange with Electronic Health Record (EHR / HCE) | FR-ADM-16 | High | [`UC-ADM-04`](#fr-adm-18) ([#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59)) |
-| <a id="fr-adm-19"></a>**FR-ADM-19** | The system must configure data synchronization with patient admission and administration systems | FR-ADM-16 | High | [`UC-ADM-04`](#fr-adm-19) ([#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59)) |
-| <a id="fr-adm-20"></a>**FR-ADM-20** | The system must configure interoperability interfaces with departmental RIS/PACS platforms | FR-ADM-16 | High | [`UC-ADM-04`](#fr-adm-20) ([#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59)) |
-| <a id="fr-adm-21"></a>**FR-ADM-21** | The system must monitor status and communication health of external integration endpoints | FR-ADM-16 | Medium | [`UC-ADM-04`](#fr-adm-21) ([#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59)) |
-| <a id="fr-adm-22"></a>**FR-ADM-22** | The system must generate global statistics and usage reports | — | High | [`UC-ADM-05`](#fr-adm-22) ([#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65)) |
-| <a id="fr-adm-23"></a>**FR-ADM-23** | The system must generate operational statistics on resource utilization and waiting times | FR-ADM-22 | High | [`UC-ADM-05`](#fr-adm-23) ([#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65)) |
-| <a id="fr-adm-24"></a>**FR-ADM-24** | The system must generate global reports on examination throughput and order fulfillment | FR-ADM-22 | High | [`UC-ADM-05`](#fr-adm-24) ([#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65)) |
-| <a id="fr-adm-25"></a>**FR-ADM-25** | The system must generate system usage and user activity analytics | FR-ADM-22 | High | [`UC-ADM-05`](#fr-adm-25) ([#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65)) |
-| <a id="fr-adm-26"></a>**FR-ADM-26** | The system must export aggregated statistical reports in standard document formats | FR-ADM-22 | Medium | [`UC-ADM-05`](#fr-adm-26) ([#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65)) |
+| **FR-ADM-01** | The system must manage system parameter configurations | — | High | `UC-ADM-01` ([#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44)) |
+| **FR-ADM-02** | The system must manage the catalogue and attributes of examination types | FR-ADM-01 | High | `UC-ADM-01` ([#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44)) |
+| **FR-ADM-03** | The system must manage imaging procedure clinical protocols and guidelines | FR-ADM-01 | High | `UC-ADM-01` ([#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44)) |
+| **FR-ADM-04** | The system must manage room and modality operating schedules | FR-ADM-01 | High | `UC-ADM-01` ([#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44)) |
+| **FR-ADM-05** | The system must manage appointment scheduling and slot allocation policies | FR-ADM-01 | High | `UC-ADM-01` ([#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44)) |
+| **FR-ADM-06** | The system must manage clinical triage and priority tiers | FR-ADM-01 | High | `UC-ADM-01` ([#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44)) |
+| **FR-ADM-07** | The system must manage user roles and security permissions | — | High | `UC-ADM-02` ([#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50)) |
+| **FR-ADM-08** | The system must manage role definitions and access capability profiles | FR-ADM-07 | High | `UC-ADM-02` ([#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50)) |
+| **FR-ADM-09** | The system must assign and revoke roles for system users | FR-ADM-07 | High | `UC-ADM-02` ([#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50)) |
+| **FR-ADM-10** | The system must enforce access control policies across system features | FR-ADM-07 | Medium | `UC-ADM-02` ([#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50)) |
+| **FR-ADM-11** | The system must audit system activities and clinical data access | — | High | `UC-ADM-03` ([#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54)) |
+| **FR-ADM-12** | The system must record audit logs of clinical data consultations | FR-ADM-11 | High | `UC-ADM-03` ([#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54)) |
+| **FR-ADM-13** | The system must record audit logs of diagnostic report modifications and order status changes | FR-ADM-11 | High | `UC-ADM-03` ([#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54)) |
+| **FR-ADM-14** | The system must display audit trail records and query filters for security inspections | FR-ADM-11 | High | `UC-ADM-03` ([#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54)) |
+| **FR-ADM-15** | The system must export audit reports for compliance and data protection inspections | FR-ADM-14 | Medium | `UC-ADM-03` ([#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54)) |
+| **FR-ADM-16** | The system must manage integrations with external hospital systems | — | High | `UC-ADM-04` ([#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59)) |
+| **FR-ADM-17** | The system must configure and authenticate via corporate Single Sign-On (SSO) | FR-ADM-16 | High | `UC-ADM-04` ([#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59)) |
+| **FR-ADM-18** | The system must configure data exchange with Electronic Health Record (EHR / HCE) | FR-ADM-16 | High | `UC-ADM-04` ([#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59)) |
+| **FR-ADM-19** | The system must configure data synchronization with patient admission and administration systems | FR-ADM-16 | High | `UC-ADM-04` ([#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59)) |
+| **FR-ADM-20** | The system must configure interoperability interfaces with departmental RIS/PACS platforms | FR-ADM-16 | High | `UC-ADM-04` ([#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59)) |
+| **FR-ADM-21** | The system must monitor status and communication health of external integration endpoints | FR-ADM-16 | Medium | `UC-ADM-04` ([#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59)) |
+| **FR-ADM-22** | The system must generate global statistics and usage reports | — | High | `UC-ADM-05` ([#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65)) |
+| **FR-ADM-23** | The system must generate operational statistics on resource utilization and waiting times | FR-ADM-22 | High | `UC-ADM-05` ([#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65)) |
+| **FR-ADM-24** | The system must generate global reports on examination throughput and order fulfillment | FR-ADM-22 | High | `UC-ADM-05` ([#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65)) |
+| **FR-ADM-25** | The system must generate system usage and user activity analytics | FR-ADM-22 | High | `UC-ADM-05` ([#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65)) |
+| **FR-ADM-26** | The system must export aggregated statistical reports in standard document formats | FR-ADM-22 | Medium | `UC-ADM-05` ([#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65)) |
 
 ---
 
