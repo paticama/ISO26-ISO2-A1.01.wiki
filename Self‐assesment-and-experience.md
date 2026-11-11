@@ -40,19 +40,19 @@ In accordance with course guidelines, this section documents the individualized 
 ### Week 09/11/2026 – 15/11/2026
 
 #### Patricia Camacho Rivallo
-
+> *" "*
 ---
 
 #### Rafael Camilo Rubio Quintero
-
+> *" "*
 ---
 
 #### Victoria Rodríguez Álamo
-
+> *" "*
 ---
 
 #### Antonio Natán Fechete Carpea
-
+> *" "*
 ---
 
 #### Åsta Emilie Bergum
