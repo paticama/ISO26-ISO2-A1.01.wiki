@@ -147,6 +147,50 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 ---
 
+## Non-Functional Requirements
+
+This page records the non-functional requirements of the **Comprehensive Management System for Radiodiagnostics and Medical Imaging (SESCAM)**, developed by team **ISO26-ISO2-A1.01**.
+
+All requirements are derived **exclusively from the course project specification (v1.15.3)** and classified according to the **ISO/IEC 25010** product quality model. The specification sets no numeric targets (availability, response time, capacity, test coverage); any such value adopted later is a team assumption and must be justified in `DECISIONS.md`.
+
+Priorities follow the [prioritization methodology](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Requirements-and-Use-Cases) defined for functional requirements and use cases (ISO/IEC/IEEE 29148).
+
+---
+
+### 1. Product Quality Requirements
+
+| ID | ISO Characteristic | Requirement | Priority |
+| :---: | :--- | :--- | :---: |
+| **NFR-01** | Compatibility (Interoperability) | The system shall support smooth and progressive integration with the corporate Single Sign-On (SSO), the Electronic Health Record (EHR/HCE), the patient administration and admission systems, and the departmental RIS/PACS platform. | **High** |
+| **NFR-02** | Compatibility (Interoperability) | Integrations with external healthcare systems shall use standard healthcare interoperability protocols: DICOM, HL7 and FHIR. | **High** |
+| **NFR-03** | Security (Authenticity) | User authentication shall be integrated with the corporate Single Sign-On (SSO). | **High** |
+| **NFR-04** | Security (Confidentiality, Integrity) | Access to system functions and data shall be controlled through roles and permissions. | **High** |
+| **NFR-05** | Safety | Each examination type shall define its safety constraints, contrast medium requirements and informed consent protocols, and the system shall take them into account. | **High** |
+| **NFR-06** | Flexibility (Adaptability) | The system shall follow a client-server architecture capable of supporting heterogeneous client applications. | **High** |
+| **NFR-07** | Flexibility (Adaptability, Installability) | The system shall support desktop clients on Windows, Linux and macOS, and mobile clients on Android, iOS and iPadOS. | **Medium** |
+| **NFR-08** | Flexibility / Interaction Capability | The system shall guarantee web-based access, including DICOM-compliant medical image viewers. | **High** |
+| **NFR-09** | Maintainability (Modularity) | The system shall be partitioned into cohesive, loosely coupled components guided by SOLID principles, collaborating only through explicit interfaces within a multi-tier architecture. | **High** |
+| **NFR-10** | Maintainability (Modularity) | Each component shall be an individual Maven submodule within a root multi-module project. | **High** |
+
+---
+
+### 2. Development Constraints
+
+The following requirements are imposed by the course specification on **how the system is built**, not on the quality of the product itself. They are listed here for traceability and are also governed by the Software Configuration Management Plan and `DECISIONS.md`.
+
+| ID | ISO Characteristic | Requirement | Priority |
+| :---: | :--- | :--- | :---: |
+| **NFR-11** | Maintainability (Development constraint) | Core development shall be conducted in Java, using Eclipse and Visual Paradigm as the primary development environments. | **High** |
+| **NFR-12** | Maintainability (Development constraint) | Component versions shall follow Semantic Versioning 2.0.0 and be mirrored across Git Flow release and feature branches. | **High** |
+| **NFR-13** | Maintainability (Development constraint) | The repository shall follow Git Flow: direct commits to the main branch are prohibited and all mainline integrations shall go through peer-reviewed Pull Requests. | **High** |
+| **NFR-14** | Maintainability (Development constraint) | Human engineers shall direct decisions and audit all AI-generated deliverables; ultimate accountability for the system rests with the human team members. | **High** |
+
+<div align="center">
+  <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
+</div>
+
+---
+
 ## 4. Use Cases
 
 The complete consolidated inventory of Macro Use Cases registered across the team in GitHub Issues is structured as follows:
