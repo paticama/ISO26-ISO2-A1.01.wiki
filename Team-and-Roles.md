@@ -55,7 +55,7 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01** for Software Engin
 - **Role:** System Administrator Subsystem Lead
 - **Institutional Email:** `antonionatan.fechete1@alu.uclm.es`
 - **LinkedIn:** [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/)
-- **Focus Areas:** System administrator functional requirements and use cases (`UC-SYS-01` to `UC-SYS-05`), system parameter configuration, role-based access control, security auditing, external hospital integrations, and future mobile client architecture.
+- **Focus Areas:** System administrator functional requirements and use cases (`UC-ADM-01` to `UC-ADM-05`), system parameter configuration, role-based access control, security auditing, external hospital integrations, and future mobile client architecture.
 - **Biography:** Computer Engineering student at ESI (UCLM). Passionate about systems architecture, software engineering methodologies, backend integrations, and mobile application development. Committed to building robust, secure, and maintainable software systems.
 
 <br clear="right"/>

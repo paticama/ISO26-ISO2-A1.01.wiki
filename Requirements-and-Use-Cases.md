@@ -29,6 +29,8 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 | **Medium** | Standard operational workflow building upon established architecture. High stakeholder value. | **Construction Phase** |
 | **Low** | Supplementary feature, elective analytics, or deferred survey report. Can be postponed without risk. | **Late Construction** |
 
+“Late Construction” denotes the final Construction iteration; it is not a separate UP phase.
+
 A use case takes the highest priority among the functional requirements it realizes; its phase follows from that priority (High → Elaboration, Medium → Construction, Low → Late Construction).
 
 Elaboration realizes 11 use cases: `UC-PAT-01`, `UC-PHY-01`, `UC-PHY-04`, `UC-PHY-05`, `UC-AAD-01`, `UC-AAD-02`, `UC-AAD-05`, `UC-ADM-01`, `UC-ADM-02`, `UC-ADM-03`, and `UC-ADM-04`. Its architectural boundaries include the audit log, which diagnostic reports and order changes write to from Elaboration onwards (NFR-11), and the procedure execution data on which diagnostic reporting depends.
