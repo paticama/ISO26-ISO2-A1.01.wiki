@@ -196,9 +196,9 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- |
 | `UC-ADM-01` | [#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44) | Manage System Configurations & Parameters | `sescam-system-admin` | `v0.1.0` | **High** | Elaboration |
 | `UC-ADM-02` | [#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50) | Manage User Roles & Access Control | `sescam-system-admin` | `v0.2.0` | **High** | Elaboration |
-| `UC-ADM-03` | [#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54) | Audit & Compliance Management | `sescam-system-admin` | `v0.3.0` | **Low** | Inception |
-| `UC-ADM-04` | [#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59) | Manage External Integrations & Interoperability | `sescam-system-admin` | `v0.4.0` | **Medium** | Inception |
-| `UC-ADM-05` | [#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65) | Generate Statistics & Usage Analytics | `sescam-system-admin` | `v0.5.0` | **Low** | Inception |
+| `UC-ADM-03` | [#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54) | Audit & Compliance Management | `sescam-system-admin` | `v0.3.0` | **Low** | Late Construction |
+| `UC-ADM-04` | [#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59) | Manage External Integrations & Interoperability | `sescam-system-admin` | `v0.4.0` | **High** | Elaboration |
+| `UC-ADM-05` | [#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65) | Generate Statistics & Usage Analytics | `sescam-system-admin` | `v0.5.0` | **Low** | Late Construction |
 
 ---
 
