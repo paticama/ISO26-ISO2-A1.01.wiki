@@ -40,7 +40,7 @@ In accordance with course guidelines, this section documents the individualized 
 ---
 
 #### Alba de la Mata Domínguez
-
+> *" "*
 
 ---
 
@@ -73,9 +73,7 @@ I want this week to be over."*
 ---
 
 #### Alba de la Mata Domínguez
-
-
----
+> *" "*
 
 <div align="center">
   <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
