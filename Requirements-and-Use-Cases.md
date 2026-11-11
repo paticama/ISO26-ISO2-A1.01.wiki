@@ -149,12 +149,6 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 ## 4. Non-Functional Requirements
 
-This page records the non-functional requirements of the **Comprehensive Management System for Radiodiagnostics and Medical Imaging (SESCAM)**, developed by team **ISO26-ISO2-A1.01**.
-
-All requirements are derived **exclusively from the course project specification (v1.15.3)** and classified according to the **ISO/IEC 25010** product quality model. The specification sets no numeric targets (availability, response time, capacity, test coverage); any such value adopted later is a team assumption and must be justified in `DECISIONS.md`.
-
-Priorities follow the [prioritization methodology](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Requirements-and-Use-Cases) defined for functional requirements and use cases (ISO/IEC/IEEE 29148).
-
 ---
 
 ### 4.1 Product Quality Requirements
@@ -176,7 +170,7 @@ Priorities follow the [prioritization methodology](https://github.com/paticama/I
 
 ### 4.2 Development Constraints
 
-The following requirements are imposed by the course specification on **how the system is built**, not on the quality of the product itself. They are listed here for traceability and are also governed by the Software Configuration Management Plan and `DECISIONS.md`.
+The following requirements are imposed by the course specification on **how the system is built**, not on the quality of the product itself. They are listed here for traceability. 
 
 | ID | ISO Characteristic | Requirement | Priority |
 | :---: | :--- | :--- | :---: |
@@ -184,10 +178,6 @@ The following requirements are imposed by the course specification on **how the 
 | **NFR-12** | Maintainability (Development constraint) | Component versions shall follow Semantic Versioning 2.0.0 and be mirrored across Git Flow release and feature branches. | **High** |
 | **NFR-13** | Maintainability (Development constraint) | The repository shall follow Git Flow: direct commits to the main branch are prohibited and all mainline integrations shall go through peer-reviewed Pull Requests. | **High** |
 | **NFR-14** | Maintainability (Development constraint) | Human engineers shall direct decisions and audit all AI-generated deliverables; ultimate accountability for the system rests with the human team members. | **High** |
-
-<div align="center">
-  <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
-</div>
 
 ---
 
