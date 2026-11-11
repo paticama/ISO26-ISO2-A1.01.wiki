@@ -328,7 +328,7 @@ This section contains the formal minutes for all collaborative sessions conducte
 6. Initial discussion and analysis of system concurrencies.
 7. Structure and rework of `Plan.md`.
 8. Q&A and team reflection (including team building).
-9. Emotional report using the Geneva Emotions Wheel.
+9. Emotional report using the Emotions Wheel.
 
 ---
 
