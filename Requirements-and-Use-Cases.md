@@ -149,12 +149,6 @@ In accordance with **ISO/IEC/IEEE 29148:2018** (*Systems and software engineerin
 
 ## 4. Non-Functional Requirements
 
-This page records the non-functional requirements of the **Comprehensive Management System for Radiodiagnostics and Medical Imaging (SESCAM)**, developed by team **ISO26-ISO2-A1.01**.
-
-All requirements are derived **exclusively from the course project specification (v1.15.3)** and classified according to the **ISO/IEC 25010** product quality model. The specification sets no numeric targets (availability, response time, capacity, test coverage); any such value adopted later is a team assumption and must be justified in `DECISIONS.md`.
-
-Priorities follow the [prioritization methodology](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Requirements-and-Use-Cases) defined for functional requirements and use cases (ISO/IEC/IEEE 29148).
-
 ---
 
 ### 4.1 Product Quality Requirements
@@ -171,23 +165,21 @@ Priorities follow the [prioritization methodology](https://github.com/paticama/I
 | **NFR-08** | Flexibility / Interaction Capability | The system shall guarantee web-based access, including DICOM-compliant medical image viewers. | **High** |
 | **NFR-09** | Maintainability (Modularity) | The system shall be partitioned into cohesive, loosely coupled components guided by SOLID principles, collaborating only through explicit interfaces within a multi-tier architecture. | **High** |
 | **NFR-10** | Maintainability (Modularity) | Each component shall be an individual Maven submodule within a root multi-module project. | **High** |
-
+| **NFR-11** | Security (Accountability, Integrity) | Every access to clinical data and every change to diagnostic reports and order status shall be recorded in an audit log (user, action, timestamp and patient affected). Audit records shall not be modifiable or deletable through the system and shall be retained for the period agreed with SESCAM (to be agreed). | **High** |
+| **NFR-12** | Security (Confidentiality) | Notifications sent through external channels (e-mail, SMS, mobile push) shall not contain diagnostic findings or any other clinical content; they shall only announce appointments, preparation instructions or report availability and direct the patient to the authenticated patient portal. | **Medium** |
+| **NFR-13** | Maintainability (Testability) | Each component shall reach at least 80% line coverage with automated unit tests (target to be agreed), verified before every pull request is merged. | **Medium** |
 ---
 
 ### 4.2 Development Constraints
 
-The following requirements are imposed by the course specification on **how the system is built**, not on the quality of the product itself. They are listed here for traceability and are also governed by the Software Configuration Management Plan and `DECISIONS.md`.
+The following requirements are imposed by the course specification on **how the system is built**, not on the quality of the product itself. They are listed here for traceability. 
 
 | ID | ISO Characteristic | Requirement | Priority |
 | :---: | :--- | :--- | :---: |
-| **NFR-11** | Maintainability (Development constraint) | Core development shall be conducted in Java, using Eclipse and Visual Paradigm as the primary development environments. | **High** |
-| **NFR-12** | Maintainability (Development constraint) | Component versions shall follow Semantic Versioning 2.0.0 and be mirrored across Git Flow release and feature branches. | **High** |
-| **NFR-13** | Maintainability (Development constraint) | The repository shall follow Git Flow: direct commits to the main branch are prohibited and all mainline integrations shall go through peer-reviewed Pull Requests. | **High** |
-| **NFR-14** | Maintainability (Development constraint) | Human engineers shall direct decisions and audit all AI-generated deliverables; ultimate accountability for the system rests with the human team members. | **High** |
-
-<div align="center">
-  <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
-</div>
+| **NFR-14** | Maintainability (Development constraint) | Core development shall be conducted in Java, using Eclipse and Visual Paradigm as the primary development environments. | **High** |
+| **NFR-15** | Maintainability (Development constraint) | Component versions shall follow Semantic Versioning 2.0.0 and be mirrored across Git Flow release and feature branches. | **High** |
+| **NFR-16** | Maintainability (Development constraint) | The repository shall follow Git Flow: direct commits to the main branch are prohibited and all mainline integrations shall go through peer-reviewed Pull Requests. | **High** |
+| **NFR-17** | Maintainability (Development constraint) | Human engineers shall direct decisions and audit all AI-generated deliverables; ultimate accountability for the system rests with the human team members. | **High** |
 
 ---
 
