@@ -37,6 +37,13 @@ In accordance with course guidelines, this section documents the individualized 
 #### Åsta Emilie Bergum
 > *"I am feeling very stressed in regards to the project as i do feel like we are very behind. It is a big project and i am already overthinking the amount of work we have to do going forward."*
 
+---
+
+#### Alba de la Mata Domínguez
+
+
+---
+
 ### Week 09/11/2026 – 15/11/2026
 
 #### Patricia Camacho Rivallo
@@ -53,11 +60,20 @@ In accordance with course guidelines, this section documents the individualized 
 ---
 
 #### Antonio Natán Fechete Carpea
-> *" "*
+> *"I have never ever felt mentally worse. In this particular week, the work has been mentally exhausting for me and the team overall. I am not feeling motivated at all, we are overloaded with
+assignments and warnings that we're low on time and too slow, and I cannot find any positive
+message to write in this report. I am physicallly and mentally drained, all I feel is that there is no time to do anything but I
+neither can come up with the mental strenght to consistently choose what to do, and I end up so tired and stressed that one night I could not even get to sleep until 4 AM.
+I want this week to be over."*
 ---
 
 #### Åsta Emilie Bergum
 > *"Today i feel very tired and unfocused since i did not get enough sleep, however i do feel more hopeful of the project as the meeting was very efficient and we cleared up a lot of stuff. Still very stressed, but not as much as last time"*
+
+---
+
+#### Alba de la Mata Domínguez
+
 
 ---
 
