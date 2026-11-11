@@ -12,7 +12,8 @@ This section contains the formal minutes for all collaborative sessions conducte
 | [**2**](#meeting-2-iterations-outline-and-development-plan) | **Iterations Outline & Development Plan** | 21/10/2026 | 11:30 – 12:50 | DAI Meeting Room | Closed |
 | [**3**](#meeting-3-planning-of-use-cases-and-experimental-planning) | **Planning of Use Cases and Experimental Planning** | 28/10/2026 | 13:20 – 14:50 | DAI Meeting Room | Closed |
 | [**4**](#meeting-4-extraordinary-meeting--requisites-and-use-cases-restructuring) | **Extraordinary Meeting: Requisites and Use Cases Restructuring** | 09/11/2026 | 09:06 – 09:50 | DAI Meeting Room | Closed |
-| **5** | *Regular Coordination & Architecture Session* | 11/11/2026 | 10:00 – 11:30 | DAI Meeting Room | Scheduled |
+| [**5**](#meeting-5-diagrams-and-planning) | **Diagrams and Planning** | 11/11/2026 | 10:12 – 11:00 | University (ESI) | Closed |
+| **6** | *Feedback Review & Diagram Consolidation* | 18/11/2026 | 10:00 – 11:30 | DAI Meeting Room | Scheduled |
 
 ---
 
@@ -291,6 +292,125 @@ This section contains the formal minutes for all collaborative sessions conducte
 - **Incomplete Team Introductions:**
   - *Problem:* Member profiles on the Wiki were missing photos, contact details, and career objectives.
   - *Fix:* Established required profile template (photo, bio, institutional email, LinkedIn) to be finalized on the Wiki immediately.
+
+---
+
+# Meeting #5: Diagrams and Planning
+
+### Overview
+- **Date:** November 11, 2026
+- **Time:** 10:12 – 11:00 (Duration: 48m)
+- **Location:** University (ESI)
+- **Objective:** Review prior decisions, transition from actor-named modules to domain-driven architectural modules, establish system actor model (including Time as actor), coordinate use case diagrams, and structure Plan.md and Decisions.md.
+
+---
+
+### Attendance
+| Member | Status | Role / Subsystem |
+| :--- | :---: | :--- |
+| **Patricia Camacho Rivallo** | Present | Project Coordinator |
+| **Åsta Emilie Bergum** | Present | Secretary & Meeting Documentation Lead |
+| **Antonio Natán Fechete Carpea** | Present | System Administrator Subsystem |
+| **Alba De La Mata Domínguez** | Present | Patient Subsystem |
+| **Victoria Rodríguez Álamo** | Present | Physician Subsystem & Wiki Lead |
+| **Rafael Camilo Rubio Quintero** | Present | Administrative Subsystem |
+
+- **Absences:** None (Full attendance).
+
+---
+
+### Agenda
+1. Review of decisions and action items from prior meeting.
+2. Review and feedback of completed tasks.
+3. Discussion of the system modular architecture.
+4. Outline and development plan regarding use cases.
+5. Design and modeling plan for project diagrams.
+6. Initial discussion and analysis of system concurrencies.
+7. Structure and rework of `Plan.md`.
+8. Q&A and team reflection (including team building).
+9. Emotional report using the Geneva Emotions Wheel.
+
+---
+
+### Topics Discussed
+1. **Review of Work & Collaboration Etiquette:**
+   - Evaluated the work and deliverables completed by all team members since the two prior sessions.
+   - **PR & Merge Request Policy:** Group members were formally requested to refrain from submitting late-night merge requests and pushes (e.g., at 01:00 AM) to avoid overloading the project leader, who is responsible for verifying and approving PR integrations into `develop`.
+2. **Quality Audit & Inconsistencies Fixed:**
+   - All members fulfilled their assigned tasks, but minor errors and inconsistencies were identified, primarily regarding issue and branch naming conventions.
+   - Corrective actions were implemented directly by the group leader and unanimously ratified by the team.
+   - Priority assignments across some use cases remain pending completion.
+3. **Actor Identification & Time Actor:**
+   - Formalized the complete catalog of primary and secondary system actors.
+   - Clarified that **Time** acts as a first-class system actor triggering scheduled tasks, periodic surveillance checks, automated reminders, and calendar timeouts.
+   - Required traceability: mapping functional requirements, actor dependencies, and maintaining a consolidated change log connecting requirements with realizing use cases.
+4. **Project Planification (`Plan.md`):**
+   - Reviewed the structured project schedule and planning, established with AI assistance by Patricia, targeting the final delivery date of December 14, 2026.
+   - `Plan.md` will be updated by Patricia to reflect current use cases and ratified sprint milestones.
+5. **Architectural Rework: Domain Modules vs. Actor Modules:**
+   - *Problem Identified:* The project currently names modules after actors (e.g., `sescam-patient-portal`, `sescam-administrative`), which is an architectural anti-pattern violating high cohesion.
+   - *Solution Adopted:* All use cases must belong to business and domain modules. The team agreed on the following **8 official system modules**:
+     1. **Audit module**
+     2. **Catalog module**
+     3. **Patient module**
+     4. **Schedules and appointments module**
+     5. **Diagnostics module**
+     6. **Communication with patient module**
+     7. **Analytics module**
+     8. **Server and client module**
+6. **Use Case Modeling & Diagramming Standards:**
+   - The standardized use case specification template is being adhered to successfully.
+   - Clarified UML standards and visual structure for Use Case diagrams.
+   - Diagrams must be completed by all subsystem leads by **Thursday, 12.11.2026 at 12:00 (noon)**.
+7. **Repository Governance & Documentation Responsibilities:**
+   - `Decisions.md` will be updated by Patricia to document all approved architectural changes and meeting agreements.
+   - Åsta is designated responsible for creating the official Maven documentation once the modular architecture is stabilized.
+8. **Team Reflection & Team Building:**
+   - Reflection and Q&A session conducted.
+   - Planned an end-of-term Christmas dinner once university exams are completed.
+
+---
+
+### Ratified Decisions
+* **Update `Plan.md`:** Patricia will update `Plan.md` with revised use case mappings and milestone deadlines.
+* **Update `Decisions.md`:** Patricia will document all architectural agreements in `Decisions.md`.
+* **Use Case Diagrams Deadline:** All use case diagrams must be completed by **Thursday, 12.11.2026 at 12:00**.
+* **8 Domain Modules Adopted:** Formal transition from actor-based modules to 8 domain modules (Audit, Catalog, Patient, Schedules and Appointments, Diagnostics, Communication with Patient, Analytics, Server and Client).
+* **PR Submission Guidelines:** No late-night pull requests; reasonable daytime review cycles mandated.
+
+---
+
+### Action Items & Task Delegation
+| # | Task / Deliverable | Assignee(s) | Deadline |
+| :-: | :--- | :--- | :---: |
+| 1 | Author Use Case Diagrams for respective subsystems | Patricia, Antonio, Alba, Victoria, Rafa | 12.11.2026 (12:00) |
+| 2 | Update `Decisions.md` on repository | Patricia | 12.11.2026 |
+| 3 | Update and restructure `Plan.md` | Patricia | 12.11.2026 |
+| 4 | Draft official Maven modularization document | Åsta | Post-modularization |
+
+---
+
+### Errors / Problems Discussed & Fixed
+- **Inconsistent Naming Conventions:**
+  - *Problem:* Subsystem branches and issue titles exhibited formatting inconsistencies (mixed prefixes, irregular casing).
+  - *Fix:* Group leader normalized issue titles and branch naming conventions, which were ratified by the team.
+- **Actor-Centric Module Anti-Pattern:**
+  - *Problem:* System modules were named directly after actors (`patient-portal`, `physicians-module`), leading to fragmented logic and coupling.
+  - *Fix:* Restructured the application architecture into 8 clean, domain-driven modules (Audit, Catalog, Patient, Schedules & Appointments, Diagnostics, Communication with Patient, Analytics, Server & Client).
+- **Review Bottleneck from Late-Night PRs:**
+  - *Problem:* Commits and merge requests submitted at late hours (e.g. 01:00 AM) overloaded the project leader during nocturnal hours.
+  - *Fix:* Established a mutual working agreement to submit merge requests during regular daytime working hours.
+
+---
+
+### Agenda for Next Meeting
+1. Review of feedback received in class.
+2. Review of decisions and action items from Meeting #5.
+3. Review and feedback of completed tasks.
+4. Review of updated `Plan.md` and `Decisions.md`.
+5. Review and verification of subsystem Use Case diagrams.
+6. Q&A and team reflection.
+7. Emotional report using the Geneva Emotions Wheel.
 
 ---
 
