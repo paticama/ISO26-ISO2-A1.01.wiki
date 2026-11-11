@@ -156,7 +156,7 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) | Phase |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- |
 | `UC-PAT-01` | [#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102) | Manage My Appointments | `sescam-patient-portal` | `v0.1.0` | **High** | Elaboration |
-| `UC-PAT-02` | [#106](https://github.com/paticama/ISO26-ISO2-A1.01/issues/106) | Consult My Diagnostic History and Reports | `sescam-patient-portal` | `v0.2.0` | **High** | Elaboration |
+| `UC-PAT-02` | [#106](https://github.com/paticama/ISO26-ISO2-A1.01/issues/106) | Consult My Diagnostic History and Reports | `sescam-patient-portal` | `v0.2.0` | **Medium** | Construction |
 | `UC-PAT-03` | [#105](https://github.com/paticama/ISO26-ISO2-A1.01/issues/105) | Notify Patient | `sescam-patient-portal` | `v0.3.0` | **Medium** | Construction |
 | `UC-PAT-04` | [#101](https://github.com/paticama/ISO26-ISO2-A1.01/issues/101) | Consult My Follow-ups and Clinical Guidelines | `sescam-patient-portal` | `v0.4.0` | **Medium** | Construction |
 | `UC-PAT-05` | [#103](https://github.com/paticama/ISO26-ISO2-A1.01/issues/103) | Submit Incident Report | `sescam-patient-portal` | `v0.5.0` | **Medium** | Construction |
@@ -183,7 +183,7 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- |
 | `UC-AAD-01` | [#84](https://github.com/paticama/ISO26-ISO2-A1.01/issues/84) | Manage Patient | `sescam-administrative` | `v0.1.0` | **High** | Elaboration |
 | `UC-AAD-02` | [#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85) | Manage Schedules | `sescam-administrative` | `v0.2.0` | **High** | Elaboration |
-| `UC-AAD-03` | [#86](https://github.com/paticama/ISO26-ISO2-A1.01/issues/86) | Manage Waitlist and Priority | `sescam-administrative` | `v0.3.0` | **High** | Elaboration |
+| `UC-AAD-03` | [#86](https://github.com/paticama/ISO26-ISO2-A1.01/issues/86) | Manage Waitlist and Priority | `sescam-administrative` | `v0.3.0` | **Medium** | Construction |
 | `UC-AAD-04` | [#87](https://github.com/paticama/ISO26-ISO2-A1.01/issues/87) | Manage Daily Worklist | `sescam-administrative` | `v0.4.0` | **Medium** | Construction |
 | `UC-AAD-05` | [#88](https://github.com/paticama/ISO26-ISO2-A1.01/issues/88) | Book Requested Examination | `sescam-administrative` | `v0.5.0` | **High** | Elaboration |
 | `UC-AAD-06` | [#89](https://github.com/paticama/ISO26-ISO2-A1.01/issues/89) | Generate Operational Reports | `sescam-administrative` | `v0.6.0` | **Low** | Late Construction |
