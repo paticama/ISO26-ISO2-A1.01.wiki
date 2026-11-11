@@ -13,7 +13,7 @@ In accordance with official academic deadlines and ratified meeting agreements:
 - **Engineering Team:** 6 software engineers.
 - **Weekly Dedication Baseline:** ~7 hours per member per week ($\approx 42\text{ person-hours/week}$ team-wide).
 - **Total Project Effort Budget:** $9\text{ weeks} \times 42\text{ person-hours/week} = \mathbf{378\text{ person-hours}}$.
-- **Development Cadence:** 1-week iterative Sprints (Sprints 1 through 9).
+- **Development Cadence:** Iterations 0–N, with one-week development iterations from 1 through 5.
 - **Macro Use Case Heuristic:** Restructured into **5 to 7 Macro Use Cases per actor** to ensure balanced, realistic implementation feasibility across sprints.
 
 ---
@@ -22,43 +22,49 @@ In accordance with official academic deadlines and ratified meeting agreements:
 
 ```mermaid
 flowchart LR
-    subgraph Inception ["1. Inception Phase<br/>(Weeks 1–3: Oct 13 – Nov 02)"]
+    subgraph Inception ["1. Inception Phase<br/>(Iteration 0: Oct 13 – Nov 09)"]
         I1["Project Kick-off & Toolchain"] --> I2["75 FRs Elicitation (4 Roles)"] --> I3["ADR Baseline & Git Flow Setup"]
     end
 
-    subgraph Elaboration ["2. Elaboration Phase<br/>(Weeks 4–5: Nov 03 – Nov 16)"]
+    subgraph Elaboration ["2. Elaboration Phase<br/>(Iterations 1–2: Nov 10 – Nov 23)"]
         E1["Macro UC Restructuring (5–7/role)"] --> E2["Multi-Module Maven pom.xml"] --> E3["Architectural Prototype (High-Prio UCs)"]
     end
 
-    subgraph Construction ["3. Construction Phase<br/>(Weeks 6–8: Nov 17 – Dec 07)"]
+    subgraph Construction ["3. Construction Phase<br/>(Iterations 3–4: Nov 24 – Dec 07)"]
         C1["Subsystems Implementation"] --> C2["Automated Testing (>80% cov)"] --> C3["Traceability & Integration Audit"]
     end
 
-    subgraph Transition ["4. Transition & Closure<br/>(Week 9: Dec 08 – Dec 14)"]
+    subgraph LateConstruction ["Late Construction<br/>(Iteration 5: Dec 08 – Dec 11)"]
+        L1["Remaining Late-Construction Use Cases"]
+    end
+    subgraph Transition ["4. Transition & Closure<br/>(Iteration N: Dec 12 – Dec 14)"]
         T1["System Packaging & Smoke Tests"] --> T2["Wiki & Deliverables Review"] --> T3["FINAL DELIVERY<br/>(December 14, 2026)"]
     end
 
-    Inception --> Elaboration --> Construction --> Transition
+    Inception --> Elaboration --> Construction --> LateConstruction --> Transition
 ```
 
 ### Phase Breakdown
 
-1. **Inception Phase (Weeks 1–3: October 13 – November 02, 2026):**
+1. **Inception Phase (Iteration 0: October 13 – November 09, 2026):**
    - Formal kick-off, team charter, and toolchain adoption (Java SE, Maven, VS Code, GitHub Copilot).
    - Domain exploration and elicitation of 75 initial functional requirements across all four roles (Patient, Physician, Admissions/Administrative, System Administrator).
    - Architectural guardrails established in `DECISIONS.md`, Git Flow branching conventions, and GitHub Wiki baseline.
 
-2. **Elaboration Phase (Weeks 4–5: November 03 – November 16, 2026):**
-   - Extraordinary meeting (09/11/2026) resolving the 1-to-1 mapping discrepancy; restructuring into balanced Macro Use Cases (5–7 per actor) versioned under `0.x.0`.
-   - Setup and verification of root multi-module `pom.xml` build architecture.
-   - Design and implementation of the executable architectural baseline addressing high-risk and high-priority use cases (`UC-PHY-01`, `UC-AAD-01`, `UC-SYS-01`, `UC-PAT-01`).
+2. **Elaboration Phase (Iterations 1–2: November 10 – November 23, 2026):**
+   - Realizes 11 use cases: `UC-PAT-01`, `UC-PHY-01`, `UC-PHY-04`, `UC-PHY-05`, `UC-AAD-01`, `UC-AAD-02`, `UC-AAD-05`, `UC-ADM-01`, `UC-ADM-02`, `UC-ADM-03`, and `UC-ADM-04`.
+   - Establishes the architectural boundaries, including the audit log written by diagnostic reports and order changes from Elaboration onwards (NFR-11), and the procedure execution data on which diagnostic reporting depends.
+   - Sets up and verifies the root multi-module `pom.xml` build architecture. Use cases use Semantic Versioning initial-development versions (`0.y.z`); within each module the minor version follows delivery order.
 
-3. **Construction Phase (Weeks 6–8: November 17 – December 07, 2026):**
+3. **Construction Phase (Iterations 3–4: November 24 – December 07, 2026):**
    - Three intensive 1-week implementation sprints covering the core business logic and service layers:
      - Order entry, scheduling worklists, diagnostic report authoring, PACS viewer integration, patient appointment portal, audit logging, and external EHR adapters.
    - Comprehensive automated unit and integration testing suite using JUnit 5 and Mockito, targeting $>80\%$ line coverage.
 
-4. **Transition Phase (Week 9: December 08 – December 14, 2026):**
+4. **Late Construction (Iteration 5: December 08 – December 11, 2026):**
+   - Completes the remaining late-construction use cases.
+
+5. **Transition Phase (Iteration N: December 12 – December 14, 2026):**
    - Final end-to-end integration and smoke verification across all modules.
    - Project packaging, documentation freeze, and Wiki baseline audit.
    - Team reflective self-assessment evaluation using the Emotions Wheel.
@@ -66,19 +72,19 @@ flowchart LR
 
 ---
 
-## 3. Sprint-by-Sprint Execution Schedule
+## 3. Iteration-by-Iteration Execution Schedule
 
-| Sprint | Calendar Dates | UP Phase | Primary Engineering Objectives & Deliverables | Milestone |
-| :---: | :---: | :---: | :--- | :---: |
-| **Sprint 1** | 13/10 – 19/10 | Inception | Project kick-off, team role allocation, initial toolchain evaluation, course specification review. | [**M0**](#milestone-schedule) |
-| **Sprint 2** | 20/10 – 26/10 | Inception | Toolchain migration to GitHub Copilot, adoption of Alba's requirements template, Wiki presentation. | [**M0**](#milestone-schedule) |
-| **Sprint 3** | 27/10 – 02/11 | Inception | Elicitation of 75 functional requirements, priority alignment (`High`/`Medium`/`Low`), Santa Tecla break. | [**M1**](#milestone-schedule) |
-| **Sprint 4** | 03/11 – 09/11 | Elaboration | Extraordinary Meeting (09/11): restructuring into 5–7 Macro Use Cases per role, semantic versioning `0.x.0`. | [**M1**](#milestone-schedule) |
-| **Sprint 5** | 10/11 – 16/11 | Elaboration | Root `pom.xml` multi-module Maven setup, architectural prototype, high-priority use cases baseline. | [**M2**](#milestone-schedule) |
-| **Sprint 6** | 17/11 – 23/11 | Construction | Sescam order entry (`UC-PHY-01` to `03`), patient registration and scheduling (`UC-AAD-01` to `03`). | [**M3**](#milestone-schedule) |
-| **Sprint 7** | 24/11 – 30/11 | Construction | Diagnostic reporting (`UC-PHY-04`/`05`), patient portal appointments (`UC-PAT-01` to `06`), sysadmin config. | [**M4**](#milestone-schedule) |
-| **Sprint 8** | 01/12 – 07/12 | Construction | Operational reporting (`UC-AAD-06`, `UC-PHY-06`), external integrations (`UC-SYS-04`), automated test suite ($>80\%$). | [**M4**](#milestone-schedule) |
-| **Sprint 9** | 08/12 – 14/12 | Transition | System validation, documentation freeze, final audit, **Final Project Delivery (14/12/2026)**. | [**M5**](#milestone-schedule) |
+| Iteration | Calendar Dates | UP Phase | Planned Use Cases / Activities |
+| :---: | :---: | :---: | :--- |
+| **0** | 13/10–09/11 | Inception | Requirements, use cases, baseline architecture, SCM and SQA |
+| **1** | 10/11–16/11 | Elaboration | `UC-ADM-01`, `UC-ADM-02`, `UC-ADM-03`, `UC-ADM-04`, `UC-AAD-01` |
+| **2** | 17/11–23/11 | Elaboration | `UC-PHY-01`, `UC-AAD-02` → `UC-AAD-05` → `UC-PHY-05` → `UC-PHY-04`; `UC-PAT-01` in parallel |
+| **3** | 24/11–30/11 | Construction | `UC-AAD-03`, `UC-AAD-04`, `UC-PHY-03`, `UC-PAT-02` |
+| **4** | 01/12–07/12 | Construction | `UC-PAT-03`, `UC-PHY-02`, `UC-PAT-05` |
+| **5** | 08/12–11/12 | Late Construction | `UC-PAT-06`, `UC-PAT-04`, `UC-PHY-06`, `UC-AAD-06`, `UC-ADM-05` |
+| **N** | 12/12–14/12 | Transition | Integration, integration testing, deployment packaging, user manual |
+
+Arrows indicate required order within an iteration; use cases listed without arrows may proceed in parallel.
 
 ---
 
@@ -122,7 +128,7 @@ All project deliverables and review gates are structured to culminate on the **D
 | :---: | :---: | :--- | :---: |
 | **M0: Project Setup & Governance** | 21/10/2026 | Team Charter, Git Flow configuration, Wiki baseline framework, Toolchain selection (`DECISIONS.md`). | **Completed** |
 | **M1: Requirements & Preliminary UCs** | 04/11/2026 | Functional requirements catalogue (4 user roles), initial use case specifications, personal branches setup. | **Completed** |
-| **M2: Macro Use Cases & Architectural Baseline** | 11/11/2026 | Restructuring into 5–7 Macro Use Cases per role (`0.x.0`), root `pom.xml` multi-module Maven setup. | **Current / In Progress** |
+| **M2: Macro Use Cases & Architectural Baseline** | 11/11/2026 | Restructuring into 5–7 Macro Use Cases per role using Semantic Versioning initial-development versions (`0.y.z`); within each module the minor version follows delivery order. Root `pom.xml` multi-module Maven setup. | **Current / In Progress** |
 | **M3: Core Elaboration Prototype** | 20/11/2026 | Executable Client-Server architectural prototype for high-priority workflows (`UC-PHY-01`, `UC-AAD-01`, `UC-SYS-01`, `UC-PAT-01`). | Scheduled |
 | **M4: Construction & System Integration** | 04/12/2026 | Core business logic across all modules, reporting, automated unit & integration test coverage $>80\%$. | Scheduled |
 | **M5: Final Delivery & Project Closure** | **14/12/2026** | Integrated system release, documentation freeze, complete Wiki audit guide, final reflective evaluation. | Scheduled |
