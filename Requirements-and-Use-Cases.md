@@ -197,12 +197,12 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) | Phase | Iteration |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- | :---: |
-| `UC-PAT-01` | [#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102) | Manage My Appointments | `sescam-patient-portal` | `v0.1.0` | **High** | Elaboration | 2 |
-| `UC-PAT-02` | [#106](https://github.com/paticama/ISO26-ISO2-A1.01/issues/106) | Consult My Diagnostic History and Reports | `sescam-patient-portal` | `v0.2.0` | **Medium** | Construction | 3 |
-| `UC-PAT-03` | [#105](https://github.com/paticama/ISO26-ISO2-A1.01/issues/105) | Notify Patient | `sescam-patient-portal` | `v0.3.0` | **Medium** | Construction | 4 |
-| `UC-PAT-04` | [#101](https://github.com/paticama/ISO26-ISO2-A1.01/issues/101) | Consult My Follow-ups and Clinical Guidelines | `sescam-patient-portal` | `v0.5.0` | **Low** | Late Construction | 5 |
-| `UC-PAT-05` | [#103](https://github.com/paticama/ISO26-ISO2-A1.01/issues/103) | Submit Incident Report | `sescam-patient-portal` | `v0.4.0` | **Medium** | Construction | 4 |
-| `UC-PAT-06` | [#104](https://github.com/paticama/ISO26-ISO2-A1.01/issues/104) | Complete Satisfaction Survey | `sescam-patient-portal` | `v0.6.0` | **Low** | Late Construction | 5 |
+| `UC-PAT-01` | [#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102) | Manage My Appointments | `sescam-admissions` | `v0.4.0` | **High** | Elaboration | 2 |
+| `UC-PAT-02` | [#106](https://github.com/paticama/ISO26-ISO2-A1.01/issues/106) | Consult My Diagnostic History and Reports | `sescam-diagnostics` | `v0.3.0` | **Medium** | Construction | 3 |
+| `UC-PAT-03` | [#105](https://github.com/paticama/ISO26-ISO2-A1.01/issues/105) | Notify Patient | `sescam-communication` | `v0.1.0` | **Medium** | Construction | 4 |
+| `UC-PAT-04` | [#101](https://github.com/paticama/ISO26-ISO2-A1.01/issues/101) | Consult My Follow-ups and Clinical Guidelines | `sescam-orders` | `v0.4.0` | **Low** | Late Construction | 5 |
+| `UC-PAT-05` | [#103](https://github.com/paticama/ISO26-ISO2-A1.01/issues/103) | Submit Incident Report | `sescam-communication` | `v0.2.0` | **Medium** | Construction | 4 |
+| `UC-PAT-06` | [#104](https://github.com/paticama/ISO26-ISO2-A1.01/issues/104) | Complete Satisfaction Survey | `sescam-communication` | `v0.3.0` | **Low** | Late Construction | 5 |
 
 ---
 
@@ -210,11 +210,11 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) | Phase | Iteration |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- | :---: |
-| `UC-PHY-01` | [#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19) | Order and Prescribe Diagnostic Procedure | `sescam-order-entry` | `v0.1.0` | **High** | Elaboration | 2 |
-| `UC-PHY-02` | [#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20) | Order Periodic Follow-up Surveillance Procedure | `sescam-order-entry` | `v0.3.0` | **Medium** | Construction | 4 |
-| `UC-PHY-03` | [#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21) | Manage Orders and Consult Clinical Execution Schedules | `sescam-order-entry` | `v0.2.0` | **Medium** | Construction | 3 |
-| `UC-PHY-04` | [#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22) | Author, Edit, and Review Diagnostic Reports and Medical Images | `sescam-execution-reporting` | `v0.2.0` | **High** | Elaboration | 2 |
-| `UC-PHY-05` | [#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23) | Log Procedure Execution Details and Clinical/Operational Incidents | `sescam-execution-reporting` | `v0.1.0` | **High** | Elaboration | 2 |
+| `UC-PHY-01` | [#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19) | Order and Prescribe Diagnostic Procedure | `sescam-orders` | `v0.1.0` | **High** | Elaboration | 2 |
+| `UC-PHY-02` | [#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20) | Order Periodic Follow-up Surveillance Procedure | `sescam-orders` | `v0.3.0` | **Medium** | Construction | 4 |
+| `UC-PHY-03` | [#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21) | Manage Orders and Consult Clinical Execution Schedules | `sescam-orders` | `v0.2.0` | **Medium** | Construction | 3 |
+| `UC-PHY-04` | [#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22) | Author, Edit, and Review Diagnostic Reports and Medical Images | `sescam-diagnostics` | `v0.2.0` | **High** | Elaboration | 2 |
+| `UC-PHY-05` | [#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23) | Log Procedure Execution Details and Clinical/Operational Incidents | `sescam-diagnostics` | `v0.1.0` | **High** | Elaboration | 2 |
 | `UC-PHY-06` | [#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24) | Consult Operational Metrics on Orders | `sescam-analytics` | `v0.1.0` | **Low** | Late Construction | 5 |
 
 ---
@@ -223,12 +223,12 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) | Phase | Iteration |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- | :---: |
-| `UC-AAD-01` | [#84](https://github.com/paticama/ISO26-ISO2-A1.01/issues/84) | Manage Patient | `sescam-administrative` | `v0.1.0` | **High** | Elaboration | 1 |
-| `UC-AAD-02` | [#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85) | Manage Schedules | `sescam-administrative` | `v0.2.0` | **High** | Elaboration | 2 |
-| `UC-AAD-03` | [#86](https://github.com/paticama/ISO26-ISO2-A1.01/issues/86) | Manage Waitlist and Priority | `sescam-administrative` | `v0.4.0` | **Medium** | Construction | 3 |
-| `UC-AAD-04` | [#87](https://github.com/paticama/ISO26-ISO2-A1.01/issues/87) | Manage Daily Worklist | `sescam-administrative` | `v0.5.0` | **Medium** | Construction | 3 |
-| `UC-AAD-05` | [#88](https://github.com/paticama/ISO26-ISO2-A1.01/issues/88) | Book Requested Examination | `sescam-administrative` | `v0.3.0` | **High** | Elaboration | 2 |
-| `UC-AAD-06` | [#89](https://github.com/paticama/ISO26-ISO2-A1.01/issues/89) | Generate Operational Reports | `sescam-administrative` | `v0.6.0` | **Low** | Late Construction | 5 |
+| `UC-AAD-01` | [#84](https://github.com/paticama/ISO26-ISO2-A1.01/issues/84) | Manage Patient | `sescam-admissions` | `v0.1.0` | **High** | Elaboration | 1 |
+| `UC-AAD-02` | [#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85) | Manage Schedules | `sescam-admissions` | `v0.2.0` | **High** | Elaboration | 2 |
+| `UC-AAD-03` | [#86](https://github.com/paticama/ISO26-ISO2-A1.01/issues/86) | Manage Waitlist and Priority | `sescam-admissions` | `v0.5.0` | **Medium** | Construction | 3 |
+| `UC-AAD-04` | [#87](https://github.com/paticama/ISO26-ISO2-A1.01/issues/87) | Manage Daily Worklist | `sescam-admissions` | `v0.6.0` | **Medium** | Construction | 3 |
+| `UC-AAD-05` | [#88](https://github.com/paticama/ISO26-ISO2-A1.01/issues/88) | Book Requested Examination | `sescam-admissions` | `v0.3.0` | **High** | Elaboration | 2 |
+| `UC-AAD-06` | [#89](https://github.com/paticama/ISO26-ISO2-A1.01/issues/89) | Generate Operational Reports | `sescam-analytics` | `v0.2.0` | **Low** | Late Construction | 5 |
 
 ---
 
@@ -236,11 +236,11 @@ The complete consolidated inventory of Macro Use Cases registered across the tea
 
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) | Phase | Iteration |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- | :---: |
-| `UC-ADM-01` | [#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44) | Manage System Configurations & Parameters | `sescam-system-admin` | `v0.1.0` | **High** | Elaboration | 1 |
-| `UC-ADM-02` | [#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50) | Manage User Roles & Access Control | `sescam-system-admin` | `v0.2.0` | **High** | Elaboration | 1 |
-| `UC-ADM-03` | [#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54) | Audit & Compliance Management | `sescam-system-admin` | `v0.3.0` | **High** | Elaboration | 1 |
-| `UC-ADM-04` | [#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59) | Manage External Integrations & Interoperability | `sescam-system-admin` | `v0.4.0` | **High** | Elaboration | 1 |
-| `UC-ADM-05` | [#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65) | Generate Statistics & Usage Analytics | `sescam-system-admin` | `v0.5.0` | **Low** | Late Construction | 5 |
+| `UC-ADM-01` | [#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44) | Manage System Configurations & Parameters | `sescam-catalogue` | `v0.1.0` | **High** | Elaboration | 1 |
+| `UC-ADM-02` | [#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50) | Manage User Roles & Access Control | `sescam-security` | `v0.1.0` | **High** | Elaboration | 1 |
+| `UC-ADM-03` | [#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54) | Audit & Compliance Management | `sescam-security` | `v0.2.0` | **High** | Elaboration | 1 |
+| `UC-ADM-04` | [#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59) | Manage External Integrations & Interoperability | `sescam-integration` | `v0.1.0` | **High** | Elaboration | 1 |
+| `UC-ADM-05` | [#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65) | Generate Statistics & Usage Analytics | `sescam-analytics` | `v0.3.0` | **Low** | Late Construction | 5 |
 
 ---
 
