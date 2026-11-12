@@ -57,8 +57,8 @@ The domain components follow the core processes named in the course specificatio
 3. **Versioning (SemVer 2.0.0):**
    - Each component has its own version; its minor version increases when it delivers a use case.
    - `sescam-common`'s minor version increases when its interfaces change, at most once per iteration.
-   - `sescam-parent`, `sescam-server-app`, and `sescam-client-app` carry the overall build version: `0.1.0` after Iteration 1, then `0.2.0`, `0.3.0`, `0.4.0`, and `0.5.0` after Iterations 2 to 5, and `1.0.0` in Iteration N.
-4. A component is created with its first use case, not before (for example, `sescam-communication` in Iteration 4 and `sescam-analytics` in Iteration 5). Until then, other components call its interface in `sescam-common` with a no-op implementation.
+   - `sescam-parent`, `sescam-server-app`, and `sescam-client-app` carry the overall build version: `0.1.0`, `0.2.0`, `0.3.0`, and `0.4.0` after Iterations 1 to 4, and `1.0.0` in Iteration N.
+4. A component is created with its first use case, not before (for example, `sescam-communication` in Iteration 3 and `sescam-analytics` in Iteration 4). Until then, other components call its interface in `sescam-common` with a no-op implementation.
 
 ---
 
