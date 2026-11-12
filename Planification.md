@@ -73,8 +73,8 @@ flowchart LR
 | **0** | 13/10–13/11 | Inception | Requirements, use cases, baseline architecture, SCM and SQA |
 | **1** | 14/11–20/11 | Elaboration | `UC-ADM-01`, `UC-ADM-02`, `UC-ADM-03`, `UC-ADM-04`, `UC-AAD-01` |
 | **2** | 21/11–27/11 | Elaboration | `UC-PHY-01` and `UC-AAD-02` → `UC-AAD-05` → `UC-PHY-05` → `UC-PHY-04`; `UC-PAT-01` |
-| **3** | 28/11–04/12 | Construction | `UC-AAD-03`, `UC-AAD-04`, `UC-PHY-03`, `UC-PAT-02` |
-| **4** | 05/12–11/12 | Construction (late) | `UC-PAT-03`, `UC-PAT-05`, `UC-PHY-02`, `UC-PAT-06`, `UC-PAT-04`, `UC-PHY-06`, `UC-AAD-06`, `UC-ADM-05` |
+| **3** | 28/11–04/12 | Construction | `UC-AAD-03`, `UC-AAD-04`, `UC-PHY-03`, `UC-PAT-02`, `UC-PAT-03`, `UC-PHY-02`, `UC-PAT-05` |
+| **4** | 05/12–11/12 | Construction (late) | `UC-PAT-06`, `UC-PAT-04`, `UC-PHY-06`, `UC-AAD-06`, `UC-ADM-05` |
 | **N** | 12/12–14/12 | Transition | Integration, integration testing, deployment packaging, user manual |
 
 Arrows indicate required order within an iteration; use cases listed without arrows may proceed in parallel.
