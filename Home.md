@@ -78,7 +78,7 @@ Our development ecosystem combines enterprise engineering technologies with mode
 | **Build Automation** | Apache Maven | 3.9+ | Multi-module build lifecycle and dependency management |
 | **Development Environment** | Visual Studio Code | Latest stable | Primary IDE for development and agentic workflows |
 | **AI Coding Assistant** | GitHub Copilot | Latest | Contract-compliant coding and boilerplate acceleration |
-| **CASE Modeling** | Visual Paradigm | 18.0 | Formal UML modeling and project tracking |
+| **CASE & UML Modeling** | PlantUML & Visual Paradigm | 2024+ / 18.0 | Diagrams-as-Code in Git via PlantUML; importable/aligned with Visual Paradigm |
 | **Collaboration & Tracking** | GitHub | Cloud | Version control hosting, Issue tracking, Kanban board, and Wiki |
 
 ---
