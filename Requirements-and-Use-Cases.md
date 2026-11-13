@@ -202,7 +202,7 @@ The Patient subsystem empowers patients with autonomous appointment management, 
 #### 5.1.0 Global Patient Use Case Diagram
 
 <div align="center">
-  <img src="diagrams/pat-usecases.png" alt="Patient Subsystem Use Case Diagram" width="850"/>
+  <img width="1485" height="2236" alt="pat-usecases" src="https://github.com/user-attachments/assets/4510e79c-6d5c-4520-b50d-c3369d9aaef2" />
   <p><em>Figure 5.1: Global UML Use Case Diagram for the Patient Subsystem.</em></p>
 </div>
 
@@ -221,42 +221,42 @@ The Patient subsystem empowers patients with autonomous appointment management, 
   *Actor:* Patient • *Module:* `sescam-admissions` • *Realizes:* `FR-PAT-01`, `FR-PAT-02`, `FR-PAT-04`, `FR-PAT-05`, `FR-PAT-06`  
   *Description:* Consultation, confirmation, cancellation, and rescheduling of scheduled radiodiagnostic appointments.
   <div align="center">
-    <img src="diagrams/uc-pat-01.png" alt="UC-PAT-01 Diagram" width="550"/>
+    <img width="1612" height="420" alt="uc-pat-01" src="https://github.com/user-attachments/assets/00c6e588-623a-4b83-96f5-4aed9755b80b" />
   </div>
 
 * **`UC-PAT-02`: Consult My Diagnostic History and Reports** (Issue [#106](https://github.com/paticama/ISO26-ISO2-A1.01/issues/106))  
   *Actor:* Patient • *Module:* `sescam-diagnostics` • *Realizes:* `FR-PAT-07`, `FR-PAT-08`, `FR-PAT-09`, `FR-PAT-10`  
   *Description:* Authenticated access to diagnostic reports, clinical findings summaries, and DICOM medical image viewer.
   <div align="center">
-    <img src="diagrams/uc-pat-02.png" alt="UC-PAT-02 Diagram" width="550"/>
+    <img width="1418" height="560" alt="uc-pat-02" src="https://github.com/user-attachments/assets/111fba23-521c-4d6d-a197-6aa83b9381f3" />
   </div>
 
 * **`UC-PAT-03`: Notify Patient** (Issue [#105](https://github.com/paticama/ISO26-ISO2-A1.01/issues/105))  
   *Actor:* System / Communication Gateway (Interacts with Patient) • *Module:* `sescam-communication` • *Realizes:* `FR-PAT-11`, `FR-PAT-12`, `FR-PAT-13`  
   *Description:* Multi-channel delivery (SMS, email, push notifications) of appointment reminders, schedule changes, and preparation rules.
   <div align="center">
-    <img src="diagrams/uc-pat-03.png" alt="UC-PAT-03 Diagram" width="550"/>
+    <img width="822" height="798" alt="uc-pat-03" src="https://github.com/user-attachments/assets/5545f859-8886-496f-95e7-672bf546a277" />
   </div>
 
 * **`UC-PAT-04`: Consult My Follow-ups and Clinical Guidelines** (Issue [#101](https://github.com/paticama/ISO26-ISO2-A1.01/issues/101))  
   *Actor:* Patient • *Module:* `sescam-orders` • *Realizes:* `FR-PAT-03`, `FR-PAT-14`, `FR-PAT-15`  
   *Description:* Consultation of upcoming periodic surveillance dates and pre-procedure preparation guidelines (fasting, hydration).
   <div align="center">
-    <img src="diagrams/uc-pat-04.png" alt="UC-PAT-04 Diagram" width="550"/>
+    <img width="933" height="306" alt="uc-pat-04" src="https://github.com/user-attachments/assets/4f5c5621-4753-4411-9c06-ee1a814686d1" />
   </div>
 
 * **`UC-PAT-05`: Submit Incident Report** (Issue [#103](https://github.com/paticama/ISO26-ISO2-A1.01/issues/103))  
   *Actor:* Patient • *Module:* `sescam-communication` • *Realizes:* `FR-PAT-16`, `FR-PAT-17`  
   *Description:* Patient submission of logistical incidents, adverse post-examination reactions, or administrative claims.
   <div align="center">
-    <img src="diagrams/uc-pat-05.png" alt="UC-PAT-05 Diagram" width="550"/>
+    <img width="1020" height="523" alt="uc-pat-05" src="https://github.com/user-attachments/assets/bf91070d-e92f-4635-953b-a1fda57e0623" />
   </div>
 
 * **`UC-PAT-06`: Complete Satisfaction Survey** (Issue [#104](https://github.com/paticama/ISO26-ISO2-A1.01/issues/104))  
   *Actor:* Patient • *Module:* `sescam-communication` • *Realizes:* `FR-PAT-18`, `FR-PAT-19`  
   *Description:* Post-procedure patient experience evaluation and anonymous quality survey completion.
   <div align="center">
-    <img src="diagrams/uc-pat-06.png" alt="UC-PAT-06 Diagram" width="550"/>
+    <img width="1028" height="170" alt="uc-pat-06" src="https://github.com/user-attachments/assets/61c5f440-ba45-448b-a80e-d145f92c61b7" />
   </div>
 
 ---
@@ -268,7 +268,7 @@ The Physician subsystem serves ordering clinicians and radiologist specialists. 
 #### 5.2.0 Global Physician Use Case Diagram
 
 <div align="center">
-  <img src="diagrams/phy-usecases.png" alt="Physician Subsystem Use Case Diagram" width="850"/>
+  <img width="2008" height="996" alt="phy-usecases" src="https://github.com/user-attachments/assets/e6fb858e-eabc-45a4-b629-4c29b164d657" />
   <p><em>Figure 5.2: Global UML Use Case Diagram for the Physician Subsystem.</em></p>
 </div>
 
@@ -288,21 +288,21 @@ The Physician subsystem serves ordering clinicians and radiologist specialists. 
   *UML Relationships:* `«include»` Verify Safety Restrictions & Patient Contraindications  
   *Description:* Clinical ordering of imaging procedures with protocol selection, justification, and mandatory contraindication screening.
   <div align="center">
-    <img src="diagrams/uc-phy-01.png" alt="UC-PHY-01 Diagram" width="550"/>
+    <img width="1218" height="415" alt="uc-phy-01" src="https://github.com/user-attachments/assets/b8ee27fc-52b9-434f-954e-e0c380151788" />
   </div>
 
 * **`UC-PHY-02`: Order Periodic Follow-up Surveillance Procedure** (Issue [#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20))  
   *Actor:* Physician • *Module:* `sescam-orders` • *Realizes:* `FR-PHY-07`, `FR-PHY-08`, `FR-PHY-09`  
   *Description:* Automation of recurring surveillance schedules for oncological and chronic follow-up according to clinical guidelines.
   <div align="center">
-    <img src="diagrams/uc-phy-02.png" alt="UC-PHY-02 Diagram" width="550"/>
+    <img width="1557" height="419" alt="uc-phy-02" src="https://github.com/user-attachments/assets/cbfd6e1a-700e-4c56-94e5-15beb9d9a61b" />
   </div>
 
 * **`UC-PHY-03`: Manage Orders and Consult Clinical Execution Schedules** (Issue [#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21))  
   *Actor:* Physician • *Module:* `sescam-orders` • *Realizes:* `FR-PHY-05`, `FR-PHY-10`, `FR-PHY-11`, `FR-PHY-12`  
   *Description:* Order lifecycle tracking, status consultation, cancellation/modification prior to execution, and room execution timeline monitoring.
   <div align="center">
-    <img src="diagrams/uc-phy-03.png" alt="UC-PHY-03 Diagram" width="550"/>
+    <img width="1076" height="190" alt="uc-phy-03" src="https://github.com/user-attachments/assets/14025b23-a763-4894-8ee1-ff2eb7a763fc" />
   </div>
 
 * **`UC-PHY-04`: Author, Edit, and Review Diagnostic Reports and Medical Images** (Issue [#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22))  
@@ -310,21 +310,21 @@ The Physician subsystem serves ordering clinicians and radiologist specialists. 
   *UML Relationships:* `«extend»` Acknowledge Critical Alert (when emergency findings are detected)  
   *Description:* Structured radiological reporting, PACS DICOM image manipulation, electronic signature ratification, and critical finding alerts.
   <div align="center">
-    <img src="diagrams/uc-phy-04.png" alt="UC-PHY-04 Diagram" width="550"/>
+    <img width="1660" height="409" alt="uc-phy-04" src="https://github.com/user-attachments/assets/c2a7dc86-32a6-46e3-b885-0859b29a6767" />
   </div>
 
 * **`UC-PHY-05`: Log Procedure Execution Details and Clinical/Operational Incidents** (Issue [#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23))  
   *Actor:* Physician / Radiologist / Technician • *Module:* `sescam-diagnostics` • *Realizes:* `FR-PHY-18`, `FR-PHY-19`, `FR-PHY-20`, `FR-PHY-21`, `FR-PHY-22`  
   *Description:* Recording technical procedure execution parameters, radiation dose (DLP / CTDIvol), contrast agent lot, and adverse intra-procedure incidents.
   <div align="center">
-    <img src="diagrams/uc-phy-05.png" alt="UC-PHY-05 Diagram" width="550"/>
+    <img width="1128" height="275" alt="uc-phy-05" src="https://github.com/user-attachments/assets/76be7989-cf2f-442d-9da7-9e55ad2008a6" />
   </div>
 
 * **`UC-PHY-06`: Consult Operational Metrics on Orders** (Issue [#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24))  
   *Actor:* Physician / Department Head • *Module:* `sescam-analytics` • *Realizes:* `FR-PHY-23`  
   *Description:* Operational dashboards detailing order turnaround times, examination demand volume, and protocol compliance metrics.
   <div align="center">
-    <img src="diagrams/uc-phy-06.png" alt="UC-PHY-06 Diagram" width="550"/>
+    <img width="794" height="170" alt="uc-phy-06" src="https://github.com/user-attachments/assets/76e3abee-3552-4a87-8bf0-92f24f288740" />
   </div>
 
 ---
@@ -336,7 +336,7 @@ The Admissions and Administrative subsystem orchestrates master patient demograp
 #### 5.3.0 Global Admissions Use Case Diagram
 
 <div align="center">
-  <img src="diagrams/aad-usecases.png" alt="Admissions Subsystem Use Case Diagram" width="850"/>
+  <img width="1106" height="904" alt="aad-usecases" src="https://github.com/user-attachments/assets/c54126d6-e5ab-40f0-919f-bf0cc7c7e601" />
   <p><em>Figure 5.3: Global UML Use Case Diagram for the Admissions Subsystem.</em></p>
 </div>
 
@@ -355,42 +355,42 @@ The Admissions and Administrative subsystem orchestrates master patient demograp
   *Actor:* Administrative Staff • *Module:* `sescam-admissions` • *Realizes:* `FR-AAD-01`, `FR-AAD-02`, `FR-AAD-03`, `FR-AAD-04`  
   *Description:* Demographic registration, healthcare card validation, SIP reconciliation, and synchronization with central hospital EHR.
   <div align="center">
-    <img src="diagrams/uc-aad-01.png" alt="UC-AAD-01 Diagram" width="550"/>
+    <img width="914" height="277" alt="uc-aad-01" src="https://github.com/user-attachments/assets/21424b13-d03b-49b9-be64-a6437837c4f6" />
   </div>
 
 * **`UC-AAD-02`: Manage Schedules** (Issue [#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85))  
   *Actor:* Administrative Staff • *Module:* `sescam-admissions` • *Realizes:* `FR-AAD-05`, `FR-AAD-06`, `FR-AAD-07`, `FR-AAD-08`  
   *Description:* Modality calendar configuration, technician shift assignments, room operational capacity, and maintenance downtime reservation.
   <div align="center">
-    <img src="diagrams/uc-aad-02.png" alt="UC-AAD-02 Diagram" width="550"/>
+    <img width="1054" height="379" alt="uc-aad-02" src="https://github.com/user-attachments/assets/2ee77042-d220-4f10-a0fa-1486d67a90ce" />
   </div>
 
 * **`UC-AAD-03`: Manage Waitlist and Priority** (Issue [#86](https://github.com/paticama/ISO26-ISO2-A1.01/issues/86))  
   *Actor:* Administrative Staff • *Module:* `sescam-admissions` • *Realizes:* `FR-AAD-09`, `FR-AAD-10`, `FR-AAD-11`  
   *Description:* Administration of pending prescription queues, dynamic priority scoring, and clinical urgency slot reassignment.
   <div align="center">
-    <img src="diagrams/uc-aad-03.png" alt="UC-AAD-03 Diagram" width="550"/>
+    <img width="797" height="242" alt="uc-aad-03" src="https://github.com/user-attachments/assets/87aef755-33fe-4e59-9886-72d2a17a5c95" />
   </div>
 
 * **`UC-AAD-04`: Manage Daily Worklist** (Issue [#87](https://github.com/paticama/ISO26-ISO2-A1.01/issues/87))  
   *Actor:* Administrative Staff / Receptionist • *Module:* `sescam-admissions` • *Realizes:* `FR-AAD-12`, `FR-AAD-13`, `FR-AAD-14`  
   *Description:* Daily modality worklist tracking, patient reception check-in, waiting room queue status, and transit logging across scanning suites.
   <div align="center">
-    <img src="diagrams/uc-aad-04.png" alt="UC-AAD-04 Diagram" width="550"/>
+    <img width="822" height="156" alt="uc-aad-04" src="https://github.com/user-attachments/assets/6e0a42ea-12a3-4835-a158-e91143d81c0e" />
   </div>
 
 * **`UC-AAD-05`: Book Requested Examination** (Issue [#88](https://github.com/paticama/ISO26-ISO2-A1.01/issues/88))  
   *Actor:* Administrative Staff • *Module:* `sescam-admissions` • *Realizes:* `FR-AAD-15`, `FR-AAD-16`, `FR-AAD-17`  
   *Description:* Slot allocation execution, appointment reservation, preparation instructions verification, and confirmation dispatch.
   <div align="center">
-    <img src="diagrams/uc-aad-05.png" alt="UC-AAD-05 Diagram" width="550"/>
+    <img width="1106" height="490" alt="uc-aad-05" src="https://github.com/user-attachments/assets/7019f0fe-6cb6-460a-a890-f6c25f6e6421" />
   </div>
 
 * **`UC-AAD-06`: Generate Operational Reports** (Issue [#89](https://github.com/paticama/ISO26-ISO2-A1.01/issues/89))  
   *Actor:* Administrative Staff • *Module:* `sescam-analytics` • *Realizes:* `FR-AAD-18`  
   *Description:* Administrative statistics on patient attendance, absenteeism rates (no-shows), room occupancy, and wait time averages.
   <div align="center">
-    <img src="diagrams/uc-aad-06.png" alt="UC-AAD-06 Diagram" width="550"/>
+    <img width="687" height="162" alt="uc-aad-06" src="https://github.com/user-attachments/assets/5280fe1b-9b52-489d-bcd8-2b95e80d6892" />
   </div>
 
 ---
@@ -402,7 +402,7 @@ The System Administrator subsystem enforces enterprise security policies, catalo
 #### 5.4.0 Global Administrator Use Case Diagram
 
 <div align="center">
-  <img src="diagrams/adm-usecases.png" alt="System Administrator Subsystem Use Case Diagram" width="850"/>
+  <img width="1109" height="622" alt="adm-usecases" src="https://github.com/user-attachments/assets/9111e0bd-231e-44b8-9c0c-876d58cdfbb1" />
   <p><em>Figure 5.4: Global UML Use Case Diagram for the System Administrator Subsystem.</em></p>
 </div>
 
@@ -420,33 +420,36 @@ The System Administrator subsystem enforces enterprise security policies, catalo
   *Actor:* System Administrator • *Module:* `sescam-catalogue` • *Realizes:* `FR-ADM-01`, `FR-ADM-02`, `FR-ADM-03`, `FR-ADM-04`, `FR-ADM-05`, `FR-ADM-06`  
   *Description:* Maintenance of imaging modality parameters, radiological examination catalogs, standard protocol definitions, and global system timeouts.
   <div align="center">
-    <img src="diagrams/uc-adm-01.png" alt="UC-ADM-01 Diagram" width="550"/>
+    <img width="776" height="168" alt="uc-adm-01" src="https://github.com/user-attachments/assets/378f628a-648d-4ff6-a583-28e408dea884" />
   </div>
 
 * **`UC-ADM-02`: Manage User Roles & Access Control** (Issue [#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50))  
   *Actor:* System Administrator • *Module:* `sescam-security` • *Realizes:* `FR-ADM-07`, `FR-ADM-08`, `FR-ADM-09`, `FR-ADM-10`  
   *Description:* Role-Based Access Control (RBAC) governance, user account provisioning, authentication policy enforcement, and permission matrices.
   <div align="center">
-    <img src="diagrams/uc-adm-02.png" alt="UC-ADM-02 Diagram" width="550"/>
+    <img width="757" height="178" alt="uc-adm-02" src="https://github.com/user-attachments/assets/0cdb1fd5-87e6-4cf7-b556-435307fe13ea" />
   </div>
 
 * **`UC-ADM-03`: Audit & Compliance Management** (Issue [#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54))  
   *Actor:* System Administrator • *Module:* `sescam-security` • *Realizes:* `FR-ADM-11`, `FR-ADM-12`, `FR-ADM-13`  
   *Description:* Cryptographically signed immutable audit logs, clinical record access tracing, digital signature verification, and GDPR compliance validation.
   <div align="center">
-    <img src="diagrams/uc-adm-03.png" alt="UC-ADM-03 Diagram" width="550"/>
+    <img width="754" height="172" alt="uc-adm-03" src="https://github.com/user-attachments/assets/842f5552-961f-48fc-b8c6-e6610cf34f39" />
   </div>
 
 * **`UC-ADM-04`: Manage External Integrations & Interoperability** (Issue [#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59))  
   *Actor:* System Administrator • *Module:* `sescam-integration` • *Realizes:* `FR-ADM-14`, `FR-ADM-15`, `FR-ADM-16`, `FR-ADM-17`  
   *Description:* Configuration and monitoring of external hospital EHR gateways, PACS DICOM endpoints, and regional billing/lab interfaces.
   <div align="center">
-    <img src="diagrams/uc-adm-04.png" alt="UC-ADM-04 Diagram" width="550"/>
+    <img width="927" height="752" alt="uc-adm-04" src="https://github.com/user-attachments/assets/fee624e4-ef67-44b4-8a4f-88cbcefa7ba5" />
   </div>
 
 * **`UC-ADM-05`: Generate Statistics & Usage Analytics** (Issue [#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65))  
   *Actor:* System Administrator • *Module:* `sescam-analytics` • *Realizes:* `FR-ADM-18`  
   *Description:* Infrastructure monitoring dashboards, API invocation latency metrics, database pool health, and storage growth forecasting.
+  <div align="center">
+    <img width="754" height="172" alt="uc-adm-05" src="https://github.com/user-attachments/assets/b40c32f4-306d-4286-95c4-57ac854f742a" />
+  </div>
 
 ---
 
