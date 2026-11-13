@@ -40,7 +40,7 @@ In accordance with course guidelines, this section documents the individualized 
 ---
 
 #### Alba de la Mata Domínguez
-> *" "*
+> *"I feel very lost regarding the project, mainly because the simple fact that I don’t even know where to start stresses me out a lot. I’m quite intimidated by this assignment, but we’ll see how things progress."*
 
 ---
 
@@ -68,12 +68,12 @@ I want this week to be over."*
 ---
 
 #### Åsta Emilie Bergum
-> *"Today i feel very tired and unfocused since i did not get enough sleep, however i do feel more hopeful of the project as the meeting was very efficient and we cleared up a lot of stuff. Still very stressed, but not as much as last time"*
+> *"Surprised-Confused-Perplexed. I feel a bit confused on what we currently have to do and still a bit overwhelmed with the amount of work we will have. Also i have felt very unfocused this week due to lack of sleep, but i am hopeful for the future of this project as the meetings this week has been very efficient with a lot of progress made."*
 
 ---
 
 #### Alba de la Mata Domínguez
-> *" "*
+> *"I feel like I’m not up to the task for this project, and I’m really afraid of holding my teammates back. Everything feels like an uphill battle, though I try to get things done as soon as I can. I’d be lying if I said I didn’t feel like crying when I think about the amount of work I have right now. I have absolutely no confidence in myself, and I don’t know if I’m actually any good at my job—even when I’m giving it my absolute best."*
 
 <div align="center">
   <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
