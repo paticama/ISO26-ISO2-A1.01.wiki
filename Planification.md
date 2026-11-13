@@ -1,154 +1,279 @@
-# Project Planification & Iteration Schedule
+# Project Planification, Architecture & Quality Baseline
 
-This document outlines the operational roadmap, lifecycle iterations, and effort estimation model for team **ISO26-ISO2-A1.01**, adhering to the **Unified Software Development Process (UP)** and agile principles with a one-week iteration cadence.
+This document defines the official engineering roadmap, lifecycle iterations, component architecture, effort estimation model, **Software Configuration Management (SCM) Plan**, and **Software Quality Assurance (SQA) Plan** for team **ISO26-ISO2-A1.01**, adhering strictly to the **Unified Software Development Process (UP)** and academic deliverables for the **SESCAM Comprehensive Radiodiagnostics and Medical Imaging Management System**.
 
 ---
 
-## 1. Project Timeframe & Capacity Model
+## 1. Project Timeframe, Lifecycle & Capacity Model
 
-In accordance with official academic deadlines and ratified meeting agreements:
-- **Project Kick-off Date:** **October 13, 2026** (Date of official Meeting #1).
-- **Final Project Delivery Deadline:** **December 14, 2026** (Strict final deliverable submission).
-- **Total Project Horizon:** **9 calendar weeks** (63 days).
+In accordance with official course specifications and ratified team agreements:
+- **Project Horizon:** **9 calendar weeks** (October 13 – December 14, 2026).
 - **Engineering Team:** 6 software engineers.
-- **Weekly Dedication Baseline:** ~7 hours per member per week ($\approx 42\text{ person-hours/week}$ team-wide).
-- **Total Project Effort Budget:** $9\text{ weeks} \times 42\text{ person-hours/week} = \mathbf{378\text{ person-hours}}$.
-- **Development Cadence:** Iterations 0–N, with four one-week development iterations (Iterations 1–4).
-- **Macro Use Case Heuristic:** Restructured into **5 to 7 Macro Use Cases per actor** to ensure balanced, realistic implementation feasibility across iterations.
-
----
-
-## 2. Unified Process Lifecycle Roadmap (9-Week Horizon)
+- **Weekly Capacity:** ~7 hours per member/week ($\approx \mathbf{42\text{ person-hours/week}}$ team capacity).
+- **Total Project Effort Budget:** $9\text{ weeks} \times 42\text{ h/week} = \mathbf{378\text{ person-hours}}$.
+- **Development Cadence:** 6 iterations following the Unified Process: Inception (Iteration 0), Elaboration (Iterations 1–2), Construction (Iterations 3–4), and Transition (Iteration N).
 
 ```mermaid
 flowchart LR
-    subgraph Inception ["1. Inception Phase<br/>(Iteration 0: Oct 13 – Nov 13)"]
-        I1["Project Kick-off & Toolchain"] --> I2["77 FRs Elicitation (4 Roles)"] --> I3["ADR Baseline & Git Flow Setup"]
+    subgraph Inception ["1. Inception Phase<br/>(Iteration 0: 13/10 – 13/11)"]
+        I0["Requirements & 23 Macro UCs Baseline<br/>SCM & SQA Plans Approved"]
     end
 
-    subgraph Elaboration ["2. Elaboration Phase<br/>(Iterations 1–2: Nov 14 – Nov 27)"]
-        E1["Macro UC Restructuring (5–7/role)"] --> E2["Multi-Module Maven pom.xml"] --> E3["Architectural Prototype (High-Prio UCs)"]
+    subgraph Elaboration ["2. Elaboration Phase<br/>(Iterations 1–2: 14/11 – 27/11)"]
+        E1["Iteration 1 (14/11–20/11)<br/>5 High-Risk UCs (Admin & Admissions)"] --> E2["Iteration 2 (21/11–27/11)<br/>6 Core Workflow UCs (Physician & Patient)<br/>Architectural Baseline Approved"]
     end
 
-    subgraph Construction ["3. Construction Phase<br/>(Iterations 3–4: Nov 28 – Dec 11)"]
-        C1["Subsystems Implementation"] --> C2["Automated Testing (>80% cov)"] --> C3["Traceability & Integration Audit"] --> C4["Iteration 4: Late Construction"]
+    subgraph Construction ["3. Construction Phase<br/>(Iterations 3–4: 28/11 – 11/12)"]
+        C1["Iteration 3 (28/11–04/12)<br/>7 Standard Operational UCs"] --> C2["Iteration 4 (05/12–11/12)<br/>5 Late Construction UCs<br/>(Analytics & Surveys)"]
     end
-    subgraph Transition ["4. Transition & Closure<br/>(Iteration N: Dec 12 – Dec 14)"]
-        T1["System Packaging & Smoke Tests"] --> T2["Wiki & Deliverables Review"] --> T3["FINAL DELIVERY<br/>(December 14, 2026)"]
+
+    subgraph Transition ["4. Transition Phase<br/>(Iteration N: 12/12 – 14/12)"]
+        T1["Final System Integration & Packaging<br/>Automated Testing Verification<br/>FINAL DELIVERY (14/12/2026)"]
     end
 
     Inception --> Elaboration --> Construction --> Transition
 ```
 
-### Phase Breakdown
-
-1. **Inception Phase (Iteration 0: October 13 – November 13, 2026):**
-   - Formal kick-off, team charter, and toolchain adoption (Java SE, Maven, VS Code, GitHub Copilot).
-   - Domain exploration and elicitation of 77 initial functional requirements across all four roles (Patient, Physician, Admissions/Administrative, System Administrator).
-   - Architectural guardrails established in `DECISIONS.md`, Git Flow branching conventions, and GitHub Wiki baseline.
-
-2. **Elaboration Phase (Iterations 1–2: November 14 – November 27, 2026):**
-   - Realizes 11 use cases: `UC-PAT-01`, `UC-PHY-01`, `UC-PHY-04`, `UC-PHY-05`, `UC-AAD-01`, `UC-AAD-02`, `UC-AAD-05`, `UC-ADM-01`, `UC-ADM-02`, `UC-ADM-03`, and `UC-ADM-04`.
-   - Establishes the architectural boundaries, including the audit log written by diagnostic reports and order changes from Elaboration onwards (NFR-11), and the procedure execution data on which diagnostic reporting depends.
-   - Sets up and verifies the root multi-module `pom.xml` build architecture. Use cases use Semantic Versioning initial-development versions (`0.y.z`); within each module the minor version follows delivery order.
-
-3. **Construction Phase (Iterations 3–4: November 28 – December 11, 2026):**
-   - Two one-week construction iterations (Iterations 3 and 4) covering the core business logic and service layers:
-     - Order entry, scheduling worklists, diagnostic report authoring, PACS viewer integration, patient appointment portal, audit logging, and external EHR adapters.
-   - Iteration 4 is the final, late Construction iteration; it is not a separate UP phase.
-   - Comprehensive automated unit and integration testing suite using JUnit 5 and Mockito, targeting $>80\%$ line coverage.
-
-4. **Transition Phase (Iteration N: December 12 – December 14, 2026):**
-   - Final end-to-end integration and smoke verification across all modules.
-   - Project packaging, documentation freeze, and Wiki baseline audit.
-   - Team reflective self-assessment evaluation using the Emotions Wheel.
-   - **Final Project Submission on December 14, 2026**.
-
 ---
 
-## 3. Iteration-by-Iteration Execution Schedule
+## 2. Iteration-by-Iteration Execution Schedule
 
-| Iteration | Calendar Dates | UP Phase | Planned Use Cases / Activities |
-| :---: | :---: | :---: | :--- |
-| **0** | 13/10–13/11 | Inception | Requirements, use cases, baseline architecture, SCM and SQA |
-| **1** | 14/11–20/11 | Elaboration | `UC-ADM-01`, `UC-ADM-02`, `UC-ADM-03`, `UC-ADM-04`, `UC-AAD-01` |
-| **2** | 21/11–27/11 | Elaboration | `UC-PHY-01` and `UC-AAD-02` → `UC-AAD-05` → `UC-PHY-05` → `UC-PHY-04`; `UC-PAT-01` |
-| **3** | 28/11–04/12 | Construction | `UC-AAD-03`, `UC-AAD-04`, `UC-PHY-03`, `UC-PAT-02`, `UC-PAT-03`, `UC-PHY-02`, `UC-PAT-05` |
-| **4** | 05/12–11/12 | Construction (late) | `UC-PAT-06`, `UC-PAT-04`, `UC-PHY-06`, `UC-AAD-06`, `UC-ADM-05` |
-| **N** | 12/12–14/12 | Transition | Integration, integration testing, deployment packaging, user manual |
+The 23 consolidated macro use cases are realized across the 6 iterations based on their **ISO/IEC/IEEE 29148:2018 priority** (High $\rightarrow$ Elaboration; Medium $\rightarrow$ Construction; Low $\rightarrow$ Late Construction):
 
-Arrows indicate required order within an iteration; use cases listed without arrows may proceed in parallel.
-
----
-
-## 4. RADIT Effort Estimation Model
-
-Every iteration addresses all disciplines of the **RADIT** engineering lifecycle:
-- **Requirements (R):** Invariant definition, acceptance criteria, and traceability mapping.
-- **Analysis & Architecture (A):** Domain entity modeling, state machine diagrams, and interaction flows.
-- **Design (D):** Service interfaces, DTO definitions, and modular dependency design.
-- **Implementation (I):** Java SE clean code, Maven multi-module structure, and user interfaces.
-- **Testing (T):** Automated unit testing (JUnit 5 + Mockito) and integration test suites.
-
-### Effort Breakdown for Core Macro Use Cases
-
-| Use Case Identifier | Module | Hours without AI | Hours with AI | Hours with AI + 25% |
-| :--- | :--- | :---: | :---: | :---: |
-| **`UC-ADM-01`** | `sescam-catalogue` | 8 h | 4 h | 5 h |
-| **`UC-ADM-02`** | `sescam-security` | 10 h | 5 h | 6.25 h |
-| **`UC-ADM-03`** | `sescam-security` | 10 h | 5 h | 6.25 h |
-| **`UC-ADM-04`** | `sescam-integration` | 12 h | 6 h | 7.5 h |
-| **`UC-AAD-01`** | `sescam-admissions` | 8 h | 4 h | 5 h |
-| **`UC-PHY-01`** | `sescam-orders` | 8 h | 3 h | 3.75 h |
-| **`UC-AAD-02`** | `sescam-admissions` | 12 h | 6 h | 7.5 h |
-| **`UC-AAD-05`** | `sescam-admissions` | 12 h | 6 h | 7.5 h |
-| **`UC-PHY-05`** | `sescam-diagnostics` | 5 h | 2 h | 2.5 h |
-| **`UC-PHY-04`** | `sescam-diagnostics` | 10 h | 4 h | 5 h |
-| **`UC-PAT-01`** | `sescam-admissions` | 14 h | 8 h | 10 h |
-| **`UC-AAD-03`** | `sescam-admissions` | 10 h | 5 h | 6.25 h |
-| **`UC-AAD-04`** | `sescam-admissions` | 10 h | 5 h | 6.25 h |
-| **`UC-PHY-03`** | `sescam-orders` | 6 h | 2.5 h | 3.13 h |
-| **`UC-PAT-02`** | `sescam-diagnostics` | 8 h | 4.5 h | 5.63 h |
-| **`UC-PAT-03`** | `sescam-communication` | 12 h | 7 h | 8.75 h |
-| **`UC-PHY-02`** | `sescam-orders` | 6 h | 2.5 h | 3.13 h |
-| **`UC-PAT-05`** | `sescam-communication` | 5 h | 3 h | 3.75 h |
-| **`UC-PAT-06`** | `sescam-communication` | 6 h | 3.5 h | 4.38 h |
-| **`UC-PAT-04`** | `sescam-orders` | 6 h | 3.5 h | 4.38 h |
-| **`UC-PHY-06`** | `sescam-analytics` | 6 h | 2 h | 2.5 h |
-| **`UC-AAD-06`** | `sescam-analytics` | 10 h | 5 h | 6.25 h |
-| **`UC-ADM-05`** | `sescam-analytics` | 10 h | 5 h | 6.25 h |
-| **Total** |  | **204 h** | **101.5 h** | **126.88 h** |
-
-### Cost Estimate
-
-**Hourly rate:** 12.5 €/h (Iteration 0: 1,000 € fixed cost / 80 h recorded).
-
-| Cost Item | With AI | Without AI |
-| :--- | :---: | :---: |
-| Iteration 0 | 1,000 € (fixed) | 1,000 € (fixed) |
-| Iterations 1–4 | 1,586 € (126.88 h) | 2,550 € (204 h) |
-| Licences | 180 € (10 € × 6 users × 3 months) | 0 € |
-| Iteration N | 2,000 € (fixed) | 2,000 € (fixed) |
-| **Total** | **4,766 €** | **5,550 €** |
+| Iteration | Dates | UP Phase | Planned Use Cases & Primary Focus | Deliverables & Gates |
+| :---: | :---: | :---: | :--- | :--- |
+| **0** | 13/10 – 13/11 | **Inception** | 77 Functional Requirements, 23 Use Cases baseline, SCM Plan, SQA Plan, initial toolchain setup. | Requirements Baseline approved; `DECISIONS.md` established. |
+| **1** | 14/11 – 20/11 | **Elaboration** | `UC-ADM-01`, `UC-ADM-02`, `UC-ADM-03`, `UC-ADM-04`, `UC-AAD-01` | Foundational security, RBAC, parameter catalogue, external integration adapters, patient master index. |
+| **2** | 21/11 – 27/11 | **Elaboration** | `UC-PHY-01`, `UC-AAD-02`, `UC-AAD-05`, `UC-PHY-05`, `UC-PHY-04`, `UC-PAT-01` | Core clinical workflow: prescription, scheduling, execution, DICOM reporting, patient portal. **Architectural Baseline approved**. |
+| **3** | 28/11 – 04/12 | **Construction** | `UC-AAD-03`, `UC-AAD-04`, `UC-PHY-03`, `UC-PAT-02`, `UC-PAT-03`, `UC-PHY-02`, `UC-PAT-05` | Operational worklists, waitlists, periodic surveillance, patient notifications, incident reporting. |
+| **4** | 05/12 – 11/12 | **Construction (Late)** | `UC-PAT-06`, `UC-PAT-04`, `UC-PHY-06`, `UC-AAD-06`, `UC-ADM-05` | Elective analytics, operational reporting, satisfaction surveys, follow-up guidelines. |
+| **N** | 12/12 – 14/12 | **Transition** | Final integration into `sescam-parent`, smoke tests, user documentation, final audit. | **Product Baseline v1.0.0; Final Delivery (14/12/2026)**. |
 
 > [!NOTE]
-> AI-assisted development adheres strictly to **ADR-004**: GitHub Copilot accelerates boilerplate code, test scaffolding, and DTO mappings; all business logic, clinical invariants, and safety constraints remain under 100% human engineer review and verification.
+> The **Elaboration phase** realizes **11 use cases** (`UC-PAT-01`, `UC-PHY-01`, `UC-PHY-04`, `UC-PHY-05`, `UC-AAD-01`, `UC-AAD-02`, `UC-AAD-05`, `UC-ADM-01`, `UC-ADM-02`, `UC-ADM-03`, `UC-ADM-04`), which together exercise every critical architectural boundary: SSO authentication, client-server remoting, slot booking transactions, DICOM image viewing, EHR/PACS integrations, and the immutable audit log required by `NFR-11`.
 
 ---
 
-<a id="milestone-schedule"></a>
-## 5. Milestone Schedule
+## 3. Architecture & Domain Components (Maven Multi-Module)
 
-All project deliverables and review gates are structured to culminate on the **December 14, 2026** final deadline:
+The system follows a layered, client-server architecture implemented as a multi-module Maven project partitioned strictly by **domain areas** (rather than user actors):
 
-| Milestone | Target Date | Primary Deliverables & Review Criteria | Status |
-| :---: | :---: | :--- | :---: |
-| **M0: Project Setup & Governance** | 21/10/2026 | Team Charter, Git Flow configuration, Wiki baseline framework, Toolchain selection (`DECISIONS.md`). | **Completed** |
-| **M1: Requirements & Preliminary UCs** | 04/11/2026 | Functional requirements catalogue (4 user roles), initial use case specifications, personal branches setup. | **Completed** |
-| **M2: Macro Use Cases & Architectural Baseline** | 11/11/2026 | Restructuring into 5–7 Macro Use Cases per role using Semantic Versioning initial-development versions (`0.y.z`); within each module the minor version follows delivery order. Root `pom.xml` multi-module Maven setup. | **Current / In Progress** |
-| **M3: Core Elaboration Prototype** | 27/11/2026 | Executable Client-Server architectural prototype for high-priority workflows (`UC-PHY-01`, `UC-AAD-01`, `UC-ADM-01`, `UC-PAT-01`). | Scheduled |
-| **M4: Construction & System Integration** | 11/12/2026 | Core business logic across all modules, reporting, automated unit & integration test coverage $>80\%$. | Scheduled |
-| **M5: Final Delivery & Project Closure** | **14/12/2026** | Integrated system release, documentation freeze, complete Wiki audit guide, final reflective evaluation. | Scheduled |
+| Layer | Maven Module | Architectural Responsibility |
+| :--- | :--- | :--- |
+| **Contracts** | `sescam-common` | Shared interfaces, DTOs, domain exceptions, and constants used by both client and server. |
+| **Domain (server)** | `sescam-security` | User authentication, role definitions, access capability profiles, and immutable audit logging (`NFR-11`). |
+| **Domain (server)** | `sescam-catalogue` | Examination catalogue, room/modality schedules, clinical protocols, and scheduling policies. |
+| **Domain (server)** | `sescam-admissions` | Patient administrative master records, schedules, waitlist, slot booking, and daily worklists. |
+| **Domain (server)** | `sescam-orders` | Medical prescription workflows, periodic follow-up surveillance plans, and order lifecycle management. |
+| **Domain (server)** | `sescam-diagnostics` | Procedure execution recording, clinical incidents, DICOM image retrieval, and diagnostic reporting. |
+| **Domain (server)** | `sescam-communication` | Automated patient notifications, appointment reminders, incident reports, and satisfaction surveys. |
+| **Domain (server)** | `sescam-integration` | External hospital adapters: EHR (HL7 FHIR), RIS/PACS (DICOM C-FIND/WADO-RS), Patient Admission System, and SSO. |
+| **Domain (server)** | `sescam-analytics` | Read-only statistical reports, throughput calculation, and operational KPI dashboards. |
+| **Applications** | `sescam-server-app` | Server application bootstrap: REST API controllers, dependency injection, and database persistence. |
+| **Applications** | `sescam-client-app` | Single client desktop/web application providing unified, role-based views. |
+
+### Component Dependency Architecture
+
+```mermaid
+flowchart TB
+    subgraph Applications ["Applications Layer"]
+        CLIENT["sescam-client-app<br/>(Unified Role Views)"]
+        SERVER["sescam-server-app<br/>(REST API & Bootstrap)"]
+    end
+
+    subgraph Contracts ["Contracts Layer"]
+        COMMON["sescam-common<br/>(DTOs, Interfaces, Exceptions)"]
+    end
+
+    subgraph Domain ["Domain Layer (Server Modules)"]
+        SEC["sescam-security"]
+        CAT["sescam-catalogue"]
+        ADM["sescam-admissions"]
+        ORD["sescam-orders"]
+        DIAG["sescam-diagnostics"]
+        COMM["sescam-communication"]
+        INT["sescam-integration"]
+        ANA["sescam-analytics"]
+    end
+
+    CLIENT -.->|API Contracts| COMMON
+    SERVER -.->|API Contracts| COMMON
+    CLIENT -->|HTTP/REST| SERVER
+
+    SERVER --> ADM
+    SERVER --> ORD
+    SERVER --> DIAG
+    SERVER --> COMM
+    SERVER --> SEC
+    SERVER --> CAT
+    SERVER --> INT
+    SERVER --> ANA
+
+    ORD -->|Orders to book| ADM
+    ADM -->|Booked slots| DIAG
+    DIAG -->|Orders to execute| ORD
+    COMM -->|Appointments| ADM
+    COMM -->|Report availability| DIAG
+    ORD -->|Protocols & policies| CAT
+    ADM -->|Examination types| CAT
+
+    ORD -->|Audit events| SEC
+    DIAG -->|Audit events| SEC
+    ADM -->|Audit events| SEC
+
+    ORD -->|EHR sync| INT
+    DIAG -->|PACS & EHR| INT
+    ADM -->|Admission sync| INT
+    SEC -->|SSO auth| INT
+
+    ANA -.->|Reads operational data| DIAG
+    ANA -.->|Reads order history| ORD
+    ANA -.->|Reads scheduling data| ADM
+    ANA -.->|Reads audit metrics| SEC
+```
+
+---
+
+## 4. RADIT Effort Estimation & Cost Model
+
+Effort is estimated per use case across all disciplines of the **RADIT** lifecycle (*Requirements, Analysis, Design, Implementation, Testing*), comparing baseline development without AI against GitHub Copilot-assisted development:
+- To counteract AI optimism, an official **safety margin of +25%** is added to all AI-assisted implementation figures.
+- Iteration 0 recorded **80 hours** of actual effort for a fixed academic cost of **1,000 €**, yielding an effective hourly rate of **12.50 €/h** (conforming to standard junior software engineering rates in Spain).
+
+### Detailed Effort Estimation per Use Case
+
+| Iteration | Use Case Identifier | Domain Module | Without AI (h) | With AI (h) | With AI + 25% (h) |
+| :---: | :--- | :--- | :---: | :---: | :---: |
+| **1** | `UC-ADM-01` | `sescam-catalogue` | 8.00 | 4.00 | 5.00 |
+| **1** | `UC-ADM-02` | `sescam-security` | 10.00 | 5.00 | 6.25 |
+| **1** | `UC-ADM-03` | `sescam-security` | 10.00 | 5.00 | 6.25 |
+| **1** | `UC-ADM-04` | `sescam-integration` | 12.00 | 6.00 | 7.50 |
+| **1** | `UC-AAD-01` | `sescam-admissions` | 8.00 | 4.00 | 5.00 |
+| **1** | **Iteration 1 Subtotal** | — | **48.00** | **24.00** | **30.00** |
+| **2** | `UC-PHY-01` | `sescam-orders` | 8.00 | 3.00 | 3.75 |
+| **2** | `UC-AAD-02` | `sescam-admissions` | 12.00 | 6.00 | 7.50 |
+| **2** | `UC-AAD-05` | `sescam-admissions` | 12.00 | 6.00 | 7.50 |
+| **2** | `UC-PHY-05` | `sescam-diagnostics` | 5.00 | 2.00 | 2.50 |
+| **2** | `UC-PHY-04` | `sescam-diagnostics` | 10.00 | 4.00 | 5.00 |
+| **2** | `UC-PAT-01` | `sescam-admissions` | 14.00 | 8.00 | 10.00 |
+| **2** | **Iteration 2 Subtotal** | — | **61.00** | **29.00** | **36.25** |
+| **3** | `UC-AAD-03` | `sescam-admissions` | 10.00 | 5.00 | 6.25 |
+| **3** | `UC-AAD-04` | `sescam-admissions` | 10.00 | 5.00 | 6.25 |
+| **3** | `UC-PHY-03` | `sescam-orders` | 6.00 | 2.50 | 3.13 |
+| **3** | `UC-PAT-02` | `sescam-diagnostics` | 8.00 | 4.50 | 5.63 |
+| **3** | `UC-PAT-03` | `sescam-communication` | 12.00 | 7.00 | 8.75 |
+| **3** | `UC-PHY-02` | `sescam-orders` | 6.00 | 2.50 | 3.13 |
+| **3** | `UC-PAT-05` | `sescam-communication` | 5.00 | 3.00 | 3.75 |
+| **3** | **Iteration 3 Subtotal** | — | **57.00** | **29.50** | **36.88** |
+| **4** | `UC-PAT-06` | `sescam-communication` | 6.00 | 3.50 | 4.38 |
+| **4** | `UC-PAT-04` | `sescam-orders` | 6.00 | 3.50 | 4.38 |
+| **4** | `UC-PHY-06` | `sescam-analytics` | 6.00 | 2.00 | 2.50 |
+| **4** | `UC-AAD-06` | `sescam-analytics` | 10.00 | 5.00 | 6.25 |
+| **4** | `UC-ADM-05` | `sescam-analytics` | 10.00 | 5.00 | 6.25 |
+| **4** | **Iteration 4 Subtotal** | — | **38.00** | **19.00** | **23.75** |
+| **Total** | **All 23 Use Cases** | — | **204.00 h** | **101.50 h** | **126.88 h** |
+
+### Project Budget & Economic Assessment
+
+| Lifecycle Stage / Cost Item | Hours with AI | Cost with AI (€) | Hours without AI | Cost without AI (€) |
+| :--- | :---: | :---: | :---: | :---: |
+| **Iteration 0 (Inception)** | 80.00 h | 1,000.00 € (fixed) | 80.00 h | 1,000.00 € (fixed) |
+| **Iterations 1–4 (Elaboration & Construction)** | 126.88 h | 1,586.00 € | 204.00 h | 2,550.00 € |
+| **Iteration N (Transition & Final Delivery)** | — | 2,000.00 € (fixed) | — | 2,000.00 € (fixed) |
+| **AI Tooling & Licences** (10 € × 6 engineers × 3 months) | — | 180.00 € | — | 0.00 € |
+| **Total Project Budget** | **206.88 h** | **4,766.00 €** | **284.00 h** | **5,550.00 €** |
+
+> [!TIP]
+> AI-assisted development yields a **net cost saving of 784.00 € (14.1%)** and reduces active coding effort by **77.12 person-hours (37.8%)**, while preserving complete human architectural control and peer-reviewed code verification.
+
+---
+
+## 5. Release Calendar (Semantic Versioning 2.0.0)
+
+All modules adhere to **Semantic Versioning (SemVer 2.0.0)**. During initial development (`0.y.z`), the minor version increments once for each delivered use case, culminating in `v1.0.0` at final release:
+
+| Domain Module | Iteration 1 (20/11) | Iteration 2 (27/11) | Iteration 3 (04/12) | Iteration 4 (11/12) | Final Release (14/12) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `sescam-security` | `v0.2.0` (`ADM-02`, `ADM-03`) | — | — | — | `v1.0.0` |
+| `sescam-catalogue` | `v0.1.0` (`ADM-01`) | — | — | — | `v1.0.0` |
+| `sescam-integration` | `v0.1.0` (`ADM-04`) | — | — | — | `v1.0.0` |
+| `sescam-admissions` | `v0.1.0` (`AAD-01`) | `v0.4.0` (`AAD-02`, `AAD-05`, `PAT-01`) | `v0.6.0` (`AAD-03`, `AAD-04`) | — | `v1.0.0` |
+| `sescam-orders` | — | `v0.1.0` (`PHY-01`) | `v0.3.0` (`PHY-03`, `PHY-02`) | `v0.4.0` (`PAT-04`) | `v1.0.0` |
+| `sescam-diagnostics` | — | `v0.2.0` (`PHY-05`, `PHY-04`) | `v0.3.0` (`PAT-02`) | — | `v1.0.0` |
+| `sescam-communication` | — | — | `v0.2.0` (`PAT-03`, `PAT-05`) | `v0.3.0` (`PAT-06`) | `v1.0.0` |
+| `sescam-analytics` | — | — | — | `v0.3.0` (`PHY-06`, `AAD-06`, `ADM-05`) | `v1.0.0` |
+
+---
+
+## 6. Software Configuration Management (SCM) Plan
+
+### 6.1 Purpose & Scope
+The SCM Plan defines how team ISO26-ISO2-A1.01 controls, baselines, and traces all project artifacts across the Unified Process lifecycle. It governs source code, root `pom.xml`, documentation, meeting minutes, `DECISIONS.md`, and GitHub Wiki pages.
+
+### 6.2 Configuration Baselines
+- **Requirements Baseline (Approved 13/11, End of Inception):** 77 Functional Requirements, 23 Use Cases, SCM and SQA plans.
+- **Architectural Baseline (Approved 27/11, End of Elaboration):** Root `pom.xml`, `sescam-common` interfaces, 11 Elaboration use cases, and client-server communication contracts.
+- **Product Baseline (Approved 14/12, Transition):** Complete integrated system release `v1.0.0`.
+
+### 6.3 Governance Roles & Responsibilities
+| Role | Assigned Member | Responsibilities |
+| :--- | :--- | :--- |
+| **Project Coordinator** | **Patricia Camacho Rivallo** | Planning maintenance, repository administration, milestone reviews, SCM & SQA oversight. |
+| **Secretary** | **Åsta Emilie Bergum** | Meeting minutes documentation, official decision logging, Maven architecture documentation. |
+| **System Admin Lead** | **Antonio Natán Fechete Carpea** | Security, catalogue, integration modules, and mobile subsystem lead. |
+| **Patient Subsystem Lead** | **Alba De La Mata Domínguez** | Patient portal workflows, communication module, and satisfaction surveys. |
+| **Physician & Wiki Lead** | **Victoria Rodríguez Álamo** | Diagnostic prescription, execution, DICOM reporting, and GitHub Wiki governance. |
+| **Administrative Subsystem Lead** | **Rafael Camilo Rubio Quintero** | Patient admission, scheduling calendars, waitlists, and daily clinical worklists. |
+
+### 6.4 Git Flow Policies & SCM Procedures
+- **Branching Model:** Strict Git Flow (`main`, `develop`, `feature/*`, `hotfix/*`). Direct commits to `main` and `develop` are prohibited.
+- **Peer Review:** Every Pull Request requires at least one human review and approval from a non-authoring team member before merging into `develop`. AI agents are prohibited from approving PRs.
+- **Traceability:** Every code commit and Pull Request must link explicitly to its parent GitHub Issue (`#19` to `#89`).
+
+### 6.5 SCM Review Agenda
+| Date | Milestone / Iteration | SCM Activity |
+| :---: | :---: | :--- |
+| **13/11** | End of Iteration 0 (Inception) | Requirements baseline approved (77 FRs, 23 UCs); SCM & SQA plans signed off. |
+| **Weekly** | All Iterations | Change requests and merge requests evaluated in weekly team meetings. |
+| **20/11** | End of Iteration 1 | Release audit for `security`, `catalogue`, `integration`, and `admissions`. |
+| **27/11** | End of Iteration 2 (Elaboration) | Architectural baseline sign-off (Root POM, `sescam-common`, 11 UCs). SCM audit. |
+| **04/12** | End of Iteration 3 | Release audit for `admissions`, `orders`, `diagnostics`, and `communication`. |
+| **11/12** | End of Iteration 4 (Construction) | Construction phase audit; verify line coverage and test reports across all modules. |
+| **12–14/12** | Iteration N (Transition) | Final integration into `sescam-parent`. Final configuration audit. Final delivery on 14/12. |
+
+---
+
+## 7. Software Quality Assurance (SQA) Plan
+
+### 7.1 Quality Philosophy: Quality by Design
+Quality is engineered from the outset through non-functional requirement specification and continuous verification, following **ISO/IEC 25010:2023** (*Product Quality Model*) and evaluated under **ISO/IEC 25040**.
+
+### 7.2 Critical Quality Characteristics & Weights
+| Quality Characteristic | Justification | Traced Requirements | Model Weight |
+| :--- | :--- | :--- | :---: |
+| **Safety** | Radiodiagnostic errors (contraindications, incorrect contrast dosage) directly threaten human patient life. | `NFR-05` | **30%** |
+| **Security** | Clinical records and diagnostic images represent highly protected medical data requiring strict RBAC and immutable audit trails. | `NFR-03`, `NFR-04`, `NFR-11`, `NFR-12` | **25%** |
+| **Functional Suitability** | Complete clinical workflow adherence; all prescriptions, images, and reports must map unambiguously to the correct patient. | All 77 FRs | **20%** |
+| **Compatibility (Interoperability)** | Seamless interoperability with external healthcare infrastructure using standard protocols (HL7/FHIR, DICOM, SSO). | `NFR-01`, `NFR-02` | **10%** |
+| **Maintainability** | Highly modular, clean architecture adhering to SOLID principles with comprehensive automated test coverage. | `NFR-09`, `NFR-10`, `NFR-13` | **10%** |
+| **Flexibility (Interaction)** | Heterogeneous client support (desktop, web viewer, and future mobile portals). | `NFR-06`, `NFR-07`, `NFR-08` | **5%** |
+
+### 7.3 Quality Metrics & Target Thresholds
+| Quality Characteristic | Quantitative Measure | Target Quality Value |
+| :--- | :--- | :---: |
+| **Security** | Percentage of clinical data accesses and report changes logged in audit trail | **100%** |
+| **Security** | Role-Based Access Control (RBAC) enforcement across all API endpoints | **100%** |
+| **Safety** | Verification of examination safety constraints and contrast contraindications | **100%** |
+| **Functional Suitability** | Acceptance test pass rate across specified use cases | $\ge \mathbf{80\%}$ in-iteration; $\mathbf{100\%}$ at release |
+| **Compatibility** | External adapter integration test success rate (HL7, FHIR, DICOM) | $\ge \mathbf{80\%}$ |
+| **Maintainability** | Automated unit test line coverage (verified via JaCoCo / CI) | $\ge \mathbf{80\%}$ |
+| **Flexibility** | Operational verification across client application platforms | **3 out of 3** (Desktop, Web, Mobile) |
+
+### 7.4 Quality Procedures (PDCA Cycle)
+- **Inspect:** Peer-review of every Pull Request by a human teammate; team review of all use cases prior to release.
+- **Control:** Module leads verify that all acceptance criteria and automated tests pass before tagging releases.
+- **Improve:** Apply the **PDCA cycle** (*Plan, Do, Check, Act*) supported by GitHub Copilot refactoring to eliminate technical debt.
+- **Evaluation:** Formal quality evaluation according to **ISO/IEC 25040** executed at the conclusion of each Unified Process phase.
 
 ---
 
