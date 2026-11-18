@@ -39,14 +39,16 @@ In strict adherence to the course specification, this repository wiki serves as 
 
 | Member | Role | Institutional Email | LinkedIn |
 | :--- | :---: | :---: | :---: |
-| **Patricia Camacho Rivallo** | Project Coordinator | `patricia.camacho4@alu.uclm.es` | [Profile](https://www.linkedin.com/in/patricia-camacho-rivallo-7985b227a) |
-| **Åsta Emilie Bergum** | Secretary | `AstaEmilie.Bergum@alu.uclm.es` | [Profile](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8) |
-| **Antonio Natán Fechete Carpea** | System Administrator Subsystem Lead | `antonionatan.fechete1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/) |
-| **Alba de la Mata Domínguez** | Patient Subsystem Lead | `alba.mata2@alu.uclm.es` | [Profile](https://www.linkedin.com/in/alba-de-la-mata-domínguez-734b592a9?utm_source=share_via&utm_content=profile&utm_medium=member_android) |
-| **Victoria Rodríguez Álamo** | Physician Subsystem & Wiki Lead | `victoria.rodriguez5@alu.uclm.es` | [Profile](https://www.linkedin.com/in/victoriardal14/) |
-| **Rafael Camilo Rubio Quintero** | Administrative Subsystem Lead | `Rafaelcamilo.rubio1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a) |
+| **Patricia Camacho Rivallo** | Project Coordinator · Module owner: common, server-app, client-app | `patricia.camacho4@alu.uclm.es` | [Profile](https://www.linkedin.com/in/patricia-camacho-rivallo-7985b227a) |
+| **Åsta Emilie Bergum** | Secretary · Module owner: schedules, patients | `AstaEmilie.Bergum@alu.uclm.es` | [Profile](https://www.linkedin.com/in/åsta-emilie-bergum-485b4a3a8) |
+| **Antonio Natán Fechete Carpea** | Module owner: security, catalogue, integration<br><sub>~~System Administrator Subsystem Lead~~ [DEPRECATED]</sub> | `antonionatan.fechete1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/) |
+| **Alba de la Mata Domínguez** | Module owner: communication, analytics<br><sub>~~Patient Subsystem Lead~~ [DEPRECATED]</sub> | `alba.mata2@alu.uclm.es` | [Profile](https://www.linkedin.com/in/alba-de-la-mata-domínguez-734b592a9?utm_source=share_via&utm_content=profile&utm_medium=member_android) |
+| **Victoria Rodríguez Álamo** | Wiki Lead · Module owner: orders, diagnostics<br><sub>~~Physician Subsystem Lead~~ [DEPRECATED]</sub> | `victoria.rodriguez5@alu.uclm.es` | [Profile](https://www.linkedin.com/in/victoriardal14/) |
+| **Rafael Camilo Rubio Quintero** | Module owner: admissions<br><sub>~~Administrative Subsystem Lead~~ [DEPRECATED]</sub> | `Rafaelcamilo.rubio1@alu.uclm.es` | [Profile](https://www.linkedin.com/in/rafael-camilo-rubio-quintero-5b5b3b32a) |
 
 </div>
+
+> **[DEPRECATED] Subsystem Lead roles (struck through above).** *Reason:* at the 18/11/2026 review the professor rejected organising the work by actor. Since then work is assigned by use case (each member owns the full RADIT cycle of their use cases) and each module has a module owner. See [Team and Roles](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Team-and-Roles) and [ADR-013](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/DECISIONS18-11.md).
 
 > *Note: For individual biographies, skill profiles, and our team Code of Conduct, visit [Team-and-Roles](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Team-and-Roles).*
 

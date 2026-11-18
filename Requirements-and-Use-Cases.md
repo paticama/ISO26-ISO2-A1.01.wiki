@@ -208,14 +208,16 @@ The Patient subsystem empowers patients with autonomous appointment management, 
   <p><em>Figure 5.1: Global UML Use Case Diagram for the Patient Subsystem.</em></p>
 </div>
 
+> **[DEPRECATED] values (struck through in the Maven Module and Version columns):** module and version planned until 18/11/2026. *Reason:* on 18/11 the team approved ten domain modules (patients and schedules left `sescam-admissions`, ADR-014) and a new versioning rule (a domain module gets `v1.0.0` with its first use case, ADR-016). See [PLAN18-11.md](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/PLAN18-11.md) §5.
+
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) | Phase | Iteration |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- | :---: |
-| `UC-PAT-01` | [#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102) | Manage My Appointments | `sescam-admissions` | `v0.4.0` | **High** | Elaboration | 2 |
-| `UC-PAT-02` | [#106](https://github.com/paticama/ISO26-ISO2-A1.01/issues/106) | Consult My Diagnostic History and Reports | `sescam-diagnostics` | `v0.3.0` | **Medium** | Construction | 3 |
-| `UC-PAT-03` | [#105](https://github.com/paticama/ISO26-ISO2-A1.01/issues/105) | Notify Patient | `sescam-communication` | `v0.1.0` | **Medium** | Construction | 3 |
-| `UC-PAT-04` | [#101](https://github.com/paticama/ISO26-ISO2-A1.01/issues/101) | Consult My Follow-ups and Clinical Guidelines | `sescam-orders` | `v0.4.0` | **Low** | Late Construction | 4 |
-| `UC-PAT-05` | [#103](https://github.com/paticama/ISO26-ISO2-A1.01/issues/103) | Submit Incident Report | `sescam-communication` | `v0.2.0` | **Medium** | Construction | 3 |
-| `UC-PAT-06` | [#104](https://github.com/paticama/ISO26-ISO2-A1.01/issues/104) | Complete Satisfaction Survey | `sescam-communication` | `v0.3.0` | **Low** | Late Construction | 4 |
+| `UC-PAT-01` | [#102](https://github.com/paticama/ISO26-ISO2-A1.01/issues/102) | Manage My Appointments | `sescam-admissions` (C5) | `v1.1.0`<br><sub>~~`v0.4.0`~~</sub> | **High** | Elaboration | 2 |
+| `UC-PAT-02` | [#106](https://github.com/paticama/ISO26-ISO2-A1.01/issues/106) | Consult My Diagnostic History and Reports | `sescam-diagnostics` (C7) | `v1.2.0`<br><sub>~~`v0.3.0`~~</sub> | **Medium** | Construction | 3 |
+| `UC-PAT-03` | [#105](https://github.com/paticama/ISO26-ISO2-A1.01/issues/105) | Notify Patient | `sescam-communication` (C8) | `v1.0.0`<br><sub>~~`v0.1.0`~~</sub> | **Medium** | Construction | 3 |
+| `UC-PAT-04` | [#101](https://github.com/paticama/ISO26-ISO2-A1.01/issues/101) | Consult My Follow-ups and Clinical Guidelines | `sescam-orders` (C4) | `v1.3.0`<br><sub>~~`v0.4.0`~~</sub> | **Low** | Late Construction | 4 |
+| `UC-PAT-05` | [#103](https://github.com/paticama/ISO26-ISO2-A1.01/issues/103) | Submit Incident Report | `sescam-communication` (C8) | `v1.1.0`<br><sub>~~`v0.2.0`~~</sub> | **Medium** | Construction | 3 |
+| `UC-PAT-06` | [#104](https://github.com/paticama/ISO26-ISO2-A1.01/issues/104) | Complete Satisfaction Survey | `sescam-communication` (C8) | `v1.2.0`<br><sub>~~`v0.3.0`~~</sub> | **Low** | Late Construction | 4 |
 
 #### 5.1.1 Detailed Patient Use Case Diagrams
 
@@ -274,14 +276,16 @@ The Physician subsystem serves ordering clinicians and radiologist specialists. 
   <p><em>Figure 5.2: Global UML Use Case Diagram for the Physician Subsystem.</em></p>
 </div>
 
+> **[DEPRECATED] values (struck through in the Maven Module and Version columns):** module and version planned until 18/11/2026. *Reason:* on 18/11 the team approved ten domain modules (patients and schedules left `sescam-admissions`, ADR-014) and a new versioning rule (a domain module gets `v1.0.0` with its first use case, ADR-016). See [PLAN18-11.md](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/PLAN18-11.md) §5.
+
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) | Phase | Iteration |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- | :---: |
-| `UC-PHY-01` | [#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19) | Order and Prescribe Diagnostic Procedure | `sescam-orders` | `v0.1.0` | **High** | Elaboration | 2 |
-| `UC-PHY-02` | [#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20) | Order Periodic Follow-up Surveillance Procedure | `sescam-orders` | `v0.3.0` | **Medium** | Construction | 3 |
-| `UC-PHY-03` | [#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21) | Manage Orders and Consult Clinical Execution Schedules | `sescam-orders` | `v0.2.0` | **Medium** | Construction | 3 |
-| `UC-PHY-04` | [#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22) | Author, Edit, and Review Diagnostic Reports and Medical Images | `sescam-diagnostics` | `v0.2.0` | **High** | Elaboration | 2 |
-| `UC-PHY-05` | [#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23) | Log Procedure Execution Details and Clinical/Operational Incidents | `sescam-diagnostics` | `v0.1.0` | **High** | Elaboration | 2 |
-| `UC-PHY-06` | [#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24) | Consult Operational Metrics on Orders | `sescam-analytics` | `v0.1.0` | **Low** | Late Construction | 4 |
+| `UC-PHY-01` | [#19](https://github.com/paticama/ISO26-ISO2-A1.01/issues/19) | Order and Prescribe Diagnostic Procedure | `sescam-orders` (C4) | `v1.0.0`<br><sub>~~`v0.1.0`~~</sub> | **High** | Elaboration | 2 |
+| `UC-PHY-02` | [#20](https://github.com/paticama/ISO26-ISO2-A1.01/issues/20) | Order Periodic Follow-up Surveillance Procedure | `sescam-orders` (C4) | `v1.1.0`<br><sub>~~`v0.3.0`~~</sub> | **Medium** | Construction | 3 |
+| `UC-PHY-03` | [#21](https://github.com/paticama/ISO26-ISO2-A1.01/issues/21) | Manage Orders and Consult Clinical Execution Schedules | `sescam-orders` (C4) | `v1.2.0`<br><sub>~~`v0.2.0`~~</sub> | **Medium** | Construction | 3 |
+| `UC-PHY-04` | [#22](https://github.com/paticama/ISO26-ISO2-A1.01/issues/22) | Author, Edit, and Review Diagnostic Reports and Medical Images | `sescam-diagnostics` (C7) | `v1.1.0`<br><sub>~~`v0.2.0`~~</sub> | **High** | Elaboration | 2 |
+| `UC-PHY-05` | [#23](https://github.com/paticama/ISO26-ISO2-A1.01/issues/23) | Log Procedure Execution Details and Clinical/Operational Incidents | `sescam-diagnostics` (C7) | `v1.0.0`<br><sub>~~`v0.1.0`~~</sub> | **High** | Elaboration | 2 |
+| `UC-PHY-06` | [#24](https://github.com/paticama/ISO26-ISO2-A1.01/issues/24) | Consult Operational Metrics on Orders | `sescam-analytics` (C10) | `v1.2.0`<br><sub>~~`v0.1.0`~~</sub> | **Low** | Late Construction | 4 |
 
 #### 5.2.1 Detailed Physician Use Case Diagrams
 
@@ -342,14 +346,16 @@ The Admissions and Administrative subsystem orchestrates master patient demograp
   <p><em>Figure 5.3: Global UML Use Case Diagram for the Admissions Subsystem.</em></p>
 </div>
 
+> **[DEPRECATED] values (struck through in the Maven Module and Version columns):** module and version planned until 18/11/2026. *Reason:* on 18/11 the team approved ten domain modules (patients and schedules left `sescam-admissions`, ADR-014) and a new versioning rule (a domain module gets `v1.0.0` with its first use case, ADR-016). See [PLAN18-11.md](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/PLAN18-11.md) §5.
+
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) | Phase | Iteration |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- | :---: |
-| `UC-AAD-01` | [#84](https://github.com/paticama/ISO26-ISO2-A1.01/issues/84) | Manage Patient | `sescam-admissions` | `v0.1.0` | **High** | Elaboration | 1 |
-| `UC-AAD-02` | [#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85) | Manage Schedules | `sescam-admissions` | `v0.2.0` | **High** | Elaboration | 2 |
-| `UC-AAD-03` | [#86](https://github.com/paticama/ISO26-ISO2-A1.01/issues/86) | Manage Waitlist and Priority | `sescam-admissions` | `v0.5.0` | **Medium** | Construction | 3 |
-| `UC-AAD-04` | [#87](https://github.com/paticama/ISO26-ISO2-A1.01/issues/87) | Manage Daily Worklist | `sescam-admissions` | `v0.6.0` | **Medium** | Construction | 3 |
-| `UC-AAD-05` | [#88](https://github.com/paticama/ISO26-ISO2-A1.01/issues/88) | Book Requested Examination | `sescam-admissions` | `v0.3.0` | **High** | Elaboration | 2 |
-| `UC-AAD-06` | [#89](https://github.com/paticama/ISO26-ISO2-A1.01/issues/89) | Generate Operational Reports | `sescam-analytics` | `v0.2.0` | **Low** | Late Construction | 4 |
+| `UC-AAD-01` | [#84](https://github.com/paticama/ISO26-ISO2-A1.01/issues/84) | Manage Patient | `sescam-patients` (C6)<br><sub>~~`sescam-admissions`~~</sub> | `v1.0.0`<br><sub>~~`v0.1.0`~~</sub> | **High** | Elaboration | 1 |
+| `UC-AAD-02` | [#85](https://github.com/paticama/ISO26-ISO2-A1.01/issues/85) | Manage Schedules | `sescam-schedules` (C3)<br><sub>~~`sescam-admissions`~~</sub> | `v1.0.0`<br><sub>~~`v0.2.0`~~</sub> | **High** | Elaboration | 2 |
+| `UC-AAD-03` | [#86](https://github.com/paticama/ISO26-ISO2-A1.01/issues/86) | Manage Waitlist and Priority | `sescam-admissions` (C5) | `v1.2.0`<br><sub>~~`v0.5.0`~~</sub> | **Medium** | Construction | 3 |
+| `UC-AAD-04` | [#87](https://github.com/paticama/ISO26-ISO2-A1.01/issues/87) | Manage Daily Worklist | `sescam-admissions` (C5) | `v1.3.0`<br><sub>~~`v0.6.0`~~</sub> | **Medium** | Construction | 3 |
+| `UC-AAD-05` | [#88](https://github.com/paticama/ISO26-ISO2-A1.01/issues/88) | Book Requested Examination | `sescam-admissions` (C5) | `v1.0.0`<br><sub>~~`v0.3.0`~~</sub> | **High** | Elaboration | 2 |
+| `UC-AAD-06` | [#89](https://github.com/paticama/ISO26-ISO2-A1.01/issues/89) | Generate Operational Reports | `sescam-analytics` (C10) | `v1.0.0`<br><sub>~~`v0.2.0`~~</sub> | **Low** | Late Construction | 4 |
 
 #### 5.3.1 Detailed Admissions Use Case Diagrams
 
@@ -408,13 +414,15 @@ The System Administrator subsystem enforces enterprise security policies, catalo
   <p><em>Figure 5.4: Global UML Use Case Diagram for the System Administrator Subsystem.</em></p>
 </div>
 
+> **[DEPRECATED] values (struck through in the Maven Module and Version columns):** module and version planned until 18/11/2026. *Reason:* on 18/11 the team approved ten domain modules (patients and schedules left `sescam-admissions`, ADR-014) and a new versioning rule (a domain module gets `v1.0.0` with its first use case, ADR-016). See [PLAN18-11.md](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/PLAN18-11.md) §5.
+
 | UC Identifier | GitHub Issue | Title | Maven Module | Version | Priority (ISO 29148) | Phase | Iteration |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- | :---: |
-| `UC-ADM-01` | [#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44) | Manage System Configurations & Parameters | `sescam-catalogue` | `v0.1.0` | **High** | Elaboration | 1 |
-| `UC-ADM-02` | [#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50) | Manage User Roles & Access Control | `sescam-security` | `v0.1.0` | **High** | Elaboration | 1 |
-| `UC-ADM-03` | [#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54) | Audit & Compliance Management | `sescam-security` | `v0.2.0` | **High** | Elaboration | 1 |
-| `UC-ADM-04` | [#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59) | Manage External Integrations & Interoperability | `sescam-integration` | `v0.1.0` | **High** | Elaboration | 1 |
-| `UC-ADM-05` | [#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65) | Generate Statistics & Usage Analytics | `sescam-analytics` | `v0.3.0` | **Low** | Late Construction | 4 |
+| `UC-ADM-01` | [#44](https://github.com/paticama/ISO26-ISO2-A1.01/issues/44) | Manage System Configurations & Parameters | `sescam-catalogue` (C2) | `v1.0.0`<br><sub>~~`v0.1.0`~~</sub> | **High** | Elaboration | 1 |
+| `UC-ADM-02` | [#50](https://github.com/paticama/ISO26-ISO2-A1.01/issues/50) | Manage User Roles & Access Control | `sescam-security` (C1) | `v1.0.0`<br><sub>~~`v0.1.0`~~</sub> | **High** | Elaboration | 1 |
+| `UC-ADM-03` | [#54](https://github.com/paticama/ISO26-ISO2-A1.01/issues/54) | Audit & Compliance Management | `sescam-security` (C1) | `v1.1.0`<br><sub>~~`v0.2.0`~~</sub> | **High** | Elaboration | 1 |
+| `UC-ADM-04` | [#59](https://github.com/paticama/ISO26-ISO2-A1.01/issues/59) | Manage External Integrations & Interoperability | `sescam-integration` (C9) | `v1.0.0`<br><sub>~~`v0.1.0`~~</sub> | **High** | Elaboration | 1 |
+| `UC-ADM-05` | [#65](https://github.com/paticama/ISO26-ISO2-A1.01/issues/65) | Generate Statistics & Usage Analytics | `sescam-analytics` (C10) | `v1.1.0`<br><sub>~~`v0.3.0`~~</sub> | **Low** | Late Construction | 4 |
 
 #### 5.4.1 Detailed Administrator Use Case Diagrams
 

@@ -61,16 +61,30 @@ The system follows a layered, client-server architecture implemented as a multi-
 | Layer | Maven Module | Architectural Responsibility |
 | :--- | :--- | :--- |
 | **Contracts** | `sescam-common` | Shared interfaces, DTOs, domain exceptions, and constants used by both client and server. |
-| **Domain (server)** | `sescam-security` | User authentication, role definitions, access capability profiles, and immutable audit logging (`NFR-11`). |
-| **Domain (server)** | `sescam-catalogue` | Examination catalogue, room/modality schedules, clinical protocols, and scheduling policies. |
-| **Domain (server)** | `sescam-admissions` | Patient administrative master records, schedules, waitlist, slot booking, and daily worklists. |
-| **Domain (server)** | `sescam-orders` | Medical prescription workflows, periodic follow-up surveillance plans, and order lifecycle management. |
-| **Domain (server)** | `sescam-diagnostics` | Procedure execution recording, clinical incidents, DICOM image retrieval, and diagnostic reporting. |
-| **Domain (server)** | `sescam-communication` | Automated patient notifications, appointment reminders, incident reports, and satisfaction surveys. |
-| **Domain (server)** | `sescam-integration` | External hospital adapters: EHR (HL7 FHIR), RIS/PACS (DICOM C-FIND/WADO-RS), Patient Admission System, and SSO. |
-| **Domain (server)** | `sescam-analytics` | Read-only statistical reports, throughput calculation, and operational KPI dashboards. |
+| **Domain (server)** | `sescam-security` (C1) | User authentication, role definitions, access capability profiles, and immutable audit logging (`NFR-11`). |
+| **Domain (server)** | `sescam-catalogue` (C2) | Examination catalogue, clinical protocols, durations, scheduling policies, triage tiers, and parameters. |
+| **Domain (server)** | `sescam-schedules` (C3) | Room agendas and slots, technician shifts, equipment availability, and room/modality operating hours (to be confirmed). |
+| **Domain (server)** | `sescam-admissions` (C5) | Slot booking (patient appointments), waitlist, and daily worklists. |
+| **Domain (server)** | `sescam-patients` (C6) | Patient administrative master records: registration, demographic data, and clinical history records. |
+| **Domain (server)** | `sescam-orders` (C4) | Medical prescription workflows, periodic follow-up surveillance plans, and order lifecycle management. |
+| **Domain (server)** | `sescam-diagnostics` (C7) | Procedure execution recording, clinical incidents, DICOM image retrieval, and diagnostic reporting. |
+| **Domain (server)** | `sescam-communication` (C8) | Automated patient notifications, appointment reminders, incident reports, and satisfaction surveys. |
+| **Domain (server)** | `sescam-integration` (C9) | External hospital adapters: EHR (HL7 FHIR), RIS/PACS (DICOM C-FIND/WADO-RS), Patient Admission System, and SSO. |
+| **Domain (server)** | `sescam-analytics` (C10) | Read-only statistical reports, throughput calculation, and operational KPI dashboards. |
 | **Applications** | `sescam-server-app` | Server application bootstrap: REST API controllers, dependency injection, and database persistence. |
 | **Applications** | `sescam-client-app` | Single client desktop/web application providing unified, role-based views. |
+
+<details>
+<summary><b>[DEPRECATED] Module responsibilities until 18/11 (8 domain modules)</b></summary>
+
+*Reason:* patient records and schedules lived inside `sescam-admissions` (about a third of all hours, and a dependency cycle between orders and admissions). On 18/11 they moved to `sescam-patients` (C6) and `sescam-schedules` (C3), and room/modality schedules left catalogue. See ADR-014 in [DECISIONS18-11.md](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/DECISIONS18-11.md).
+
+| Layer | Maven Module | Architectural Responsibility |
+| :--- | :--- | :--- |
+| **Domain (server)** | `sescam-catalogue` | Examination catalogue, room/modality schedules, clinical protocols, and scheduling policies. |
+| **Domain (server)** | `sescam-admissions` | Patient administrative master records, schedules, waitlist, slot booking, and daily worklists. |
+
+</details>
 
 ### Component Dependency Architecture
 
@@ -88,6 +102,8 @@ flowchart TB
     subgraph Domain ["Domain Layer (Server Modules)"]
         SEC["sescam-security"]
         CAT["sescam-catalogue"]
+        SCH["sescam-schedules"]
+        PATS["sescam-patients"]
         ADM["sescam-admissions"]
         ORD["sescam-orders"]
         DIAG["sescam-diagnostics"]
@@ -108,6 +124,8 @@ flowchart TB
     SERVER --> CAT
     SERVER --> INT
     SERVER --> ANA
+    SERVER --> SCH
+    SERVER --> PATS
 
     ORD -->|Orders to book| ADM
     ADM -->|Booked slots| DIAG
@@ -116,6 +134,9 @@ flowchart TB
     COMM -->|Report availability| DIAG
     ORD -->|Protocols & policies| CAT
     ADM -->|Examination types| CAT
+    ADM -->|Free slots| SCH
+    ORD -->|Patient data| PATS
+    ADM -->|Patient data| PATS
 
     ORD -->|Audit events| SEC
     DIAG -->|Audit events| SEC
@@ -190,6 +211,26 @@ Effort is estimated per use case across all disciplines of the **RADIT** lifecyc
 
 ## 5. Release Calendar (Semantic Versioning 2.0.0)
 
+All modules adhere to **Semantic Versioning (SemVer 2.0.0)**. Since 18/11 (`PLAN18-11.md` §5), every use case raises the version of one domain module: `v1.0.0` with its first use case, then one minor version per use case. `sescam-parent`, `sescam-common`, `sescam-server-app` and `sescam-client-app` go up once per iteration (`v0.1.0` … `v0.4.0`) and reach `v1.0.0` at the final release:
+
+| Domain Module | Iteration 1 (20/11) | Iteration 2 (27/11) | Iteration 3 (04/12) | Iteration 4 (11/12) |
+| :--- | :---: | :---: | :---: | :---: |
+| `sescam-security` (C1) | `v1.1.0` (`ADM-02`, `ADM-03`) | — | — | — |
+| `sescam-catalogue` (C2) | `v1.0.0` (`ADM-01`) | — | — | — |
+| `sescam-schedules` (C3) | — | `v1.0.0` (`AAD-02`) | — | — |
+| `sescam-orders` (C4) | — | `v1.0.0` (`PHY-01`) | `v1.2.0` (`PHY-02`, `PHY-03`) | `v1.3.0` (`PAT-04`) |
+| `sescam-admissions` (C5) | — | `v1.1.0` (`AAD-05`, `PAT-01`) | `v1.3.0` (`AAD-03`, `AAD-04`) | — |
+| `sescam-patients` (C6) | `v1.0.0` (`AAD-01`) | — | — | — |
+| `sescam-diagnostics` (C7) | — | `v1.1.0` (`PHY-05`, `PHY-04`) | `v1.2.0` (`PAT-02`) | — |
+| `sescam-communication` (C8) | — | — | `v1.1.0` (`PAT-03`, `PAT-05`) | `v1.2.0` (`PAT-06`) |
+| `sescam-integration` (C9) | `v1.0.0` (`ADM-04`) | — | — | — |
+| `sescam-analytics` (C10) | — | — | — | `v1.2.0` (`AAD-06`, `ADM-05`, `PHY-06`) |
+
+<details>
+<summary><b>[DEPRECATED] Release calendar until 18/11 (0.x versions)</b></summary>
+
+*Reason:* since 18/11 a domain module gets `v1.0.0` with its first use case and one minor version per later use case; patients and schedules are new modules; `sescam-common` goes up once per iteration. The old table also put every domain module at `v1.0.0` at the final release, which did not match `PLAN.md`. See ADR-016.
+
 All modules adhere to **Semantic Versioning (SemVer 2.0.0)**. During initial development (`0.y.z`), the minor version increments once for each delivered use case, culminating in `v1.0.0` at final release:
 
 | Domain Module | Iteration 1 (20/11) | Iteration 2 (27/11) | Iteration 3 (04/12) | Iteration 4 (11/12) | Final Release (14/12) |
@@ -202,6 +243,8 @@ All modules adhere to **Semantic Versioning (SemVer 2.0.0)**. During initial dev
 | `sescam-diagnostics` | — | `v0.2.0` (`PHY-05`, `PHY-04`) | `v0.3.0` (`PAT-02`) | — | `v1.0.0` |
 | `sescam-communication` | — | — | `v0.2.0` (`PAT-03`, `PAT-05`) | `v0.3.0` (`PAT-06`) | `v1.0.0` |
 | `sescam-analytics` | — | — | — | `v0.3.0` (`PHY-06`, `AAD-06`, `ADM-05`) | `v1.0.0` |
+
+</details>
 
 ---
 
@@ -218,15 +261,29 @@ The SCM Plan defines how team ISO26-ISO2-A1.01 controls, baselines, and traces a
 ### 6.3 Governance Roles & Responsibilities
 | Role | Assigned Member | Responsibilities |
 | :--- | :--- | :--- |
-| **Project Coordinator** | **Patricia Camacho Rivallo** | Planning maintenance, repository administration, milestone reviews, SCM & SQA oversight. |
-| **Secretary** | **Åsta Emilie Bergum** | Meeting minutes documentation, official decision logging, Maven architecture documentation. |
+| **Project Coordinator · Module Owner (common, apps)** | **Patricia Camacho Rivallo** | Planning maintenance, repository administration, milestone reviews, SCM & SQA oversight; owner of `sescam-common`, `sescam-server-app`, `sescam-client-app`. |
+| **Secretary · Module Owner (C3, C6)** | **Åsta Emilie Bergum** | Meeting minutes, official decision logging, Maven skeleton; reviews PRs and tags releases of schedules and patients. |
+| **Module Owner (C1, C2, C9)** | **Antonio Natán Fechete Carpea** | Reviews PRs and tags releases of security, catalogue, and integration. |
+| **Module Owner (C8, C10)** | **Alba De La Mata Domínguez** | Reviews PRs and tags releases of communication and analytics. |
+| **Wiki Lead · Module Owner (C4, C7)** | **Victoria Rodríguez Álamo** | Reviews PRs and tags releases of orders and diagnostics; GitHub Wiki governance. |
+| **Module Owner (C5)** | **Rafael Camilo Rubio Quintero** | Reviews PRs and tags releases of admissions. |
+
+<details>
+<summary><b>[DEPRECATED] Subsystem Lead roles until 18/11</b></summary>
+
+*Reason:* at the 18/11/2026 review the professor rejected organising the work by actor: one business entity is used by several actors, so per-actor ownership scatters it across people and modules. Work is now assigned by use case (full RADIT ownership) and each module has a module owner. See ADR-013.
+
+| Role | Assigned Member | Responsibilities |
+| :--- | :--- | :--- |
 | **System Admin Lead** | **Antonio Natán Fechete Carpea** | Security, catalogue, integration modules, and mobile subsystem lead. |
 | **Patient Subsystem Lead** | **Alba De La Mata Domínguez** | Patient portal workflows, communication module, and satisfaction surveys. |
 | **Physician & Wiki Lead** | **Victoria Rodríguez Álamo** | Diagnostic prescription, execution, DICOM reporting, and GitHub Wiki governance. |
 | **Administrative Subsystem Lead** | **Rafael Camilo Rubio Quintero** | Patient admission, scheduling calendars, waitlists, and daily clinical worklists. |
 
+</details>
+
 ### 6.4 Git Flow Policies & SCM Procedures
-- **Branching Model:** Strict Git Flow (`main`, `develop`, `feature/*`, `hotfix/*`). Direct commits to `main` and `develop` are prohibited.
+- **Branching Model:** Strict Git Flow (`main`, `develop`, `feature/*`, `release/itN`, `hotfix/*`). One feature branch per use-case slice: `feature/<module>-<version>-<UC>-server|client`. Work is assigned by use case, not by actor; each member owns the full RADIT cycle of their use cases (see `PLAN18-11.md`). Direct commits to `main` and `develop` are prohibited.
 - **Peer Review:** Every Pull Request requires at least one human review and approval from a non-authoring team member before merging into `develop`. AI agents are prohibited from approving PRs.
 - **Traceability:** Every code commit and Pull Request must link explicitly to its parent GitHub Issue (`#19` to `#89`).
 
@@ -271,7 +328,7 @@ Quality is engineered from the outset through non-functional requirement specifi
 
 ### 7.4 Quality Procedures (PDCA Cycle)
 - **Inspect:** Peer-review of every Pull Request by a human teammate; team review of all use cases prior to release.
-- **Control:** Module leads verify that all acceptance criteria and automated tests pass before tagging releases.
+- **Control:** Module owners verify that all acceptance criteria and automated tests pass before tagging releases. *[DEPRECATED: ~~module leads~~ — the per-actor lead role was replaced by module owners on 18/11, ADR-013.]*
 - **Improve:** Apply the **PDCA cycle** (*Plan, Do, Check, Act*) supported by GitHub Copilot refactoring to eliminate technical debt.
 - **Evaluation:** Formal quality evaluation according to **ISO/IEC 25040** executed at the conclusion of each Unified Process phase.
 
