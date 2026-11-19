@@ -411,7 +411,7 @@ This section contains the formal minutes for all collaborative sessions conducte
 4. Review of updated `Plan.md` and `Decisions.md`.
 5. Review and verification of subsystem Use Case diagrams.
 6. Q&A and team reflection.
-7. Emotional report using the Geneva Emotions Wheel.
+7. Emotional report using the Emotions Wheel.
 
 ---
 
@@ -452,7 +452,7 @@ This section contains the formal minutes for all collaborative sessions conducte
 8. Diagrams for use cases.
 9. Planning and discussion of Block 2 task.
 10. Q&A and team reflection.
-11. Emotional report using the Geneva Emotions Wheel.
+11. Emotional report using the Emotions Wheel.
 
 ---
 
@@ -526,7 +526,7 @@ This section contains the formal minutes for all collaborative sessions conducte
 2. Current state of the project and progress so far.
 3. Feedback on the tasks and work done so far.
 4. Q&A and team reflection.
-5. Emotional report using the Geneva Emotions Wheel.
+5. Emotional report using the Emotions Wheel.
 
 <div align="center">
   <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
