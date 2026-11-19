@@ -422,7 +422,7 @@ This section contains the formal minutes for all collaborative sessions conducte
 ### Overview
 - **Date:** November 18, 2026
 - **Time:** 08:50 – 09:45 (Duration: 55m)
-- **Location:** DAI Meeting Room
+- **Location:** University (ESI)
 - **Objective:** Review the professor's feedback from class, address the team's emotional well-being, restructure the project into 13 domain-driven Maven modules under full RADIT ownership, and establish the updated plan (`PLAN18-11.md`) and decisions (`DECISIONS18-11.md`).
 
 ---
