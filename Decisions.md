@@ -12,6 +12,15 @@ The official log of Architectural Decision Records is available in the root file
 
 👉 **[DECISIONS18-11.md – update approved on 18/11/2026 (ADR-013 to ADR-018)](https://github.com/paticama/ISO26-ISO2-A1.01/blob/develop/DECISIONS18-11.md)**: work assigned by use case instead of by actor, module owners, ten domain modules, new versions and branches. It prevails over DECISIONS.md where the two disagree.
 
+> [!IMPORTANT]
+> **Ratification Notice (Meeting #6 — 18/11/2026):** `DECISIONS.md` (`DECISIONS18-11.md`) has been updated in accordance with the decisions made and discussed during the project restructuring meeting, and **ADR-013 through ADR-018 have been formally approved by the group**:
+> - **ADR-013:** Work is assigned by use case, not by actor (Full RADIT ownership; module owner support role).
+> - **ADR-014:** Ten domain modules (`C1`–`C10`), separating `sescam-patients` and `sescam-schedules` from `sescam-admissions`.
+> - **ADR-015:** Full RADIT ownership, server/client slices, mandatory peer review, and formal Definition of Done.
+> - **ADR-016:** Module versioning (`1.0.0` with first use case; shared modules increment once per iteration).
+> - **ADR-017:** Parent issue + server/client sub-issues, and slice-based branches (`feature/<module>-<version>-<UC>-server|client`).
+> - **ADR-018:** Delivery schedule, weekly cadence, fixed time-box, and feature freeze (`11/12/2026`).
+
 ---
 
 ## Key Governed Domains
