@@ -13,7 +13,8 @@ This section contains the formal minutes for all collaborative sessions conducte
 | [**3**](#meeting-3-planning-of-use-cases-and-experimental-planning) | **Planning of Use Cases and Experimental Planning** | 28/10/2026 | 13:20 – 14:50 | DAI Meeting Room | Closed |
 | [**4**](#meeting-4-extraordinary-meeting--requisites-and-use-cases-restructuring) | **Extraordinary Meeting: Requisites and Use Cases Restructuring** | 09/11/2026 | 09:06 – 09:50 | DAI Meeting Room | Closed |
 | [**5**](#meeting-5-diagrams-and-planning) | **Diagrams and Planning** | 11/11/2026 | 10:12 – 11:00 | University (ESI) | Closed |
-| **6** | *Feedback Review & Diagram Consolidation* | 18/11/2026 | 10:00 – 11:30 | DAI Meeting Room | Scheduled |
+| [**6**](#meeting-6-restructuring-of-the-project) | **Restructuring of the Project** | 18/11/2026 | 08:50 – 09:45 | University (ESI) | Closed |
+| **7** | *Feedback Review, Progress & RADIT Alignment* | TBD | TBD | University (ESI) | Scheduled |
 
 ---
 
@@ -413,6 +414,119 @@ This section contains the formal minutes for all collaborative sessions conducte
 7. Emotional report using the Geneva Emotions Wheel.
 
 ---
+
+---
+
+# Meeting #6: Restructuring of the Project
+
+### Overview
+- **Date:** November 18, 2026
+- **Time:** 08:50 – 09:45 (Duration: 55m)
+- **Location:** DAI Meeting Room
+- **Objective:** Review the professor's feedback from class, address the team's emotional well-being, restructure the project into 13 domain-driven Maven modules under full RADIT ownership, and establish the updated plan (`PLAN18-11.md`) and decisions (`DECISIONS18-11.md`).
+
+---
+
+### Attendance
+| Member | Status | Assigned Focus / Module Ownership |
+| :--- | :---: | :--- |
+| **Patricia Camacho Rivallo** | Present | `sescam-common`, `sescam-server-app`, `sescam-client-app`, branch rework & naming conventions |
+| **Åsta Emilie Bergum** | Present | Meeting notes, `sescam-schedules` (C3) & `sescam-patients` (C6) |
+| **Antonio Natán Fechete Carpea** | Present | `sescam-security` (C1), `sescam-catalogue` (C2) & `sescam-integration` (C9) |
+| **Alba De La Mata Domínguez** | Present | `sescam-communication` (C8) & `sescam-analytics` (C10) |
+| **Victoria Rodríguez Álamo** | Present | Updating the Wiki, `sescam-orders` (C4) & `sescam-diagnostics` (C7) |
+| **Rafael Camilo Rubio Quintero** | Present | `sescam-admissions` (C5) |
+
+- **Absences:** None.
+
+---
+
+### Agenda
+1. Clear explanation of feedback from teacher that was made in Spanish.
+2. Emotional check-in.
+3. Review of feedback from class.
+4. Restructuring of the project.
+5. Review of decisions and action items from prior meeting.
+6. Review and feedback of completed tasks.
+7. `PLAN.md` and `DECISIONS.md` updates.
+8. Diagrams for use cases.
+9. Planning and discussion of Block 2 task.
+10. Q&A and team reflection.
+11. Emotional report using the Geneva Emotions Wheel.
+
+---
+
+### Topics Discussed
+1. **Clear Explanation of Teacher Feedback (Given in Spanish):**
+   - The feedback received from the professor the previous day (17/11) highlighted a grave structural error in how the project was organized (structuring components by actors rather than domain modules), rendering much of the actor-based structuring ineffective or in need of major rework.
+2. **Emotional Check-in & Team Health:**
+   - All team members reported feeling very dysregulated and still recovering from the shock of the previous day's feedback.
+   - The current emotional health of the group is at an all-time low; several members are dealing with lack of sleep, high stress, and intense self-imposed pressure to achieve.
+3. **Review of Feedback from Class:**
+   - Evaluated which parts of the existing structure and work can be retained (77 FRs, 23 use case specifications, priorities, and estimations) and what must be restructured.
+4. **Restructuring of the Project (13 Maven Modules & Iteration 1):**
+   - The project has been restructured into **13 Maven modules**: `sescam-parent`, `sescam-common`, 10 domain modules (`C1`–`C10`), `sescam-server-app`, and `sescam-client-app`.
+   - The team is currently in **Iteration 1**.
+   - **Expanded Developer Roles:** Both the Coordinator (Patricia) and Secretary (Åsta) will also act as active developers due to the need for additional engineering capacity.
+   - **Weekly Workload & Diagrams:** Reviewed the expected weekly workload per member. Existing use case diagrams will double or triple in number due to sub-use cases, analysis/design class diagrams, and client-server interaction diagrams.
+   - **API & Definition of Done:** Agreed on the necessity of a clean REST API to maintain client-server connectivity and simplify the overall structure, alongside a formal **Definition of Done** copied into every issue.
+   - **Issue & Branch Governance:**
+     - Each use case is tracked as **1 parent issue with 2 sub-issues** (`client` and `server`).
+     - Revised branch naming conventions (`feature/<module>-<version>-<UC>-server|client`) and creation of branches for Patricia and Åsta.
+     - Protected `develop` branch: no direct commits to `develop`; all integrations must go through peer-reviewed Pull Requests. Patricia was unanimously approved by the team to rework the branches and naming conventions.
+   - **Module Ownership Delegation:**
+     - **Antonio:** `sescam-security` (C1), `sescam-catalogue` (C2), and `sescam-integration` (C9).
+     - **Åsta:** `sescam-schedules` (C3) and `sescam-patients` (C6).
+     - **Victoria:** `sescam-orders` (C4) and `sescam-diagnostics` (C7).
+     - **Rafa:** `sescam-admissions` (C5).
+     - **Alba:** `sescam-communication` (C8) and `sescam-analytics` (C10).
+     - **Patricia:** `sescam-common`, `sescam-server-app`, and `sescam-client-app`.
+   - **Wiki, Plan & Documentation:**
+     - Restructure the Wiki and re-map use cases according to the new Maven domain modules.
+     - A provisional plan (`PLAN18-11.md`) was drafted by Patricia; every member must complete their assigned weekly tasks by Sunday (**22.11.2026**).
+     - `DECISIONS.md` (`DECISIONS18-11.md`) has been updated in accordance with the decisions made and discussed in this meeting.
+     - Emphasized the importance of every member reading through task specifications thoroughly rather than skimming documents.
+5. **Planning and Discussion of Block 2 Task:**
+   - Discussed the Block 2 deliverables and timeline (target submission deadline: **15.12.2026**; noted as 15.11.2026 in raw meeting notes, corresponding to the 15.12.2026 final course deadline).
+
+---
+
+### Ratified Decisions
+* **Module Ownership & Weekend Target:** Every member now has formal responsibilities aligned with the SESCAM Maven modules; this week's required work must be finished by the end of the weekend (**22.11.2026**).
+* **Updated Project Plan (`PLAN18-11.md`):** A new and updated plan has been established and must be followed accordingly by all members.
+* **Updated Decisions (`DECISIONS18-11.md`):** `DECISIONS.md` has been updated via `DECISIONS18-11.md`, and **ADR-013 through ADR-018** have been formally approved by the group.
+* **Emergency Weekend Meeting:** An emergency meeting will be held if needed during the weekend (**20.11.2026 – 22.11.2026**).
+
+---
+
+### Action Items & Task Delegation
+| # | Task / Deliverable | Assignee(s) | Deadline |
+| :-: | :--- | :--- | :---: |
+| 1 | `sescam-common` & app modules (`server-app`, `client-app`); rework branch naming & conventions | Patricia Camacho Rivallo | 22.11.2026 |
+| 2 | Meeting notes; `sescam-schedules` & `sescam-patients` modules | Åsta Emilie Bergum | 22.11.2026 |
+| 3 | `sescam-security`, `sescam-catalogue` & `sescam-integration` modules | Antonio Natán Fechete Carpea | 22.11.2026 |
+| 4 | `sescam-communication` & `sescam-analytics` modules | Alba De La Mata Domínguez | 22.11.2026 |
+| 5 | Updating the Wiki; `sescam-orders` & `sescam-diagnostics` modules | Victoria Rodríguez Álamo | 22.11.2026 |
+| 6 | `sescam-admissions` module | Rafael Camilo Rubio Quintero | 22.11.2026 |
+
+---
+
+### Errors / Problems Discussed & Fixed
+- **Branch Naming Convention:**
+  - *Problem:* Earlier actor-based branch names (`feature/UC-<ACTOR>-<NN>`) did not reflect domain modules, SemVer versions, or client/server slices.
+  - *Fix:* Standardized slice-based branch naming (`feature/<module>-<version>-<UC>-server|client`) and `release/itN` branches, with Patricia unanimously authorized to rework existing branches.
+- **Work Structure Violating RADIT and Unified Process (UP):**
+  - *Problem:* Splitting components by actors and separating disciplines across different people violated the iterative, use-case-driven principles of RADIT and UP.
+  - *Fix:* Adopted 10 domain-driven Maven modules (`C1`–`C10`) and **Full RADIT Ownership** per use case (every member executes R, A, D, I, and T across server and client slices for their assigned use cases).
+
+---
+
+### Agenda for Next Meeting
+1. Reflection and discussion of feedback from class.
+2. Current state of the project and progress so far.
+3. Feedback on the tasks and work done so far.
+4. Q&A and team reflection.
+5. Emotional report using the Geneva Emotions Wheel.
 
 <div align="center">
   <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
