@@ -73,6 +73,7 @@ assignments and warnings that we're low on time and too slow, and I cannot find 
 message to write in this report. I am physicallly and mentally drained, all I feel is that there is no time to do anything but I
 neither can come up with the mental strenght to consistently choose what to do, and I end up so tired and stressed that one night I could not even get to sleep until 4 AM.
 I want this week to be over."*
+
 ---
 
 #### Åsta Emilie Bergum
@@ -82,6 +83,38 @@ I want this week to be over."*
 
 #### Alba de la Mata Domínguez
 > *"I feel like I’m not up to the task for this project, and I’m really afraid of holding my teammates back. Everything feels like an uphill battle, though I try to get things done as soon as I can. I’d be lying if I said I didn’t feel like crying when I think about the amount of work I have right now. I have absolutely no confidence in myself, and I don’t know if I’m actually any good at my job—even when I’m giving it my absolute best."*
+
+---
+
+### Week 16/11/2026 – 22/11/2026
+
+#### Patricia Camacho Rivallo
+> *" "*
+
+---
+
+#### Rafael Camilo Rubio Quintero
+> *" "*
+
+---
+
+#### Victoria Rodríguez Álamo
+> *"This week could be resumed in an emotion as insecure. I experienced a reality check after the feedback of the teacher, I thought we were on the right track, but that turned out not to be the case. I know that this is the way of learning, and I really feel like I'm learning a lot of things, but it also stresses me as I feel like we have a short time for doing a lot of things. However, sometimes you just have to trust the proccess and give your best to achieve the best possible result with the tools that you have."*
+
+---
+
+#### Antonio Natán Fechete Carpea
+> *" "*
+
+---
+
+#### Åsta Emilie Bergum
+> *"Fearful - Scared - Helpless. This last week has been quite the rollercoaster and i really dont know where to start on what i feel emotionally. I am not overly shocked by the feedback from the teacher though i am scared if we will ever be able to correct everything in time. I also still do feel a bit overwhelmed, but also not any more than the past couple of weeks. I am scared if i will be able to finish and do the tasks well enough when i also have to balance my time with the other group projects and tasks for other classes. But i also choose to trust the process and know from experience that i will get the things done. Still, that does not mean i do not think about everything with the structure and tasks and all i know i need to do and to try to delegate my time as effectively as i can."*
+
+---
+
+#### Alba de la Mata Domínguez
+> *" "*
 
 <div align="center">
   <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
