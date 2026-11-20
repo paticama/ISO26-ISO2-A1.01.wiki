@@ -169,10 +169,10 @@ Effort is estimated per use case across all disciplines of the **RADIT** lifecyc
 | **1** | `UC-ADM-02` | `sescam-security` | 10.00 | 5.00 | 6.25 |
 | **1** | `UC-ADM-03` | `sescam-security` | 10.00 | 5.00 | 6.25 |
 | **1** | `UC-ADM-04` | `sescam-integration` | 12.00 | 6.00 | 7.50 |
-| **1** | `UC-AAD-01` | `sescam-admissions` | 8.00 | 4.00 | 5.00 |
+| **1** | `UC-AAD-01` | `sescam-patients` | 8.00 | 4.00 | 5.00 |
 | **1** | **Iteration 1 Subtotal** | — | **48.00** | **24.00** | **30.00** |
 | **2** | `UC-PHY-01` | `sescam-orders` | 8.00 | 3.00 | 3.75 |
-| **2** | `UC-AAD-02` | `sescam-admissions` | 12.00 | 6.00 | 7.50 |
+| **2** | `UC-AAD-02` | `sescam-schedules` | 12.00 | 6.00 | 7.50 |
 | **2** | `UC-AAD-05` | `sescam-admissions` | 12.00 | 6.00 | 7.50 |
 | **2** | `UC-PHY-05` | `sescam-diagnostics` | 5.00 | 2.00 | 2.50 |
 | **2** | `UC-PHY-04` | `sescam-diagnostics` | 10.00 | 4.00 | 5.00 |
