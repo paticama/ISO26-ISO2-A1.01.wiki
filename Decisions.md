@@ -57,6 +57,23 @@ The approved structure is a root multi-module Maven project:
 
 `sescam-common`, `sescam-server-app` and `sescam-client-app`: Patricia.
 
+### Entities & Interfaces per Domain Module (Analysis Workshop)
+
+In accordance with **ADR-014**, every domain entity belongs exclusively to one module. Cross-module collaboration occurs strictly through the public interfaces and DTOs exposed in `sescam-common`.
+
+| Id | Module | Entities Owned | Interfaces Offered (in `sescam-common`) | Module Owner |
+| :---: | :--- | :--- | :--- | :--- |
+| **C1** | `sescam-security` | `User`, `Role`, `Permission`, `AuditEvent` | `AuthService`, `AccessControlService`, `AuditService` | Antonio |
+| **C2** | `sescam-catalogue` | `ExamType`, `Protocol`, `Guideline`, `BookingPolicy`, `TriageTier`, `Parameter` | `CatalogueService`, `PolicyService` | Antonio |
+| **C3** | `sescam-schedules` | `TimeSlot`, `Schedule`, `Room`, `Equipment`, `EquipmentAvailability`, `OperatingHours`, `Modality`, `TechnicianShift` | `ScheduleService`, `RoomService`, `EquipmentService`, `TechnicianShiftService` | Åsta |
+| **C4** | `sescam-orders` | `DiagnosticOrder`, `SurveillancePlan`, `OrderStatus`, `PriorityLevel`, `SafetyCheckResult`, `SafetyOverride` | `OrderService`, `SurveillanceService` | Victoria |
+| **C5** | `sescam-admissions` | `Booking`, `WaitlistEntry`, `Worklist` | `BookingService`, `WaitlistService`, `WorklistService` | Rafa |
+| **C6** | `sescam-patients` | `Patient`, `PatientDemographic`, `ClinicalHistoryRecord`, `HistoryRecord`, `ContactInfo`, `Address`, `EmergencyContact` | `PatientService`, `ClinicalHistoryService`, `ContactService` | Åsta |
+| **C7** | `sescam-diagnostics` | `ProcedureExecution`, `DiagnosticReport`, `ReportAddendum`, `DicomStudyRef`, `ClinicalIncident`, `RadiationDoseLog`, `ContrastAdministration` | `ExecutionService`, `ReportService` | Victoria |
+| **C8** | `sescam-communication` | `Notification`, `PatientIncident`, `Survey` | `NotificationService`, `IncidentService`, `SurveyService` | Alba |
+| **C9** | `sescam-integration` | `IntegrationEndpoint` | `SsoGateway`, `EhrGateway`, `PacsGateway`, `MessagingGateway` | Antonio |
+| **C10** | `sescam-analytics` | *None (read-only aggregations)* | `AnalyticsService` | Alba |
+
 ### Applications
 
 - **`sescam-server-app`:** Server assembly: API, configuration, and database.
