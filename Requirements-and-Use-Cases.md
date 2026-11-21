@@ -461,6 +461,9 @@ The System Administrator subsystem enforces enterprise security policies, catalo
     <img width="600" alt="uc-adm-05" src="https://github.com/user-attachments/assets/b40c32f4-306d-4286-95c4-57ac854f742a" />
   </div>
 
+
+* **[UML Diagrams (Repository)](https://github.com/paticama/ISO26-ISO2-A1.01/tree/develop/docs/diagrams):** Version-controlled catalog of PlantUML sources (`.puml`) and rendered PNG images for Use Cases, Domain Classes, and Communication Diagrams.
+
 ---
 
 ## 6. Cross-Subsystem Dependency Graph & Precedence Hierarchy
