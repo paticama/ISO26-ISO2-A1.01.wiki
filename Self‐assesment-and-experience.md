@@ -49,16 +49,16 @@ In accordance with course guidelines, this section documents the individualized 
 #### Patricia Camacho Rivallo
 > *"This week has been rough. Trying to juggle all third grade subjects at the same time is being difficult. I've had the 13th of November marked in red on the calendar: The Distributed Systems test, Intelligent Systems and Software Engineering II task hand-in have been stealing hours of sleep from me.
 
-I'm really happy about how the Iteration 0 document turned out, but I'm bitter about having spent so much time on it, as I was not as prepared as I wanted for the Distributed Systems test. Spending so much time on it was inevitable, though, as we were falling very far behind, I had to grin and bear with it. 
+> I'm really happy about how the Iteration 0 document turned out, but I'm bitter about having spent so much time on it, as I was not as prepared as I wanted for the Distributed Systems test. Spending so much time on it was inevitable, though, as we were falling very far behind, I had to grin and bear with it. 
 
-As the project coordinator, I feel pressured (although I know that most pressure comes from within), as I feel as my team mates grades depend on me."*
+> As the project coordinator, I feel pressured (although I know that most pressure comes from within), as I feel as my team mates grades depend on me."*
 
 ---
 
 #### Rafael Camilo Rubio Quintero
 > *"I have seen better weeks, this one was the most stressful in a while and no wonder, with an exam that did not go as planned and Intelligent Systems tailgating me I felt like i was going to crash out in any moment. However next weeks seem like a relief (a needed one), I expect to keep myself together until exams and try my best in the different works and labs. 
 
-For the work...It did go as planned and I think we are doing okay for now, I feel we will have to go a little faster but i does not bother me much, I believe in the team as they work incredibly good and they motivate me with it."*
+> For the work...It did go as planned and I think we are doing okay for now, I feel we will have to go a little faster but i does not bother me much, I believe in the team as they work incredibly good and they motivate me with it."*
 
 ---
 
