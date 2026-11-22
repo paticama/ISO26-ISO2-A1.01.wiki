@@ -89,12 +89,12 @@ I want this week to be over."*
 ### Week 16/11/2026 – 22/11/2026
 
 #### Patricia Camacho Rivallo
-> *" "*
+> *"This has been a pretty long week. It honestly feels very frustrating to know that lots of our past work is wrong and that we now have to spend time fixing stuff that should have been done correctly from start if we had understood everything properly at first. However, I'm still very hopeful for the project, as I believe that we will be able to fix it. Ismael review last Tuesday was pretty brutal and that the whole team morale took a pretty nice blow from it, but sometimes in life we have to deal with criticisim, as rough as it may sound."*
 
 ---
 
 #### Rafael Camilo Rubio Quintero
-> *" "*
+> *"This week has been something, I don't know where to start so I think its better to start by Monday. 55 minutes, in 55 minutes all the work that we have done seemed like we did nothing, it was the most frustrating experience I ever had until now. After that I felt lost, devastated and obviously stressed, the rest of the week was normal, nothing else to remark. I hope that we can recover and finish correctly this work."*
 
 ---
 
