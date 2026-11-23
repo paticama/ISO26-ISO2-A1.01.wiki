@@ -104,7 +104,10 @@ I want this week to be over."*
 ---
 
 #### Antonio Natán Fechete Carpea
-> *" "*
+> *"As of the time I am writing this report, I couldn't say that I am feeling very well. It's not that it was a bad week, but neither I could say I did great.
+Firstly, I slacked on my tasks for this project, and I have delivered some of my tasks later than I expected. I feel kind of bad
+because such issues will only slow down my teams performance, but I had recent events that stalled down my productive time, and in addition, some personal issues that made me anxious enough to not get to focus on he project.
+Now, I feel a bit better, and this project will go on"*
 
 ---
 
