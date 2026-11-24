@@ -9,8 +9,8 @@
   <p align="center">
     <a href="#wiki-navigation"><img src="https://img.shields.io/badge/Wiki-Navigation-24292e?style=flat-square" /></a>
     <a href="#meet-the-team"><img src="https://img.shields.io/badge/Team-Members-24292e?style=flat-square" /></a>
-    <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech-Stack-24292e?style=flat-square" /></a>
     <a href="#testing-part"><img src="https://img.shields.io/badge/Testing-Part-24292e?style=flat-square" /></a>
+    <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech-Stack-24292e?style=flat-square" /></a>
     <a href="https://github.com/paticama/ISO26-ISO2-A1.01"><img src="https://img.shields.io/badge/Code-Repository-0366d6?style=flat-square&logo=github" /></a>
   </p>
 </div>
