@@ -66,6 +66,7 @@ Navigate through the official pages of our project:
 * **[Requirements-and-Use-Cases](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Requirements-and-Use-Cases):** Functional requirements inventory, prioritization criteria, and formal use case specifications.
 * **[Planification](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Planification):** RADIT effort estimation, project schedule, and milestone delivery calendar.
 * **[Decisions](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Decisions):** Architectural decision records (ADRs) governing the client-server multi-module architecture.
+* **[Configuration-Audits](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Configuration-Audits):** Configuration audit of each iteration release: versions, tags, build, findings and actions.
 * **[Self-assesment-and-experience](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Self-assesment-and-experience):** Individual self-appraisals and critical reflections on engineering performance.
 
 ---
