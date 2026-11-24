@@ -69,6 +69,21 @@ Navigate through the official pages of our project:
 
 ---
 
+---
+
+<a id="testing-part"></a>
+## Testing Part
+
+In accordance with the **2nd Theoretical & Laboratory Exercise (`ET.02.00`)**, the team is developing three collaborative testing exercises in separate Maven repositories following a three-pair rotation workflow (**Step 1:** SOLID Maven implementation · **Step 2:** Test case design using Equivalence Classes, Boundary Value Analysis, Error Guessing, Pairwise/PICT, Decision & MC/DC coverage · **Step 3:** JUnit test implementation with Surefire and JaCoCo ≥ 80% coverage):
+
+| Problem | Repository | Problem Description |
+| :--- | :--- | :--- |
+| **Problem 1 (`ET.02.02`)** | [**ISO2-2026-GrupoA.01-Testing-1**](https://github.com/paticama/ISO2-2026-GrupoA.01-Testing-1) | **Parking Stay Cost Calculator:** Calculates parking stay cost from entry/exit timestamps (first 30 min free, €0.05/min thereafter, €20 daily cap) with constructor validations and decoupled CLI UI. |
+| **Problem 2 (`ET.02.03`)** | [**ISO2-2026-GrupoA.01-Testing-2**](https://github.com/paticama/ISO2-2026-GrupoA.01-Testing-2) | **University Scholarship Classifier:** Determines student scholarship category (*Excellence, Residence, Large Family, Inclusion*) based on GPA, family income, distance, disability degree, and siblings. |
+| **Problem 3 (`ET.02.04`)** | [**ISO2-2026-GrupoA.01-Testing-3**](https://github.com/paticama/ISO2-2026-GrupoA.01-Testing-3) | **Smart Greenhouse Irrigation System:** Determines irrigation actions (*Heavy/Light/Critical Watering, Do Not Water, Emergency Drainage, Postponed*) from soil moisture, temperature, rain forecast, and time of day. |
+
+---
+
 <a id="tech-stack"></a>
 ## Technologies and Toolchain
 
