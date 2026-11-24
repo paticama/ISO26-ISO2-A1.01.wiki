@@ -74,7 +74,7 @@ Navigate through the official pages of our project:
 <a id="testing-part"></a>
 ## Testing Part
 
-In accordance with the **2nd Theoretical & Laboratory Exercise (`ET.02.00`)**, the team is developing three collaborative testing exercises in separate Maven repositories following a three-pair rotation workflow (**Step 1:** SOLID Maven implementation · **Step 2:** Test case design using Equivalence Classes, Boundary Value Analysis, Error Guessing, Pairwise/PICT, Decision & MC/DC coverage · **Step 3:** JUnit test implementation with Surefire and JaCoCo ≥ 80% coverage):
+In accordance with the **2nd Theoretical & Laboratory Exercise (`ET.02.00`)**, the team has developed three collaborative testing exercises in separate Maven repositories following a three-pair rotation workflow (**Step 1:** SOLID Maven implementation · **Step 2:** Test case design using Equivalence Classes, Boundary Value Analysis, Error Guessing, Pairwise/PICT, Decision & MC/DC coverage · **Step 3:** JUnit test implementation with Surefire and JaCoCo ≥ 80% coverage):
 
 | Problem | Repository | Problem Description |
 | :--- | :--- | :--- |
