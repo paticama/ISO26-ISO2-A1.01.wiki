@@ -70,7 +70,7 @@ All on commit `2b824df` of `main`:
 ### 5. Other checks
 
 - **Actual hours:** logged per member for Iterations 0 and 1 in `Project_Budget_v2.xlsx` (PR #180). ✓
-- **Issues:** the It1 issues appear closed. To confirm one by one before the audit is approved.
+- **Issues:** all It1 issues are closed and marked as done on the Kanban board (confirmed by the coordinator on 25/11). ✓
 - **Minutes:** the last minutes are from 18/11 (Meeting #6). There is no record of the end of Iteration 1 (retrospective, actual vs estimated hours). To add in the minutes of 26/11.
 
 ### 6. Conclusion
