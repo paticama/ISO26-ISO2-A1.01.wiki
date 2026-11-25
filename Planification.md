@@ -218,13 +218,16 @@ All modules adhere to **Semantic Versioning (SemVer 2.0.0)**. Since 18/11 (`PLAN
 | `sescam-security` (C1) | `v1.1.0` (`ADM-02`, `ADM-03`) | — | — | — |
 | `sescam-catalogue` (C2) | `v1.0.0` (`ADM-01`) | — | — | — |
 | `sescam-schedules` (C3) | — | `v1.0.0` (`AAD-02`) | — | — |
-| `sescam-orders` (C4) | — | `v1.0.0` (`PHY-01`) | `v1.2.0` (`PHY-02`, `PHY-03`) | `v1.3.0` (`PAT-04`) |
+| `sescam-orders` (C4) | — | ~~`v1.0.0`~~ `v1.0.2` (`PHY-01`)¹ | `v1.2.0` (`PHY-02`, `PHY-03`) | `v1.3.0` (`PAT-04`) |
 | `sescam-admissions` (C5) | — | `v1.1.0` (`AAD-05`, `PAT-01`) | `v1.3.0` (`AAD-03`, `AAD-04`) | — |
 | `sescam-patients` (C6) | `v1.0.0` (`AAD-01`) | — | — | — |
-| `sescam-diagnostics` (C7) | — | `v1.1.0` (`PHY-05`, `PHY-04`) | `v1.2.0` (`PAT-02`) | — |
+| `sescam-diagnostics` (C7) | — | `v1.1.0` (`PHY-05`, `PHY-04`)² | `v1.2.0` (`PAT-02`) | — |
 | `sescam-communication` (C8) | — | — | `v1.1.0` (`PAT-03`, `PAT-05`) | `v1.2.0` (`PAT-06`) |
 | `sescam-integration` (C9) | `v1.0.0` (`ADM-04`) | — | — | — |
 | `sescam-analytics` (C10) | — | — | — | `v1.2.0` (`AAD-06`, `ADM-05`, `PHY-06`) |
+
+¹ **[Updated 25/11]** UC-PHY-01 was delivered as `v1.0.0` (#174, #175) and then received two patches from its code review, without interface changes (SemVer): `v1.0.1` audits the order before storing it (#185) and `v1.0.2` records a compensating audit entry if storing fails (#189, closes #187). `sescam-orders` ends Iteration 2 at `v1.0.2`; the minor versions of Iteration 3 and 4 do not change.
+² **[Updated 25/11]** UC-PHY-05 was delivered as `v1.0.0` (#176, #177) and patched to `v1.0.1` with the server points of its review (#190, part of #188). UC-PHY-04 still raises the module to `v1.1.0`.
 
 <details>
 <summary><b>[DEPRECATED] Release calendar until 18/11 (0.x versions)</b></summary>
@@ -292,7 +295,7 @@ The SCM Plan defines how team ISO26-ISO2-A1.01 controls, baselines, and traces a
 | :---: | :---: | :--- |
 | **13/11** | End of Iteration 0 (Inception) | Requirements baseline approved (77 FRs, 23 UCs); SCM & SQA plans signed off. |
 | **Weekly** | All Iterations | Change requests and merge requests evaluated in weekly team meetings. |
-| **20/11** | End of Iteration 1 | Release audit for `security`, `catalogue`, `integration`, and `admissions`. |
+| **20/11** | End of Iteration 1 | Release audit for `security`, `catalogue`, `integration`, and ~~`admissions`~~ `patients` **[DEPRECATED 18/11: UC-AAD-01 moved to `sescam-patients`, ADR-014]**. Done on 25/11, see [Configuration-Audits](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Configuration-Audits). |
 | **27/11** | End of Iteration 2 (Elaboration) | Architectural baseline sign-off (Root POM, `sescam-common`, 11 UCs). SCM audit. |
 | **04/12** | End of Iteration 3 | Release audit for `admissions`, `orders`, `diagnostics`, and `communication`. |
 | **11/12** | End of Iteration 4 (Construction) | Construction phase audit; verify line coverage and test reports across all modules. |
