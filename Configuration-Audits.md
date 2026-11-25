@@ -6,7 +6,7 @@ One configuration audit per iteration release, as the SCM plan says ([Planificat
 
 ## Iteration 1 (release of 20/11, audited 25/11)
 
-> **Status: DRAFT** – to review at the team meeting of 26/11/2026.
+> **Status: APPROVED** at the team meeting of 25/11/2026.
 
 - **Planned date:** 20/11/2026 (end of Iteration 1)
 - **Actual date:** 25/11/2026
@@ -48,8 +48,8 @@ Tests per module: common 23, security 51, catalogue 10, patients 17, integration
 | F2 | Shared modules were still 0.1.0-SNAPSHOT and the root POM listed modules that did not exist, so the build failed. | Fixed in `release/it1`. Check versions and module list before each release. | Patricia | Each release |
 | F3 | With JDK 27, 15 tests of `sescam-security` fail because the Mockito version of Spring Boot 3.4.0 does not support Java 27. The project targets Java 21. | Build with JDK 21 (or add `-Dnet.bytebuddy.experimental=true`). | All | – |
 | F4 | `sescam-security` uses two Java packages: `com.sescam.radiodiagnostics.security` (UC-ADM-03) and `es.uclm.esi.sescam.security` (UC-ADM-02). | Choose one package and move the other code. | Antonio (owner of security) | It2 |
-| F5 | UC-ADM-01 spec: Design, Implementation and Testing not ticked, although the code and tests are in the release. | Tick the boxes and link the diagrams. | Victoria | 27/11 |
-| F6 | Acceptance criteria not ticked in UC-ADM-02, UC-ADM-03 and UC-ADM-04. | Tick each criterion that has a passing test. | Rafa, Alba, Patricia | 27/11 |
+| F5 | UC-ADM-01 spec: Design, Implementation and Testing not ticked, although the code and tests are in the release. | Tick the boxes and link the diagrams. **Done 25/11** (branch `docs/it1-spec-checkboxes`, PR to `develop`; ADM-01 acceptance criteria ticked too). | Victoria | 27/11 |
+| F6 | Acceptance criteria not ticked in UC-ADM-02, UC-ADM-03 and UC-ADM-04. | Tick each criterion that has a passing test. **Done 25/11:** ticked after the team accepted the It1 issues (branch `docs/it1-spec-checkboxes`, PR to `develop`). | Rafa, Alba, Patricia | 27/11 |
 | F7 | `main` has not been merged back into `develop`. A plain merge would remove `sescam-orders` and `sescam-schedules` from the root POM. | Team decides when. When done: keep orders and schedules in the module list and set shared modules to 0.2.0-SNAPSHOT. | Patricia | Decide 26/11 |
 | F8 | The 8 tags were created by the coordinator, not by the module owners (Antonio for security, catalogue and integration; Åsta for patients), as `PLAN18-11.md` §1 says. | Accepted for It1 to close the release. Module owners tag their modules from It2. | – | – |
 | F9 | Wiki Planification §6.5 still says "admissions" for the 20/11 release. | Change it to "patients" (ADR-014). | Victoria (wiki) | 27/11 |
