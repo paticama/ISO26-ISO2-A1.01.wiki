@@ -627,6 +627,8 @@ This section contains the formal minutes for all collaborative sessions conducte
 5. Q&A and team reflection.
 6. Emotional report using the Emotions Wheel.
 
+---
+
 <div align="center">
   <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
 </div>
