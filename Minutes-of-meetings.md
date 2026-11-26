@@ -12,10 +12,10 @@ This section contains the formal minutes for all collaborative sessions conducte
 | [**2**](#meeting-2-iterations-outline-and-development-plan) | **Iterations Outline & Development Plan** | 21/10/2026 | 11:30 – 12:50 | DAI Meeting Room | Closed |
 | [**3**](#meeting-3-planning-of-use-cases-and-experimental-planning) | **Planning of Use Cases and Experimental Planning** | 28/10/2026 | 13:20 – 14:50 | DAI Meeting Room | Closed |
 | [**4**](#meeting-4-extraordinary-meeting--requisites-and-use-cases-restructuring) | **Extraordinary Meeting: Requisites and Use Cases Restructuring** | 09/11/2026 | 09:06 – 09:50 | DAI Meeting Room | Closed |
-| [**5**](#meeting-5-diagrams-and-planning) | **Diagrams and Planning** | 11/11/2026 | 10:12 – 11:00 | University (ESI) | Closed |
-| [**6**](#meeting-6-restructuring-of-the-project) | **Restructuring of the Project** | 18/11/2026 | 08:50 – 09:45 | University (ESI) | Closed |
-| **7** | *Feedback Review, Progress & RADIT Alignment* | TBD | TBD | University (ESI) | Scheduled |
-
+| [**5**](#meeting-5-diagrams-and-planning) | **Diagrams and Planning** | 11/11/2026 | 10:12 – 11:00 | Sala Colegio Universitario (ESI) | Closed |
+| [**6**](#meeting-6-restructuring-of-the-project) | **Restructuring of the Project** | 18/11/2026 | 08:50 – 09:45 | Sala Colegio Universitario (ESI) | Closed |
+| [**7**](#meeting-7-iteration-2-and-testing-assignment) | **Iteration 2 and Testing Assignment** | 25/11/2026 | 08:50 – 09:20 | Sala Colegio Universitario (ESI) | Closed |
+| **8** | *Class Feedback, Iteration 2 Progress & Testing Assignment (T2)* | TBD | TBD | University (ESI) | Scheduled |
 ---
 
 # Meeting #1: Introductory & Project Kick-off
@@ -415,8 +415,6 @@ This section contains the formal minutes for all collaborative sessions conducte
 
 ---
 
----
-
 # Meeting #6: Restructuring of the Project
 
 ### Overview
@@ -527,6 +525,107 @@ This section contains the formal minutes for all collaborative sessions conducte
 3. Feedback on the tasks and work done so far.
 4. Q&A and team reflection.
 5. Emotional report using the Emotions Wheel.
+
+---
+
+---
+
+# Meeting #7: Iteration 2 and Testing Assignment
+
+### Overview
+* **Date:** 25/11/2026
+* **Time:** 08:50 – 09:20 (30 minutes)
+* **Location:** Sala de Universitario
+* **Objective:** Review class feedback, assess Iteration 2 progress and blocking dependencies, coordinate the Testing Assignment (T2) teams and deadlines, and complete the team's emotional check-in.
+
+---
+
+### Attendance
+
+| Member | Status | Assigned Focus / Notes |
+| :--- | :---: | :--- |
+| **Patricia Camacho Rivallo** | Present | Task 2 (Team 1) & Iteration 2/3 delegated issues; release branch merged to `main` |
+| **Åsta Emilie Bergum** | Present | Meeting notes, Task 2 (Team 2) & Iteration 2/3 delegated issues |
+| **Antonio Natán Fechete Carpea** | Present | Task 2 (Team 1) & Iteration 2/3 delegated issues |
+| **Alba De La Mata Domínguez** | Present | Task 2 (Team 3) & Iteration 2/3 delegated issues; pending PR fixes & emotional report |
+| **Victoria Rodríguez Álamo** | Present | Task 2 (Team 2) & Iteration 2/3 delegated issues |
+| **Rafael Camilo Rubio Quintero** | Present | Task 2 (Team 3) & Iteration 2/3 delegated issues; code rework pending |
+
+* **Absences:** None (100% attendance).
+
+---
+
+### Agenda
+1. Reflection and discussion of feedback from class.
+2. Current state of the project and progress so far.
+3. Feedback on the tasks and work done so far.
+4. Q&A and team reflection.
+5. Emotional report using the Emotions Wheel.
+
+---
+
+### Topics Discussed
+1. **Tasks Finished & Current Project State:**
+   * Patricia created the release branch and merged it into `main`.
+   * One open pull request from Alba was overlooked and has not yet been approved because it requires fixes.
+   * Parts of Rafa's code require rework due to missing parts or weak structure.
+   * Several issues depend on other teammates' work; everyone must complete their tasks promptly to avoid slowing down the team.
+   * An issue was opened regarding the fact that three different user checks were implemented in three different ways.
+   * All use cases planned for Iteration 2 must be completed by **Friday, 27/11/2026**.
+2. **Testing Assignment (T2):**
+   * Coordinated the three testing teams and established the submission deadlines.
+   * **Task 2 deadline:** **29/11/2026**.
+   * **Task 3 deadline:** **06/12/2026**.
+3. **Questions & Confusions About the Project:**
+   * Discussed how to structure the test units.
+   * Clarified that even though code already exists, every team must still write the pseudocode before implementing the test units.
+4. **Q&A and Team Reflection:**
+   * One emotional report from Alba is still missing.
+   * The team reflected on the difficulty of identifying and reporting emotions using the Emotions Wheel.
+
+---
+
+### Ratified Decisions
+* **Iteration 2 Completion Target:** All planned Iteration 2 use cases must be finished by **Friday, 27/11/2026**.
+* **Task 2 Deadline:** **29/11/2026**.
+* **Task 3 Deadline:** **06/12/2026**.
+* **Pseudocode First:** Every team must write pseudocode prior to developing the test units, even when implementation code already exists.
+
+---
+
+### Action Items & Task Delegation
+
+| # | Task / Deliverable | Assignee(s) | Deadline |
+| :-: | :--- | :--- | :---: |
+| 1 | Testing Task 2 (Team 1) & delegated Iteration 2 and 3 issues | Patricia Camacho Rivallo, Antonio Natán Fechete Carpea | 27/11/2026 (It. 2) / 29/11/2026 (Task 2) |
+| 2 | Meeting notes, Testing Task 2 (Team 2) & delegated Iteration 2 and 3 issues | Åsta Emilie Bergum | 27/11/2026 (It. 2) / 29/11/2026 (Task 2) |
+| 3 | Testing Task 2 (Team 2) & delegated Iteration 2 and 3 issues | Victoria Rodríguez Álamo | 27/11/2026 (It. 2) / 29/11/2026 (Task 2) |
+| 4 | Testing Task 2 (Team 3), PR fixes, missing emotional report & delegated Iteration 2 and 3 issues | Alba De La Mata Domínguez | 27/11/2026 (It. 2) / 29/11/2026 (Task 2) |
+| 5 | Testing Task 2 (Team 3), code rework & delegated Iteration 2 and 3 issues | Rafael Camilo Rubio Quintero | 27/11/2026 (It. 2) / 29/11/2026 (Task 2) |
+| 6 | Testing Task 3 | All team members | 06/12/2026 |
+
+---
+
+### Errors / Problems Discussed & Fixed
+* **Dependent Issues in the Repository:**
+  * *Problem:* Several issues are blocked by dependencies on other team members' tasks.
+  * *Fix:* All members committed to completing their assigned Iteration 2 tasks by 27/11/2026 so dependent issues are not delayed.
+* **Incomplete / Weakly Structured Code & Pending PR:**
+  * *Problem:* Certain code has missing parts or weak structure needing rework, and Alba's open PR requires fixes before approval.
+  * *Fix:* Rework the affected code and apply the required fixes to Alba's PR for review and approval.
+* **Inconsistent User-Check Implementations:**
+  * *Problem:* Multiple methods check for the user in three different ways.
+  * *Fix:* Opened a dedicated issue in the repository to track and standardize the user-check logic.
+
+---
+
+### Agenda for Next Meeting
+1. Reflection and discussion of feedback from class.
+2. Current state of the project and progress so far.
+3. Feedback on the tasks and work done so far.
+4. The T2 task and current state of it.
+5. Q&A and team reflection.
+6. Emotional report using the Emotions Wheel.
 
 <div align="center">
   <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
