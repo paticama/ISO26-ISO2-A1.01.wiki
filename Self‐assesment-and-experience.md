@@ -117,7 +117,41 @@ Now, I feel a bit better, and this project will go on"*
 ---
 
 #### Alba de la Mata Domínguez
+> *"I feel even more lost than in previous weeks. Every time I look at the project, I get the feeling that we will never fully grasp it, and, honestly, that causes me a great deal of stress. I don’t know how we’re going to manage to pull this off, but from now on, things can only get better; or, at least, that’s what I hope."*
+
+---
+
+### Week 23/11/2026 – 29/11/2026
+
+#### Patricia Camacho Rivallo
 > *" "*
+
+---
+
+#### Rafael Camilo Rubio Quintero
+> *" "*
+
+---
+
+#### Victoria Rodríguez Álamo
+> *"This week I feel tired, I have a lot of work to do and I feel like I don't have enough time, but I trust myself and I know I'll get a way of doing everything. However, about the project I feel much more better, I think we've found the correct path and now we just have to walk it. I feel very grateful for the group I have, they are all very hardworking."*
+
+---
+
+#### Antonio Natán Fechete Carpea
+> *" "*
+
+---
+
+#### Åsta Emilie Bergum
+> *"Happy - Interested - Inquisitive: I will start with saying that yes i am still tired and stressed, but the feedback from the teacher has put me much more at ease. I feel like the group is moving along a lot more nicely and with less hurdles than before. I also really like the inclusion of me having to do more tasks as i earlier felt like i was doing/contributing too little. Does this increase the amount of work? Yes. Do i care? No. Because for me i would rather be tired, stressed and overworked than feeling like i am not contributing enough. So yes, today i am feeling inquisitive because i still have a lot of questions about the project, but now they are more exploratory than just wondering what is going on half of the time."*
+
+---
+
+#### Alba de la Mata Domínguez
+> *"I believe I am starting to regain some of my confidence regarding the project. I feel more at ease with our progress, and I can see things beginning to fall into place. I am glad to finally feel that I understand the work I need to do, as well as how we should organize ourselves to complete the project as a team. I believe we have managed to make up for the time spent and steer our work back in the right direction."*
+
+---
 
 <div align="center">
   <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
