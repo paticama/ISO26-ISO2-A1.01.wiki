@@ -42,7 +42,7 @@ Use cases of Iteration 2: UC-AAD-02, UC-PHY-01, UC-AAD-05, UC-PHY-05, UC-PAT-01,
 | 13 | Issues | Closed, with their boxes ticked | At the release, #19, #22, #23, #85, #135, #136 were open and some closed issues had no boxes ticked. Updated on 28/11; #19 and #23 remain open | ✗ Partial |
 | 14 | Git Flow back-merge | `main` merged back into `develop` | Done (PR #204); shared modules now 0.3.0-SNAPSHOT | ✓ |
 | 15 | Actual hours | Logged per member | `Project_Budget_v2.xlsx` in the repository unchanged since 24/11 (Iterations 0 and 1); only #19, #23 and #50 note 5 h of Rafa | ✗ |
-| 16 | Wiki | Planification §5 matches the release | Shows orders `v1.0.2` instead of `v1.0.3`; patch `v1.0.1` of admissions (#200) not noted | ✗ |
+| 16 | Wiki | Planification §5 matches the release | At the release it showed orders `v1.0.2` instead of `v1.0.3` and did not note the patch `v1.0.1` of admissions (#200). Updated on 28/11 | ✓ Fixed during audit |
 | 17 | Iteration milestones | Architectural baseline sign-off, ISO 25040 evaluation, SCM plan review | No record found in the wiki | ✗ Pending |
 
 Tests per module: common 50, security 51, catalogue 10, schedules 44, orders 30, admissions 60, patients 17, diagnostics 42, integration 45, server-app 55, client-app 194.
@@ -65,7 +65,7 @@ Line coverage: common 84.4%, security 99.6%, catalogue 100%, schedules 99.5%, or
 | F10 | Two Java package roots remain: `es.uclm.esi.sescam` in 29 files (common 10, security 13, server-app 6) (It1 F4 not done). | Move the code to `com.sescam.radiodiagnostics`. | Antonio (owner of security) | It3 |
 | F11 | Open security bugs #181, #182, #184 and review follow-ups #188, #191. | Plan them in It3, security first. | Team | It3 |
 | F12 | Actual hours of Iteration 2 not logged. | Each member logs them in `Project_Budget_v2.xlsx`. | All | It3 |
-| F13 | Wiki Planification §5 does not show the final versions. | Update it, keeping the old text as [DEPRECATED]. | Victoria (wiki) | It3 |
+| F13 | Wiki Planification §5 did not show the final versions. | **Done 28/11:** updated, old values kept struck through. | Patricia | 28/11 |
 | F14 | No record of the architectural baseline sign-off, the ISO 25040 evaluation at the end of Elaboration, or the SCM plan review. | Do them and record them. | Team | It3 |
 
 ### 4. Follow-up of Iteration 1 findings
