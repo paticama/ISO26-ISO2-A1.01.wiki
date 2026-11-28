@@ -4,6 +4,103 @@ One configuration audit per iteration release, as the SCM plan says ([Planificat
 
 ---
 
+## Iteration 2 (release of 27/11, audited 28/11)
+
+> **Status: PENDING APPROVAL** by the team. The actions, owners and dates in §3 are proposals.
+
+- **Planned date:** 27/11/2026 (end of Iteration 2)
+- **Actual date:** 28/11/2026
+- **Auditor:** Patricia Camacho Rivallo (coordinator)
+- **Baseline audited:** `main` at commit `4daa83b` (merge of PR #203, `release/it2`)
+- **Fixes after the release:** up to `develop` commit `1d6169f` (PR #205), done on 28/11
+- **References:** `PLAN.md`, `PLAN18-11.md` §4–§8, `DECISIONS18-11.md` (ADR-013 to ADR-018), Wiki Planification, Configuration Audit of Iteration 1
+
+**Delay:** Iteration 2 could not be released on 27/11 due to an unavoidable personal reason. It was released on 28/11. All its use cases had been merged into `develop` by 27/11.
+
+### 1. Scope
+
+The audit checks that the Iteration 2 release matches the plan: module versions, tags, branches and PRs, build and tests, use-case specifications, issues and documentation.
+
+Use cases of Iteration 2: UC-AAD-02, UC-PHY-01, UC-AAD-05, UC-PHY-05, UC-PAT-01, UC-PHY-04.
+
+### 2. Results
+
+| # | Check | Expected | Found | Result |
+|---|-------|----------|-------|--------|
+| 1 | Release date | Release on 27/11 | `release/it2` merged into `main` on 28/11 (PR #203), due to an unavoidable personal reason | ✗ Late (1 day) |
+| 2 | Domain module versions | schedules 1.0.0, orders 1.0.0, admissions 1.1.0, diagnostics 1.1.0 | Same, except orders 1.0.3 (patches #185, #189, #197) | ✓ |
+| 3 | Shared module versions | parent, common, server-app, client-app 0.2.0 | Were 0.1.0-SNAPSHOT; set to 0.2.0 in `release/it2` | ✓ Fixed during release |
+| 4 | Tags on `main` | One tag per module version, format `<module>-vX.Y.Z` | 8 tags on `4daa83b` (see §5) | ✓ |
+| 5 | Build | `mvn verify` passes | The root POM listed 2 modules without a folder (communication, analytics). Removed in `release/it2`; BUILD SUCCESS | ✓ Fixed during release |
+| 6 | Tests and coverage | All tests pass; JaCoCo line coverage ≥ 80% per module | 598 tests, 0 failures; JaCoCo check met in all 11 modules | ✓ |
+| 7 | Branch names | `feature/<module>-<version>-<UC>-server\|client`, `release/itN`, `hotfix/*` | Use-case branches follow it; #197 and #200 use `fix/`, #192 uses `docs/`, #204 uses `chore/` | ✗ Partial |
+| 8 | No direct commits | Only merged PRs on `develop` and `main` | Only PR merges since 18/11 | ✓ |
+| 9 | Peer review | Every PR approved by another member | 22 PRs checked (#172, #174–#179, #185, #189, #190, #192, #194–#198, #200–#205): all approved by a member other than the author before the merge | ✓ |
+| 10 | RADIT boxes in specs | All 5 boxes ticked for each use case | At the release UC-PAT-01 only had Requirements ticked. Ticked on 28/11 (PR #205); 6 of 6 complete | ✓ Fixed during audit |
+| 11 | Acceptance criteria in specs | Ticked when done | Complete in AAD-02, AAD-05, PHY-04. Pending: PHY-01 2/4, PHY-05 3/5, PAT-01 5/6 (PR #205) | ✗ Partial |
+| 12 | Analysis and design diagrams | Analysis, interaction and design diagrams (server and client) | 5 of 6 complete; UC-PHY-04 has no client design diagrams | ✗ |
+| 13 | Issues | Closed, with their boxes ticked | At the release, #19, #22, #23, #85, #135, #136 were open and some closed issues had no boxes ticked. Updated on 28/11; #19 and #23 remain open | ✗ Partial |
+| 14 | Git Flow back-merge | `main` merged back into `develop` | Done (PR #204); shared modules now 0.3.0-SNAPSHOT | ✓ |
+| 15 | Actual hours | Logged per member | `Project_Budget_v2.xlsx` in the repository unchanged since 24/11 (Iterations 0 and 1); only #19, #23 and #50 note 5 h of Rafa | ✗ |
+| 16 | Wiki | Planification §5 matches the release | Shows orders `v1.0.2` instead of `v1.0.3`; patch `v1.0.1` of admissions (#200) not noted | ✗ |
+| 17 | Iteration milestones | Architectural baseline sign-off, ISO 25040 evaluation, SCM plan review | No record found in the wiki | ✗ Pending |
+
+Tests per module: common 50, security 51, catalogue 10, schedules 44, orders 30, admissions 60, patients 17, diagnostics 42, integration 45, server-app 55, client-app 194.
+
+Line coverage: common 84.4%, security 99.6%, catalogue 100%, schedules 99.5%, orders 100%, admissions 94.5%, patients 93.3%, diagnostics 98.6%, integration 96.4%, server-app 94.2%, client-app 92.8%.
+
+### 3. Findings and actions
+
+| Id | Finding | Action | Who | When |
+|----|---------|--------|-----|------|
+| F1 | Release 1 day late due to an unavoidable personal reason. No use case moved to another iteration. | Record it in the minutes. | Patricia, Åsta (minutes) | Next meeting |
+| F2 | UC-PAT-01: spec and issue boxes were not ticked at the release. One criterion is still pending: the patient is not informed of a cancellation (no-op until C8). | **Boxes done 28/11** (PR #205; issues #102, #133, #134). Send the notice when C8 exists (PAT-03). | Antonio (PAT-03) | It3 |
+| F3 | UC-AAD-02: #85 open (1/5); #125 and #126 closed with no boxes ticked, although the spec is complete. | **Done 28/11:** boxes ticked, #85 closed. | Patricia | 28/11 |
+| F4 | #22, #135, #136 (PHY-04) and #19, #23 (PHY-01, PHY-05) were open with the code merged. | **#22, #135, #136 closed 28/11** (#22 with F6 still pending). #19 and #23 stay open until their criteria are met (F5). | Rafa | It3 |
+| F5 | Modules are not connected yet: booking uses in-memory pending orders instead of C4, diagnostics uses in-memory scheduled procedures instead of C5, and order, execution and booking events go to no-op publishers. Some criteria of PHY-01 and PHY-05 are pending. | Connect C4, C5 and C7. | Rafa, Victoria | It3 |
+| F6 | UC-PHY-04 has no client design class or sequence diagrams (issue #22 is closed). | Add them and link them in the spec. | Antonio | It3 |
+| F7 | Branch prefixes `fix/`, `docs/` and `chore/` are not in the branching model. | Use `feature/` or `hotfix/`, or add the new prefixes to the plan. | Team | Next meeting |
+| F8 | The 8 tags were created by the coordinator again, not by the module owners (It1 F8 not met). | Decide: owners tag their modules, or change the rule in the plan. | Team | Next meeting |
+| F9 | The build was checked with JDK 27 and `-Dnet.bytebuddy.experimental=true`, not with Java 21 (It1 F3). | Build with JDK 21. | All | Next release |
+| F10 | Two Java package roots remain: `es.uclm.esi.sescam` in 29 files (common 10, security 13, server-app 6) (It1 F4 not done). | Move the code to `com.sescam.radiodiagnostics`. | Antonio (owner of security) | It3 |
+| F11 | Open security bugs #181, #182, #184 and review follow-ups #188, #191. | Plan them in It3, security first. | Team | It3 |
+| F12 | Actual hours of Iteration 2 not logged. | Each member logs them in `Project_Budget_v2.xlsx`. | All | It3 |
+| F13 | Wiki Planification §5 does not show the final versions. | Update it, keeping the old text as [DEPRECATED]. | Victoria (wiki) | It3 |
+| F14 | No record of the architectural baseline sign-off, the ISO 25040 evaluation at the end of Elaboration, or the SCM plan review. | Do them and record them. | Team | It3 |
+
+### 4. Follow-up of Iteration 1 findings
+
+| It1 | Subject | Status |
+|-----|---------|--------|
+| F1 | Time-box and decisions in the minutes | No use case moved in It2. The It1 retrospective is not in the minutes. |
+| F2 | Check versions and module list before each release | Done |
+| F3 | Build with JDK 21 | Open (F9) |
+| F4 | One Java package in `sescam-security` | Open (F10) |
+| F5, F6, F9 | Spec boxes and wiki | Done on 25/11 |
+| F7 | Back-merge of `main` into `develop` | Done (PR #204) |
+| F8 | Module owners create the tags | Not met (F8) |
+
+### 5. Baseline: tags of Iteration 2
+
+All on commit `4daa83b` of `main`:
+
+- `sescam-parent-v0.2.0`
+- `sescam-common-v0.2.0`
+- `sescam-server-app-v0.2.0`
+- `sescam-client-app-v0.2.0`
+- `sescam-schedules-v1.0.0` (UC-AAD-02)
+- `sescam-orders-v1.0.3` (UC-PHY-01)
+- `sescam-admissions-v1.1.0` (UC-AAD-05, UC-PAT-01)
+- `sescam-diagnostics-v1.1.0` (UC-PHY-05, UC-PHY-04)
+
+Modules without changes keep their Iteration 1 tags: security 1.1.0, catalogue 1.0.0, patients 1.0.0, integration 1.0.0.
+
+### 6. Conclusion
+
+The Iteration 2 baseline is in `main` with its tags, the six use cases are merged, the build passes and the coverage target is met. The release was 1 day late due to an unavoidable personal reason. The main gaps are the connection between modules (F5), the client design diagrams of UC-PHY-04 (F6) and the pending milestones of the end of Elaboration (F14).
+
+---
+
 ## Iteration 1 (release of 20/11, audited 25/11)
 
 > **Status: APPROVED** at the team meeting of 25/11/2026.
