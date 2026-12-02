@@ -535,7 +535,7 @@ This section contains the formal minutes for all collaborative sessions conducte
 ### Overview
 * **Date:** 25/11/2026
 * **Time:** 08:50 – 09:20 (30 minutes)
-* **Location:** Sala de Universitario
+* **Location:** Sala Colegio Universitario (ESI)
 * **Objective:** Review class feedback, assess Iteration 2 progress and blocking dependencies, coordinate the Testing Assignment (T2) teams and deadlines, and complete the team's emotional check-in.
 
 ---
@@ -634,7 +634,7 @@ This section contains the formal minutes for all collaborative sessions conducte
 ### Overview
 * **Date:** 02/12/2026
 * **Time:** 09:10 – 09:26 (16 minutes)
-* **Location:** Sala de Universitario
+* **Location:** Sala Colegio Universitario (ESI)
 * **Objective:** Review current Iteration 3 progress and pending pull requests, align on configuration audits in the Wiki, coordinate deadlines and templates for the Testing Assignment (T2), and plan next week's meeting around the holiday.
 
 ---
