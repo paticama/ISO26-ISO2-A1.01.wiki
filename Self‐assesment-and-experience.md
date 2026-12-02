@@ -177,7 +177,7 @@ I feel everything will go alright and we will have great results in this project
 ---
 
 #### Åsta Emilie Bergum
-> *" "*
+> *"This week has been a lot, as has every week so far. I have been trying to implement as best as I can for the project, but problems in regards to the testing correlating with the pom.xml has made it hard to know if my implementations are perfect, this makes me feel like i am giving the other people in the group extra work as they have to review my work several times with feedback. Other than that, things are moving forward, I am getting my work done but right now the amount of work (not in regards to this subject but every other subject)  is so much that i feel a bit numb to the overwhelm."*
 
 ---
 
