@@ -129,7 +129,7 @@ Now, I feel a bit better, and this project will go on"*
 ---
 
 #### Rafael Camilo Rubio Quintero
-> *" "*
+> *"This week was better than previous ones, I feel more relaxed and I think that work is going great now. However, exams are getting here, so I am afraid if I am not able to pass any subject, common fear I guess. I might start to feel that the Project is running smoothly from now on, as we are following the plan perfectly without any drawback. To finish, I want to express gratitude to my team and Ismael, as he boosted our confidence to keep working on."*
 
 ---
 
