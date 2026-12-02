@@ -139,7 +139,8 @@ Now, I feel a bit better, and this project will go on"*
 ---
 
 #### Antonio Natán Fechete Carpea
-> *" "*
+> *"The project progress has improved a lot, and I am so glad it is going well. We know what to do and how to keep going and I am feeling much better than other weeks, as if we were seeing the light past the tunnel, and despite being overwhelmed and stressed by the following assignments and exams from other classes,
+I feel everything will go alright and we will have great results in this project, and many others. But, we can't relax yet, so we must keep up like we are doing to fulfil our objectives. Overall, I am happy with everyone and I feel motivated to keep going on."*
 
 ---
 
