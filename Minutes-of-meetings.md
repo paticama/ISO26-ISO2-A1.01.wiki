@@ -15,8 +15,8 @@ This section contains the formal minutes for all collaborative sessions conducte
 | [**5**](#meeting-5-diagrams-and-planning) | **Diagrams and Planning** | 11/11/2026 | 10:12 – 11:00 | Sala Colegio Universitario (ESI) | Closed |
 | [**6**](#meeting-6-restructuring-of-the-project) | **Restructuring of the Project** | 18/11/2026 | 08:50 – 09:45 | Sala Colegio Universitario (ESI) | Closed |
 | [**7**](#meeting-7-iteration-2-and-testing-assignment) | **Iteration 2 and Testing Assignment** | 25/11/2026 | 08:50 – 09:20 | Sala Colegio Universitario (ESI) | Closed |
-| **8** | *Class Feedback, Iteration 2 Progress & Testing Assignment (T2)* | TBD | TBD | University (ESI) | Scheduled |
----
+| [**8**](#meeting-8-overview-of-progress) | **Overview of Progress** | 02/12/2026 | 09:10 – 09:26 | Sala Colegio Universitario (ESI) | Closed |
+| **9** | *Class Feedback, Project Progress & Theoretical Task Overview* | 08/12/2026 | TBD | Sala Colegio Universitario (ESI) | Scheduled |---
 
 # Meeting #1: Introductory & Project Kick-off
 
@@ -624,6 +624,93 @@ This section contains the formal minutes for all collaborative sessions conducte
 2. Current state of the project and progress so far.
 3. Feedback on the tasks and work done so far.
 4. The T2 task and current state of it.
+5. Q&A and team reflection.
+6. Emotional report using the Emotions Wheel.
+
+---
+
+# Meeting #8: Overview of Progress
+
+### Overview
+* **Date:** 02/12/2026
+* **Time:** 09:10 – 09:26 (16 minutes)
+* **Location:** Sala de Universitario
+* **Objective:** Review current Iteration 3 progress and pending pull requests, align on configuration audits in the Wiki, coordinate deadlines and templates for the Testing Assignment (T2), and plan next week's meeting around the holiday.
+
+---
+
+### Attendance
+
+| Member | Status | Assigned Focus / Notes |
+| :--- | :---: | :--- |
+| **Patricia Camacho Rivallo** | Present | Iteration 3 delegated issues, Iteration 3 configuration audits, and Iteration 3 release publication |
+| **Åsta Emilie Bergum** | Present | Iteration 3 delegated issues and meeting notes |
+| **Antonio Natán Fechete Carpea** | Present | Iteration 3 delegated issues |
+| **Alba De La Mata Domínguez** | Present | Iteration 3 delegated issues |
+| **Victoria Rodríguez Álamo** | Present | Iteration 3 delegated issues and Wiki maintenance |
+| **Rafael Camilo Rubio Quintero** | Present | Iteration 3 delegated issues |
+
+* **Absences:** None (100% attendance).
+
+---
+
+### Agenda
+1. Reflection and discussion of feedback from class.
+2. Current state of the project and progress so far.
+3. Feedback on the tasks and work done so far.
+4. The T2 task and current state of it.
+5. Q&A and team reflection.
+6. Emotional report using the Emotions Wheel.
+
+---
+
+### Topics Discussed
+1. **Current Project Status & Configuration Management:**
+   * Reviewed the current status of the project and pending Pull Request approvals.
+   * Confirmed that a Configuration Audits is posted in the Wiki for each iteration, and every team member must read and approve it.
+   * Reviewed remaining work for Iteration 3 and branch documentation.
+2. **Testing Assignment (T2):**
+   * Agreed on using a common template for Task 2 so all sub-teams follow a similar structure.
+   * Emphasized that **Task 2** must be finished as soon as possible, preferably by the end of the day (`02/12/2026`).
+   * Reaffirmed that **Task 3** must be finished by **Sunday, 06/12/2026**.
+3. **Q&A and Planning:**
+   * Discussed bugs identified in the program and delegated bug-fixing work.
+   * Discussed holding next week's meeting on **Tuesday, 08/12/2026** due to the holiday schedule.
+
+---
+
+### Ratified Decisions
+* **Testing Task 3 Deadline:** Task 3 of the theoretical/testing assignment must be completed by **Sunday, 06/12/2026**.
+* **Testing Task 2 Completion:** Task 2 should be finished as soon as possible (target: end of day `02/12/2026`) using a shared template for consistent structure.
+* **Configuration Audits Approval:** Every team member must read and approve the Configuration Audits posted in the Wiki for each iteration.
+* **Next Meeting Date:** Adjusted for next week around the **08/12/2026** holiday.
+
+---
+
+### Action Items & Task Delegation
+
+| # | Task / Deliverable | Assignee(s) | Deadline |
+| :-: | :--- | :--- | :---: |
+| 1 | Finish delegated Iteration 3 issues, create Configuration Audits for Iteration 3, and publish Iteration 3 release | Patricia Camacho Rivallo | 04/12/2026 |
+| 2 | Finish delegated Iteration 3 issues and write meeting notes | Åsta Emilie Bergum | 04/12/2026 |
+| 3 | Finish delegated Iteration 3 issues | Antonio Natán Fechete Carpea | 04/12/2026 |
+| 4 | Finish delegated Iteration 3 issues | Alba De La Mata Domínguez | 04/12/2026 |
+| 5 | Finish delegated Iteration 3 issues and update the Wiki | Victoria Rodríguez Álamo | 04/12/2026 |
+| 6 | Finish delegated Iteration 3 issues | Rafael Camilo Rubio Quintero | 04/12/2026 |
+| 7 | Complete Testing Task 2 (using shared template) and Task 3 | All team members | 02/12/2026 (Task 2) / 06/12/2026 (Task 3) |
+
+---
+
+### Errors / Problems Discussed & Fixed
+* No specific errors were closed during the meeting; bugs detected in the program and their delegation were discussed during the Q&A.
+
+---
+
+### Agenda for Next Meeting
+1. Reflection and discussion of feedback from class.
+2. Current state of the project and progress so far.
+3. Feedback on the tasks and work done so far.
+4. Overview of the theoretical task.
 5. Q&A and team reflection.
 6. Emotional report using the Emotions Wheel.
 
