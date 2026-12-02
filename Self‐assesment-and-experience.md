@@ -167,7 +167,7 @@ I feel everything will go alright and we will have great results in this project
 ---
 
 #### Victoria Rodríguez Álamo
-> *" "*
+> *"This week I feel motivated. Although I'm a little bit stressed with the testing part because I feel a little lost there, I see that the project is well underway and that relaxes me."*
 
 ---
 
