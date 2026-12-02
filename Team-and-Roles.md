@@ -64,8 +64,7 @@ Welcome to the team presentation page of **ISO26-ISO2-A1.01** for Software Engin
 - **Institutional Email:** `antonionatan.fechete1@alu.uclm.es`
 - **LinkedIn:** [Profile](https://www.linkedin.com/in/antonio-natan-fechete-carpea-95b862445/)
 - **Focus Areas:** Inception: system administrator functional requirements and use cases (`UC-ADM-01` to `UC-ADM-05`), system parameter configuration, role-based access control, security auditing, external hospital integrations, and future mobile client architecture.
-- **Biography:** Computer Engineering student at ESI (UCLM). Passionate about systems architecture, software engineering methodologies, backend integrations, and mobile application development. Committed to building robust, secure, and maintainable software systems.
-
+- **Biography:** Hey, this is Antonio. I'm a third year student at ESI. I have a special taste for anything related to hardware and Linux operating systems. I spend lots of time tinkering around with FOSS solutions that might or might not be useful to incorporate on my workflows, but I have great fun with it. I have lots of experience using Linux-related software (Mostly Docker deployments) but everyday I keep learning new ways about this little world. 
 <br clear="right"/>
 
 ---
