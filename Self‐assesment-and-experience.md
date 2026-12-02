@@ -153,6 +153,38 @@ Now, I feel a bit better, and this project will go on"*
 
 ---
 
+### Week 30/11/2026 – 06/12/2026
+
+#### Patricia Camacho Rivallo
+> *" "*
+
+---
+
+#### Rafael Camilo Rubio Quintero
+> *" "*
+
+---
+
+#### Victoria Rodríguez Álamo
+> *" "*
+
+---
+
+#### Antonio Natán Fechete Carpea
+> *" "*
+
+---
+
+#### Åsta Emilie Bergum
+> *" "*
+
+---
+
+#### Alba de la Mata Domínguez
+> *" "*
+
+---
+
 <div align="center">
   <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
 </div>
