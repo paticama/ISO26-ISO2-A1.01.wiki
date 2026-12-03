@@ -212,3 +212,9 @@ Evaluated against the **ISO/IEC 25010:2023** quality model and thresholds define
   - [ ] Alba De La Mata Domínguez
   - [x] Victoria Rodríguez Álamo
   - [ ] Rafael Camilo Rubio Quintero
+
+---
+
+<div align="center">
+  <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
+</div>
