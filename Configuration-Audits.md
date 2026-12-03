@@ -173,3 +173,42 @@ All on commit `2b824df` of `main`:
 ### 6. Conclusion
 
 The Iteration 1 baseline is in `main` with its tags, the build passes and the coverage target is met. The release was 5 days late, and there are documentation gaps (F5, F6, F9) and one pending Git Flow step (F7). None of them blocks Iteration 2.
+
+---
+
+## End of Elaboration Phase Sign-Off (Iteration 2 — 27/11/2026)
+
+*Recorded in Iteration 3 (03/12/2026) to close Configuration Audit It2 Finding **F14**.*
+
+### 1. Architectural Baseline Sign-Off
+- **Scope verified:** Root Maven reactor (`sescam-parent`), shared contracts (`sescam-common`), domain modules C1–C7 & C9 (`sescam-security`, `sescam-catalogue`, `sescam-schedules`, `sescam-orders`, `sescam-admissions`, `sescam-patients`, `sescam-diagnostics`, `sescam-integration`), and applications (`sescam-server-app`, `sescam-client-app`) covering the 11 Elaboration use cases (`UC-ADM-01..04`, `UC-AAD-01`, `UC-AAD-02`, `UC-AAD-05`, `UC-PHY-01`, `UC-PHY-04`, `UC-PHY-05`, `UC-PAT-01`).
+- **Architecture compliance:** Interface-driven decoupling (ADR-003), strict modular boundaries via `sescam-common` DTOs/ports, REST client–server separation (ADR-011), and event-driven hand-offs (ADR-014).
+- **Status:** `APPROVED` (tagged on `main` at Iteration 2 baseline; cross-module wiring completed in It3 via F5).
+
+### 2. ISO/IEC 25040 Quality Evaluation — End of Elaboration
+Evaluated against the **ISO/IEC 25010:2023** quality model and thresholds defined in `Planification §7.2–7.3`:
+
+| Quality Characteristic (Weight) | Metric / Target | Elaboration Status | Result |
+| :--- | :--- | :--- | :---: |
+| **Safety (30%)** | 100% safety constraints & contrast consent verified | Implemented & unit-tested in `UC-PHY-01` (`SafetyRules`, 6a/6b override with explicit constraint IDs) and `UC-PHY-05` (contrast/dose/consent validation). EHR connector wired as port (`PatientSafetyGateway`). | **MET** (port ready for C9 live data) |
+| **Security (25%)** | 100% RBAC enforcement & immutable audit trail | RBAC enforced before data validation across all endpoints; audit-before-persist pattern (`NFR-11`) applied. Open security bugs (`#181`, `#182`, `#184`) tracked in F11 for It3. | **PARTIALLY MET** (F11 tracked in It3) |
+| **Functional Suitability (20%)** | ≥ 80% in-iteration; 100% at release | All 11 Elaboration UCs implemented and merged; pending cross-module criteria of `UC-PHY-01` / `UC-PHY-05` resolved in It3 (F5). | **MET** (with F5 in It3) |
+| **Compatibility (10%)** | ≥ 80% external adapter tests | HL7/FHIR/DICOM/PACS contracts and adapters implemented and tested in `sescam-integration` (C9) and `sescam-diagnostics` (C7). | **MET** |
+| **Maintainability (10%)** | ≥ 80% JaCoCo line coverage | Automated unit & MockMvc tests passing with ≥ 80% line coverage across all released modules. | **MET** |
+| **Flexibility (5%)** | Multi-platform client readiness | Responsive web client (`sescam-client-app`) decoupled via REST API; ready for desktop/web/mobile viewport access. | **MET** |
+
+- **Overall Phase Gate Decision:** **PASS WITH OBSERVATIONS** — Elaboration baseline approved to proceed into Construction (Iterations 3–4), tracking F5 (module wiring), F6 (UC-PHY-04 client diagrams), and F11 (security issues) in Iteration 3.
+
+### 3. SCM Plan Review (End of Elaboration)
+- **Reviewed policies:** Git Flow branching (`main`, `develop`, `feature/*`, `hotfix/*`, `release/itN`), mandatory human peer review on PRs, semantic module versioning, and issue traceability (`Planification §6.4`).
+- **Observations & Adjustments:**
+  - Enforced strict `feature/` and `hotfix/` branch prefixes (Audit It2 **F7**).
+  - Module tagging ownership (coordinator vs. module owners, Audit It2 **F8**) raised for team alignment.
+  - All PRs reviewed and approved by non-authoring human teammates; no direct commits to `main` or `develop`.
+- **Team Approval:**
+  - [ ] Patricia Camacho Rivallo
+  - [ ] Åsta Emilie Bergum
+  - [ ] Antonio Natán Fechete Carpea
+  - [ ] Alba De La Mata Domínguez
+  - [x] Victoria Rodríguez Álamo
+  - [ ] Rafael Camilo Rubio Quintero
