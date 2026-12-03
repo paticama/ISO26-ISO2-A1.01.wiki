@@ -124,7 +124,7 @@ Now, I feel a bit better, and this project will go on"*
 ### Week 23/11/2026 – 29/11/2026
 
 #### Patricia Camacho Rivallo
-> *" "*
+> *"Right now I'm very motivated with the project, it feels really nice to know that after having suffered so much we are sailing smooth now. It does not mean that we should relax now, but right now I have hope for a high grade. Once again, I think I couldn't have had a better group, I think this is one of the first group projects in which I don't feel like planning a murder (for legal reasons, that is a joke)."*
 
 ---
 
