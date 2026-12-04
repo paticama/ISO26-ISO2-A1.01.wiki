@@ -157,7 +157,7 @@ I feel everything will go alright and we will have great results in this project
 ### Week 30/11/2026 – 06/12/2026
 
 #### Patricia Camacho Rivallo
-> *" "*
+> *"This week has been pretty long, and I'm honestly exhausted. The ISo project is going pretty smoothly, this week's iteration didn't give us any headache, so I'm pretty happy for that. However, I'm pretty frustrated because of Intelligent Systems, I've been working on the theoretical project for more than two weeks already, and I don't feel as if I was making significant progress. Exams are already creeping up, and I haven't started to study seriously yet. I really hope that Patricia from the future is able to deal with all of the exams, because the Patricia of today surely isn't."*
 
 ---
 
