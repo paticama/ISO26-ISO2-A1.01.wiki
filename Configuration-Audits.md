@@ -12,7 +12,7 @@ One configuration audit per iteration release, as the SCM plan says ([Planificat
 - **Actual date:** 04/12/2026
 - **Auditor:** Patricia Camacho Rivallo (coordinator)
 - **Baseline audited:** `main` at commit `dd0a83f` (merge of PR #227, `release/it3`)
-- **Fixes after the release:** back-merge PR #228 (`main` → `develop`, shared modules to 0.4.0-SNAPSHOT), approved, not merged when this audit was written
+- **Fixes after the release:** back-merge PR #228 (`main` → `develop`, shared modules to 0.4.0-SNAPSHOT), merged on 04/12 (`develop` commit `7353ac0`)
 - **References:** `PLAN18-11.md` §4–§8, `DECISIONS18-11.md` (ADR-013 to ADR-018), Wiki Planification, Configuration Audits of Iterations 1 and 2
 
 ### 1. Scope
@@ -38,7 +38,7 @@ Use cases of Iteration 3: UC-AAD-03, UC-AAD-04, UC-PHY-02, UC-PHY-03, UC-PAT-02,
 | 11 | Acceptance criteria in specs | Ticked when done | 7 of 7 It3 use cases complete. Still pending from It2: PHY-01 3/4, PHY-05 4/5, PAT-01 5/6 (see F8) | ✓ It3 / ✗ It2 |
 | 12 | Analysis and design diagrams | Analysis, interaction and design diagrams (server and client) | 7 of 7 It3 use cases have them (AAD-04 in `docs/use-cases/diagrams/`, the rest in `docs/diagrams/`). UC-PHY-04 (It2) still has no client design diagrams | ✓ It3 / ✗ It2 |
 | 13 | Issues | Closed, with their boxes ticked | The 7 parent issues (#20, #21, #86, #87, #103, #105, #106) and their server/client sub-issues are closed. #19 and #23 (It2) are closed too | ✓ |
-| 14 | Git Flow back-merge | `main` merged back into `develop` | PR #228 open and approved; build OK with 0.4.0-SNAPSHOT | ✗ Pending merge |
+| 14 | Git Flow back-merge | `main` merged back into `develop` | Done (PR #228, approved by Rafa, merged 04/12); shared modules now 0.4.0-SNAPSHOT | ✓ |
 | 15 | Actual hours | Logged per member | Iteration 2 hours logged on 30/11 (#208). Iteration 3 hours not logged yet | ✗ Pending |
 | 16 | Wiki | Planification §5 matches the release | Showed orders `v1.2.0` and admissions `v1.3.0`. Updated on 04/12 | ✓ Fixed during audit |
 | 17 | Approval of earlier records | It2 audit and End of Elaboration sign-off approved by the team (Meeting #8) | It2 audit still "PENDING APPROVAL"; sign-off approved by 1 of 6 members | ✗ Pending |
@@ -60,7 +60,7 @@ Line coverage: common 82.7%, security 99.6%, catalogue 100%, schedules 99.5%, or
 | F7 | UC-PHY-04 still has no client design class or sequence diagrams (It2 F6). | Add them and link them in the spec. | Antonio | It4 |
 | F8 | Three It2 criteria are still unticked. **PHY-01:** "Specification approved in accordance with team template". **PHY-05:** incident linked to the clinical history (PAT-02 was delivered in It3). **PAT-01:** the patient is informed of a cancellation; since PAT-03, C8 receives the booking events, but the box was not reviewed. | Check each one: tick it if it is met, or write what is missing. | Spec authors | Next meeting |
 | F9 | Actual hours of Iteration 3 not logged. | Each member logs them in `Project_Budget_v2.xlsx`. | All | Next meeting |
-| F10 | The back-merge (PR #228) was not merged when the audit was written. | Merge it. | Patricia | 05/12 |
+| F10 | The back-merge (PR #228) was still open when the audit was first written. | **Done 04/12:** merged (`7353ac0`). | Patricia | 04/12 |
 | F11 | The It2 audit and the End of Elaboration sign-off are not approved by the whole team, as agreed in Meeting #8. | Each member reads and approves the It2 and It3 audits and the sign-off. | All | Next meeting |
 | F12 | No record yet of the Iteration 3 retrospective or of actual vs estimated hours. | Record them in the minutes of the next meeting. | Åsta (minutes) | Next meeting |
 
