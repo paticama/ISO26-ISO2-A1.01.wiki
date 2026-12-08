@@ -284,10 +284,10 @@ To substantiate our engineering traceability, below is the complete trail for **
 - **What I Learned & Improved:** *[To be completed by Alba]*
 
 ### Victoria Rodríguez Álamo
-- **Proposed Individual Grade:** `[X.X / 10]`
+- **Proposed Individual Grade:** `[8,5 / 10]`
 - **Contributions & What I Learned / Improved:**
   - Served as **Wiki maintainer**, **Module Owner of `C4 (sescam-orders)` and `C7 (sescam-diagnostics)`**, and implemented the full RADIT lifecycle (requirements, UML diagrams, server/client slices, and automated tests) for **`UC-ADM-01` (It1)**, **`UC-AAD-05` (It2)**, **`UC-PHY-01` (It2)**, **`UC-PAT-02` (It3)**, and **`UC-AAD-06` (It4, `C10 sescam-analytics v1.0.0`)**, as well as the cross-module C4–C5–C7 integration (`PR #225`), the `WorklistViewController` date-redirect hotfix (`PR #226`), and peer reviews across teammate PRs.
-  - **Key learnings:** Moving out of my comfort zone into a real-world multi-module engineering workflow taught me how strict Git Flow, peer reviews, interface-driven decoupling (`sescam-common`), and audit-first design (`NFR-11`) prevent regressions at scale. I also improved significantly at keeping UML analysis/design diagrams synchronized with actual code, writing thorough unit/MockMvc/integration tests, and diagnosing environment-specific issues (JDK versions, Windows locale bugs, PlantUML sizing).
+  - **Key learnings:** Moving out of my comfort zone into a real-world multi-module engineering workflow taught me how strict Git Flow, peer reviews, and audit-first design prevent regressions at scale. I also improved significantly at keeping UML analysis/design diagrams synchronized with actual code, writing thorough unit/integration tests, and diagnosing environment-specific issues.
 
 ### Rafael Camilo Rubio Quintero
 - **Proposed Individual Grade:** `[X.X / 10]`
