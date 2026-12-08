@@ -216,7 +216,7 @@ With this, I close my last emotional report."*
 ---
 
 #### Åsta Emilie Bergum
-> *" "*
+> *"Fearful - Anxious - Worried: I am feeling a bit better this week, the amount of work has not lessened but i am handling it a bit better. Still i am very worried for the defense and final work as i want it to be good and i want to do good for my group and myself. So far i only have a couple of tasks left for this project that i am waiting to implement and luckily i am not that stressed over that. Things are going according to plan and even though i am worried i am choosing to be hopeful."*
 
 ---
 
@@ -279,8 +279,9 @@ To substantiate our engineering traceability, below is the complete trail for **
 - **What I Learned & Improved:** *[To be completed by Patricia]*
 
 ### Åsta Emilie Bergum
-- **Proposed Individual Grade:** `[X.X / 10]`
-- **What I Learned & Improved:** *[To be completed by Åsta]*
+- **Proposed Individual Grade:** `[7 / 10]`
+- **What I Learned & Improved:**
+  - I have learned more about the working and planning structure for developmental processes, understanding and working with naming conventions for branches, classes, files and iterations. Also applying a planned out structure in practice using modules and usecases.
 
 ### Antonio Natán Fechete Carpea
 - **Proposed Individual Grade:** `[X.X / 10]`
