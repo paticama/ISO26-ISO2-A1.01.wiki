@@ -162,7 +162,7 @@ I feel everything will go alright and we will have great results in this project
 ---
 
 #### Rafael Camilo Rubio Quintero
-> *" "*
+> *"This week has been a great week, as I did many things without the stress of running out of time. The work has progressed as expected, with every team member doing his part in time so I am happy about it. I think that the following weeks are going to be hard as hell, logic and computer architecture are close, but I'll manage. Overall I am in a Good mood so i can't complain much."*
 
 ---
 
@@ -194,7 +194,7 @@ I feel everything will go alright and we will have great results in this project
 ---
 
 #### Rafael Camilo Rubio Quintero
-> *" "*
+> *"This week seems to be a challenge, I feel pressured about having two tests and the exams closing by day after day. About the work, it keeps progressing without inconveniences and looks great to me, we followed the plan from scratch and it came to be a success (i think). My teammates really helped me with my mood, motivating me to keep going up to this point. I hope that the last iteration finishes and we can present the work to finish once and for all."*
 
 ---
 
@@ -290,8 +290,9 @@ To substantiate our engineering traceability, below is the complete trail for **
   - **Key learnings:** Moving out of my comfort zone into a real-world multi-module engineering workflow taught me how strict Git Flow, peer reviews, and audit-first design prevent regressions at scale. I also improved significantly at keeping UML analysis/design diagrams synchronized with actual code, writing thorough unit/integration tests, and diagnosing environment-specific issues.
 
 ### Rafael Camilo Rubio Quintero
-- **Proposed Individual Grade:** `[X.X / 10]`
-- **What I Learned & Improved:** *[To be completed by Rafael]*
+- **Proposed Individual Grade:** `[8,5 / 10]`
+- **What I Learned & Improved:**
+  - I learned how to integrate a AI model in a GitHub Project, I learned how to manage a workflow, I learned about the application of RADIT model to a Project, I have improved in my Project management skills
 
 ---
 
