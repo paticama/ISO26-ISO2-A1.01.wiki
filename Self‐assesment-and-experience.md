@@ -227,8 +227,8 @@ I feel everything will go alright and we will have great results in this project
   - *Iteration 1* (`UC-ADM-01`..`04`, `UC-AAD-01`) closed 5 days behind the original schedule due to restructuring, which was formally logged in the Iteration 1 Configuration Audit.
   - *Iteration 2* (`UC-PHY-01`, `UC-AAD-02`, `UC-AAD-05`, `UC-PHY-05`, `UC-PHY-04`, `UC-PAT-01`) delivered the core clinical workflow and Architectural Baseline (`v0.2.0`), with a 1-day delay. Initial cross-module dependencies used in-memory/no-op stand-ins (`InMemoryPendingOrderGateway`, `InMemoryScheduledProcedureGateway`, no-op event publishers), flagged as **Finding F5** in the Iteration 2 Configuration Audit.
 - **Construction (28/11 – 11/12/2026 — Iterations 3 & 4):**
-  - *Iteration 3* (`UC-AAD-03`, `UC-AAD-04`, `UC-PHY-02`, `UC-PHY-03`, `UC-PAT-02`, `UC-PAT-03`, `UC-PAT-05`) delivered 7 use cases plus real cross-module C4–C5–C7 wiring (**PR `#225`**, replacing stand-ins with `OrderRepositoryPendingOrderGateway`, `BookingScheduledProcedureGateway`, `ExecutionOutcomeListenerImpl`, and `AdmissionsExecutionEventBridge`) and closed with **993 passing tests (0 failures)** and **≥ 80% JaCoCo coverage** across all 12 modules (`v0.3.0`).
-  - *Iteration 4* (`UC-AAD-06`, `UC-ADM-05`, `UC-PAT-04`, `UC-PHY-06`, `UC-PAT-06`) introduced `sescam-analytics` (`C10`) and completed the remaining low-priority reporting and patient-portal use cases (`0.4.0-SNAPSHOT`).
+  - *Iteration 3* (`UC-AAD-03`, `UC-AAD-04`, `UC-PHY-02`, `UC-PHY-03`, `UC-PAT-02`, `UC-PAT-03`, `UC-PAT-05`)
+  - *Iteration 4* (`UC-AAD-06`, `UC-ADM-05`, `UC-PAT-04`, `UC-PHY-06`, `UC-PAT-06`) 
 
 ### 2. Relevant Technical, GitHub & Maven Issues Encountered
 - **JDK 21 vs. JDK 25/27 & ByteBuddy/Mockito Compatibility:** Spring Boot 3.4.0's bundled Mockito/ByteBuddy failed on developers' newer local JDKs unless `-Dnet.bytebuddy.experimental=true` was passed in Maven `argLine`; standardized build verification on **JDK 21** (`It1 F3`, `It2 F9`, `It3 F4`).
