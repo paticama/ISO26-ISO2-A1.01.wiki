@@ -218,6 +218,107 @@ I feel everything will go alright and we will have great results in this project
 
 ---
 
+## Project Diary
+
+### 1. Project Evolution & Major Plan Adjustments
+- **Inception (13/10 – 13/11/2026 — Iteration 0):** Established the 77 Functional Requirements, 23 consolidated Use Cases, initial SCM/SQA plans, `DECISIONS.md` (`ADR-001` to `ADR-012`), and Maven multi-module skeleton (`sescam-parent`).
+- **Mid-Project Restructuring (18/11/2026 — `PLAN18-11.md` & `DECISIONS18-11.md`):** Following early instructor feedback and realizing that per-actor leadership created bottlenecks and inconsistent boundaries, the team replaced actor-based ownership with **module-based ownership** (`ADR-013`), moved patient registration (`UC-AAD-01`) from Admissions (`C5`) to a dedicated `sescam-patients` module (`C6`, `ADR-014`), adopted **interface-driven decoupling** through `sescam-common` and event-driven hand-offs (`ADR-003`, `ADR-014`), and introduced a **12-use-case / 4-iteration execution cadence** with 25% AI safety margins (`ADR-015`–`ADR-018`).
+- **Elaboration (14/11 – 27/11/2026 — Iterations 1 & 2):**
+  - *Iteration 1* (`UC-ADM-01`..`04`, `UC-AAD-01`) closed 5 days behind the original schedule due to restructuring, which was formally logged in the Iteration 1 Configuration Audit.
+  - *Iteration 2* (`UC-PHY-01`, `UC-AAD-02`, `UC-AAD-05`, `UC-PHY-05`, `UC-PHY-04`, `UC-PAT-01`) delivered the core clinical workflow and Architectural Baseline (`v0.2.0`), with a 1-day delay. Initial cross-module dependencies used in-memory/no-op stand-ins (`InMemoryPendingOrderGateway`, `InMemoryScheduledProcedureGateway`, no-op event publishers), flagged as **Finding F5** in the Iteration 2 Configuration Audit.
+- **Construction (28/11 – 11/12/2026 — Iterations 3 & 4):**
+  - *Iteration 3* (`UC-AAD-03`, `UC-AAD-04`, `UC-PHY-02`, `UC-PHY-03`, `UC-PAT-02`, `UC-PAT-03`, `UC-PAT-05`) delivered 7 use cases plus real cross-module C4–C5–C7 wiring (**PR `#225`**, replacing stand-ins with `OrderRepositoryPendingOrderGateway`, `BookingScheduledProcedureGateway`, `ExecutionOutcomeListenerImpl`, and `AdmissionsExecutionEventBridge`) and closed with **993 passing tests (0 failures)** and **≥ 80% JaCoCo coverage** across all 12 modules (`v0.3.0`).
+  - *Iteration 4* (`UC-AAD-06`, `UC-ADM-05`, `UC-PAT-04`, `UC-PHY-06`, `UC-PAT-06`) introduced `sescam-analytics` (`C10`) and completed the remaining low-priority reporting and patient-portal use cases (`0.4.0-SNAPSHOT`).
+
+### 2. Relevant Technical, GitHub & Maven Issues Encountered
+- **JDK 21 vs. JDK 25/27 & ByteBuddy/Mockito Compatibility:** Spring Boot 3.4.0's bundled Mockito/ByteBuddy failed on developers' newer local JDKs unless `-Dnet.bytebuddy.experimental=true` was passed in Maven `argLine`; standardized build verification on **JDK 21** (`It1 F3`, `It2 F9`, `It3 F4`).
+- **Windows Locale Redirect Formatting Bug (`PR #226`):** `WorklistViewControllerTest` failed on Windows (`es_ES` locale) because passing `LocalDate` directly to Spring `RedirectAttributes` formatted it as `12/1/26` instead of ISO-8601 (`2026-12-01`). Fixed via `date.toString()`.
+- **RBAC Interface Duplication (`#181`, `#182`, `#184`):** Two `AccessControlService` interfaces existed in `sescam-common` (`com.sescam.radiodiagnostics.common.security` vs. `es.uclm.esi.sescam.security.api`), and controllers read `X-Actor-Role` headers until SSO integration. Tracked in Configuration Audits for unification.
+- **PlantUML Rendering Limits & Missing PNGs:** Large communication/design diagrams exceeded PlantUML's `4096 px` limit and got cropped (`UC-PAT-02`, `UC-AAD-06`), requiring orthogonal/vertical (`-down->`) layouts and verification of generated `.png` artifacts on every PR.
+- **Git Flow & Versioning Discipline (`It2 F7/F8`, `It3 F1/F2/F3`):** Early branch prefixes (`fix/`, `docs/`, `chore/`) and coordinate-vs-owner tagging deviations were caught by Configuration Audits and corrected with semantic module versioning (`ADR-016`) and strict `feature/` / `hotfix/` conventions.
+
+---
+
+## Group Self-Assessment
+
+> **Proposed Group Grade:** `[X.X / 10]` *(to be agreed and finalized by all 6 team members before 15/12)*
+
+### Justification
+1. **Full Lifecycle & Process Discipline:** Strict adherence to the Unified Process (Inception, Elaboration, Construction, Transition), formal RADIT deliverables per use case, human peer review on every PR (`0` direct commits to `main`/`develop`), and Configuration Audits with explicit follow-up findings after every iteration.
+2. **Modular Architecture & Automated Quality:** Clean 14-module Maven reactor (`sescam-common`, C1–C10, `sescam-server-app`, `sescam-client-app`) decoupled via contracts and domain events (`ADR-003`, `ADR-014`), achieving **> 90% overall test coverage** (well above the 80% SQA target) and **~1,000+ passing automated tests** across unit, MockMvc, client, and end-to-end integration suites.
+3. **Transparency & Recovery:** When early planning fell short, the team restructured (`PLAN18-11.md`), tracked every deviation openly in `Configuration-Audits.md`, and eliminated all critical cross-module stand-ins (`PR #225`).
+
+### End-to-End Traceability Trail (`FR-PHY-01` → `UC-PHY-01` → Release)
+To substantiate our engineering traceability, below is the complete trail for **`FR-PHY-01` (Order & Prescribe Diagnostic Procedure)**:
+1. **Functional Requirement:** `FR-PHY-01`, `FR-PHY-02`, `FR-PHY-03` (prescription from active catalogue, safety constraint validation, and routing to Admissions).
+2. **Use Case Specification:** [`docs/use-cases/UC-PHY-01.md`](https://github.com/paticama/ISO26-ISO2-A1.01/blob/main/docs/use-cases/UC-PHY-01.md) (Main flow + Alternative Flows `4a`, `6a`, `6b`).
+3. **GitHub Issue:** `#19` (*closed* after Iteration 3 cross-module verification).
+4. **Architectural Decisions:** `ADR-001` (Unified Process), `ADR-003` (Interface-Driven Decoupling), `ADR-007` (SSO/EHR Standards), `ADR-014` (Event-driven hand-off), `ADR-016` (Module versioning).
+5. **RADIT Analysis & Design Diagrams:** [`docs/diagrams/UC-PHY-01/`](https://github.com/paticama/ISO26-ISO2-A1.01/tree/main/docs/diagrams/UC-PHY-01) (activity, analysis class, domain class, communication `normal`/`4a`/`6a`/`6b`, server & client design class and sequence diagrams in `.puml` and `.png`).
+6. **Implementation:**
+   - *Contracts:* `sescam-common` (`OrderService`, `CreateOrderDTO`, `OrderResponseDTO`, `OrderCreatedEvent`, `PatientSafetyGateway`, `OrderEventPublisher`, `SafetyAlertException`).
+   - *Domain & Persistence:* `sescam-orders` (`OrderServiceImpl`, `DiagnosticOrder`, `SafetyRules`, `InMemoryOrderRepository`).
+   - *Server & Client:* `OrderRestController`, `OrderWiringConfig` (`sescam-server-app`), and `OrderViewController`, `OrderForm`, `OrderApiClient`, `orders/new.html` (`sescam-client-app`).
+   - *Cross-Module Wiring:* `PR #225` (`OrderRepositoryPendingOrderGateway`, `OrderWiringConfig.orderEventPublisher`) connecting `UC-PHY-01` orders directly into `C5` Admissions (`UC-AAD-05`) and `C7` Diagnostics (`UC-PHY-05`).
+7. **Automated Verification:** 26 unit tests in `sescam-orders`, 7 MockMvc tests in `OrderRestControllerTest`, 22 client tests in `sescam-client-app`, plus end-to-end verification in `ClinicalWorkflowIntegrationTest` (≥ 80% JaCoCo coverage).
+8. **Released Baselines on `main`:** Iteration 2 release (`sescam-orders-v1.0.3`, `sescam-server-app-v0.2.0`, `sescam-client-app-v0.2.0`) and Iteration 3 release (`dd0a83f`, `sescam-orders-v1.2.1`, `sescam-server-app-v0.3.0`, `sescam-client-app-v0.3.0`).
+
+---
+
+## Personal Self-Assessment
+
+### Patricia Camacho Rivallo
+- **Proposed Individual Grade:** `[X.X / 10]`
+- **What I Learned & Improved:** *[To be completed by Patricia]*
+
+### Åsta Emilie Bergum
+- **Proposed Individual Grade:** `[X.X / 10]`
+- **What I Learned & Improved:** *[To be completed by Åsta]*
+
+### Antonio Natán Fechete Carpea
+- **Proposed Individual Grade:** `[X.X / 10]`
+- **What I Learned & Improved:** *[To be completed by Antonio]*
+
+### Alba De La Mata Domínguez
+- **Proposed Individual Grade:** `[X.X / 10]`
+- **What I Learned & Improved:** *[To be completed by Alba]*
+
+### Victoria Rodríguez Álamo
+- **Proposed Individual Grade:** `[X.X / 10]`
+- **Contributions & What I Learned / Improved:**
+  - Served as **Wiki maintainer**, **Module Owner of `C4 (sescam-orders)` and `C7 (sescam-diagnostics)`**, and implemented the full RADIT lifecycle (requirements, UML diagrams, server/client slices, and automated tests) for **`UC-ADM-01` (It1)**, **`UC-AAD-05` (It2)**, **`UC-PHY-01` (It2)**, **`UC-PAT-02` (It3)**, and **`UC-AAD-06` (It4, `C10 sescam-analytics v1.0.0`)**, as well as the cross-module C4–C5–C7 integration (`PR #225`), the `WorklistViewController` date-redirect hotfix (`PR #226`), and peer reviews across teammate PRs.
+  - **Key learnings:** Moving out of my comfort zone into a real-world multi-module engineering workflow taught me how strict Git Flow, peer reviews, interface-driven decoupling (`sescam-common`), and audit-first design (`NFR-11`) prevent regressions at scale. I also improved significantly at keeping UML analysis/design diagrams synchronized with actual code, writing thorough unit/MockMvc/integration tests, and diagnosing environment-specific issues (JDK versions, Windows locale bugs, PlantUML sizing).
+
+### Rafael Camilo Rubio Quintero
+- **Proposed Individual Grade:** `[X.X / 10]`
+- **What I Learned & Improved:** *[To be completed by Rafael]*
+
+---
+
+## Course Evaluation
+
+- **What We Liked:**
+  - Experiencing a realistic software engineering lifecycle (Unified Process, Git Flow, pull-request peer reviews, Configuration Audits, and ISO/IEC 25010–25040 quality metrics) instead of isolated toy assignments.
+  - Honest, actionable feedback from the instructor (even when tough in Week 2/3) that pushed us to reorganize around clean modular contracts (`PLAN18-11.md`) and real traceability.
+- **What We Did Not Like / Challenges:**
+  - The initial learning curve of the project scope, Git Flow + Wiki + Maven multi-module tooling, combined with heavy workload peaks across other third-year subjects, caused high stress during Inception and early Elaboration.
+  - Running a 14-module Spring Boot + JaCoCo + PlantUML pipeline alongside theoretical testing assignments made time management very tight near deadlines.
+- **What We Would Change:**
+  - Provide a concrete, minimal starter template for the multi-module Maven + Git Flow + RADIT diagram workflow from Week 1 so teams spend less time fighting setup/tooling and more time on architecture and testing.
+
+---
+
+## Tips for Next Year's Students
+
+1. **Assign owners by module, not by actor:** Splitting modules cleanly with shared interfaces in a `-common` contract module avoids merge conflicts and duplicated entities.
+2. **Start small, vertical, and end-to-end early:** Implement one complete vertical slice (contracts → service → REST → UI → tests) in Iteration 1 rather than trying to design all 20+ use cases at once.
+3. **Never skip `.png` generation or diagram updates:** Keep PlantUML diagrams synchronized with your code on every PR and check image dimensions (`< 4096 px`) before pushing.
+4. **Automate and enforce peer review + Configuration Audits:** Having a teammate review every PR and auditing tags, versions, and acceptance criteria at the end of each iteration catches bugs early and keeps `main` always releasable.
+5. **Pin your JDK version (e.g., JDK 21) from Day 1:** Make sure everyone on the team builds and runs tests with the exact same Java version to avoid Mockito/ByteBuddy surprises.
+6. **Log hours and diary entries weekly:** Leaving `Project_Budget`, meeting minutes, and self-assessments for the last week creates unnecessary stress—update them at the end of every weekly meeting.
+
+---
+
 <div align="center">
   <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
 </div>
