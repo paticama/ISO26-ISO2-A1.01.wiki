@@ -298,8 +298,8 @@ To substantiate our engineering traceability, below is the complete trail for **
 ## Course Evaluation
 
 - **What We Liked:**
-  - Experiencing a realistic software engineering lifecycle (Unified Process, Git Flow, pull-request peer reviews, Configuration Audits, and ISO/IEC 25010–25040 quality metrics) instead of isolated toy assignments.
-  - Honest, actionable feedback from the instructor (even when tough in Week 2/3) that pushed us to reorganize around clean modular contracts (`PLAN18-11.md`) and real traceability.
+  - Experiencing a realistic software engineering lifecycle instead of isolated toy assignments.
+  - Honest, actionable feedback from the instructor (even when tough) that pushed us to reorganize around clean modular contracts and real traceability.
 - **What We Did Not Like / Challenges:**
   - The initial learning curve of the project scope, Git Flow + Wiki + Maven multi-module tooling, combined with heavy workload peaks across other third-year subjects, caused high stress during Inception and early Elaboration.
   - Running a 14-module Spring Boot + JaCoCo + PlantUML pipeline alongside theoretical testing assignments made time management very tight near deadlines.
@@ -311,11 +311,10 @@ To substantiate our engineering traceability, below is the complete trail for **
 ## Tips for Next Year's Students
 
 1. **Assign owners by module, not by actor:** Splitting modules cleanly with shared interfaces in a `-common` contract module avoids merge conflicts and duplicated entities.
-2. **Start small, vertical, and end-to-end early:** Implement one complete vertical slice (contracts → service → REST → UI → tests) in Iteration 1 rather than trying to design all 20+ use cases at once.
-3. **Never skip `.png` generation or diagram updates:** Keep PlantUML diagrams synchronized with your code on every PR and check image dimensions (`< 4096 px`) before pushing.
-4. **Automate and enforce peer review + Configuration Audits:** Having a teammate review every PR and auditing tags, versions, and acceptance criteria at the end of each iteration catches bugs early and keeps `main` always releasable.
-5. **Pin your JDK version (e.g., JDK 21) from Day 1:** Make sure everyone on the team builds and runs tests with the exact same Java version to avoid Mockito/ByteBuddy surprises.
-6. **Log hours and diary entries weekly:** Leaving `Project_Budget`, meeting minutes, and self-assessments for the last week creates unnecessary stress—update them at the end of every weekly meeting.
+2. **Never skip `.png` generation or diagram updates:** Keep PlantUML diagrams synchronized with your code on every PR and check image dimensions before pushing.
+3. **Automate and enforce peer review + Configuration Audits:** Having a teammate review every PR and auditing tags, versions, and acceptance criteria at the end of each iteration catches bugs early and keeps `main` always releasable.
+4. **Pin your JDK version (e.g., JDK 21) from Day 1:** Make sure everyone on the team builds and runs tests with the exact same Java version to avoid Mockito/ByteBuddy surprises.
+5. **Log hours and diary entries weekly:** Leaving `Project_Budget`, meeting minutes, and self-assessments for the last week creates unnecessary stress—update them at the end of every weekly meeting.
 
 ---
 
