@@ -172,12 +172,44 @@ I feel everything will go alright and we will have great results in this project
 ---
 
 #### Antonio Natán Fechete Carpea
-> *" "*
+> *"I am feeling some pressure regarding this project and as a result of other assignments from other classes, but we are reaching the end, therefore the last steps are finishing the iterations, polishing whatever leftover issues we have, testing... but overall I am feeling quite good for the state of the project, and I feel the results will be excellent. I have nothing special to say compared to last week, but I could say I feel much better than in other weeks during mid term"*
 
 ---
 
 #### Åsta Emilie Bergum
 > *"This week has been a lot, as has every week so far. I have been trying to implement as best as I can for the project, but problems in regards to the testing correlating with the pom.xml has made it hard to know if my implementations are perfect, this makes me feel like i am giving the other people in the group extra work as they have to review my work several times with feedback. Other than that, things are moving forward, I am getting my work done but right now the amount of work (not in regards to this subject but every other subject)  is so much that i feel a bit numb to the overwhelm."*
+
+---
+
+#### Alba de la Mata Domínguez
+> *" "*
+
+---
+
+### Week 07/12/2026 – 13/12/2026
+
+#### Patricia Camacho Rivallo
+> *" "*
+
+---
+
+#### Rafael Camilo Rubio Quintero
+> *" "*
+
+---
+
+#### Victoria Rodríguez Álamo
+> *"This week I feel motivated. Although I'm a little bit stressed with the testing part because I feel a little lost there, I see that the project is well underway and that relaxes me."*
+
+---
+
+#### Antonio Natán Fechete Carpea
+> *" "*
+
+---
+
+#### Åsta Emilie Bergum
+> *" "*
 
 ---
 
