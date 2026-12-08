@@ -199,12 +199,19 @@ I feel everything will go alright and we will have great results in this project
 ---
 
 #### Victoria Rodríguez Álamo
-> *"I'm starting to feel pressured as the final exams start next week and I also have another one this week. It's difficult to balance getting enough sleep with exercising and studying. So I just feel like I need to trust the proccess, listen to my body and go through this stressful part of the course as good as I can. At least the project is going well, we are moving forward as planned and finishing it lifts a weight off my shoulders."*
+> *"As this is the final emotional report of the project, I wanted to take a moment to look back on everything we have been through over these past weeks. Looking back at how insecure, lost, and overwhelmed I felt at the very beginning, and even during the toughest weeks of midterms and reality checks, I feel genuinely proud and relieved to see how far we have come.
+First, I'm very grateful to our teacher, Ismael, for guiding us through this whole process. I'd like to thank him for the honest and direct feedback when we needed a reality check, for his jokes that helped lighten the mood in class, and especially for those moments when he encouraged us and helped us believe we could pull this off.
+Second, I am deeply grateful to my team. No matter how lost, tired, or stressed we were at times, nobody gave up on the project. Everyone kept pushing forward, supporting one another, and working hard until everything started falling into place. I truly couldn't have asked for a better group.
+Finally, I feel very grateful for everything I have learned along the way. Beyond the technical side, this project pushed me out of my comfort zone and taught me how real software engineering teamwork feels. I am taking a lot of valuable lessons and great memories with me from this project."*
 
 ---
 
 #### Antonio Natán Fechete Carpea
-> *" "*
+> *"This week's progress has been steady! We are going so well overall. As a reward, today's meeting was done at a cafeteria near the Plaza Mayor to relax a bit before the stress thats coming from finals
+Anyways, we are close to the end of the project overall, everything seems to be well structured, we will for sure end within the deadline...
+This might be the last report  I do, and I am glad I can write positive comments regarding what we have done. Im pretty grateful for this team and the collective effort done to keep the project afloat.
+It may have been rough to get to this way, but in the end I believe the project's conclusion and final grading will be excellent.
+With this, I close my last emotional report."*
 
 ---
 
