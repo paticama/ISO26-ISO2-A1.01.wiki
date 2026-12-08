@@ -199,7 +199,7 @@ I feel everything will go alright and we will have great results in this project
 ---
 
 #### Victoria Rodríguez Álamo
-> *"This week I feel motivated. Although I'm a little bit stressed with the testing part because I feel a little lost there, I see that the project is well underway and that relaxes me."*
+> *"I'm starting to feel pressured as the final exams start next week and I also have another one this week. It's difficult to balance getting enough sleep with exercising and studying. So I just feel like I need to trust the proccess, listen to my body and go through this stressful part of the course as good as I can. At least the project is going well, we are moving forward as planned and finishing it lifts a weight off my shoulders."*
 
 ---
 
