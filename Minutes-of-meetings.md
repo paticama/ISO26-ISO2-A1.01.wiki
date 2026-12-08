@@ -16,7 +16,7 @@ This section contains the formal minutes for all collaborative sessions conducte
 | [**6**](#meeting-6-restructuring-of-the-project) | **Restructuring of the Project** | 18/11/2026 | 08:50 – 09:45 | Sala Colegio Universitario (ESI) | Closed |
 | [**7**](#meeting-7-iteration-2-and-testing-assignment) | **Iteration 2 and Testing Assignment** | 25/11/2026 | 08:50 – 09:20 | Sala Colegio Universitario (ESI) | Closed |
 | [**8**](#meeting-8-overview-of-progress) | **Overview of Progress** | 02/12/2026 | 09:10 – 09:26 | Sala Colegio Universitario (ESI) | Closed |
-| **9** | *Class Feedback, Project Progress & Theoretical Task Overview* | 08/12/2026 | TBD | Sala Colegio Universitario (ESI) | Scheduled |---
+| [**9**](#meeting-9-final-ordinary-meeting) | **Final Ordinary Meeting** | 08/12/2026 | 09:45 – 10:00 | Dulce Tentación | Closed |
 
 # Meeting #1: Introductory & Project Kick-off
 
@@ -713,6 +713,73 @@ This section contains the formal minutes for all collaborative sessions conducte
 4. Overview of the theoretical task.
 5. Q&A and team reflection.
 6. Emotional report using the Emotions Wheel.
+
+---
+
+---
+
+# Meeting #9: Final Ordinary Meeting
+
+### Overview
+- **Date:** December 8, 2026
+- **Time:** 09:45 – 10:00 (Duration: 15m)
+- **Location:** Dulce Tentación
+- **Status:** Closed
+- **Minute Taker:** Åsta Emilie Bergum (Secretary)
+
+### Attendees (6 / 6 Present)
+- Patricia Camacho Rivallo (Coordinator)
+- Åsta Emilie Bergum (Secretary)
+- Antonio Natán Fechete Carpea
+- Alba De La Mata Domínguez
+- Victoria Rodríguez Álamo
+- Rafael Camilo Rubio Quintero
+
+---
+
+### Agenda
+1. Reflection and discussion of feedback from class.
+2. Current state of the project and progress so far.
+3. Feedback on the tasks and work done so far.
+4. Overview of the theoretical task.
+5. Preparation for the hand-in and expected timeline for the last implementations.
+6. Q&A and team reflection.
+7. Emotional report using the Emotions Wheel.
+
+---
+
+### Topics Discussed
+1. **Final Ordinary Meeting:**
+   * Confirmed this is the final ordinary meeting before submission; no additional meeting will be scheduled unless strongly needed.
+2. **Current State of the Project:**
+   * Reviewed current progress and confirmed everything is going according to plan, with very effective progress over the last week.
+3. **Theoretical Task:**
+   * Reviewed the status of the theoretical/testing assignment and confirmed that **Task 3** must be finished by the end of the week.
+
+---
+
+### Ratified Decisions
+* **No Further Ordinary Meetings:** No additional ordinary meetings before the final hand-in unless strictly necessary.
+* **Theoretical Task 3 Deadline:** Theoretical Task 3 must be completed by the end of the week.
+
+---
+
+### Action Items & Task Delegation
+
+| # | Task / Deliverable | Assignee(s) | Deadline |
+| :-: | :--- | :--- | :---: |
+| 1 | Implement delegated issues and publish the iteration | Patricia Camacho Rivallo | 11/12/2026 |
+| 2 | Implement delegated issues and write meeting notes | Åsta Emilie Bergum | 11/12/2026 |
+| 3 | Implement delegated issues | Antonio Natán Fechete Carpea | 11/12/2026 |
+| 4 | Implement delegated issues | Alba De La Mata Domínguez | 11/12/2026 |
+| 5 | Implement delegated issues and update the Wiki | Victoria Rodríguez Álamo | 11/12/2026 |
+| 6 | Implement delegated issues | Rafael Camilo Rubio Quintero | 11/12/2026 |
+| 7 | Finish Theoretical Task 3 | All team members | End of week |
+
+---
+
+### Errors / Problems Discussed & Fixed
+* None reported during this meeting.
 
 ---
 
