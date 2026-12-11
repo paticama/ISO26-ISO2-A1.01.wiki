@@ -56,7 +56,7 @@ Line coverage: common 82.5%, security 99.6%, catalogue 100%, schedules 99.5%, or
 | F3 | The 8 tags were created by the coordinator again, not by the module owners (It1 F8, It2 F8, It3 F3). | Change the rule in the plan (the coordinator tags the release) or let owners tag the final release. | Team | Before 14/12 |
 | F4 | The build was checked with JDK 27 and `-Dnet.bytebuddy.experimental=true`, not with Java 21 (It2 F9, It3 F4). The POM targets release 21. | Build with JDK 21 before the final release. | All | Before 14/12 |
 | F5 | The old package root `es.uclm.esi.sescam` is down to 29 files (common 10, security 13, server-app 6); it was 36 in It3. client-app no longer uses it. | Move the rest to `com.sescam.radiodiagnostics`. | Antonio (owner of security) | Before 14/12 |
-| F6 | Security bugs #181, #182, #184 and review follow-up #188 are still open after the feature freeze (It3 F6). #191 was closed (#247). | Fix them in Transition; they are fixes, not new use cases. | Team | Before 14/12 |
+| F6 | Security bugs #181, #182, #184 and review follow-up #188 are still open after the feature freeze (It3 F6). #191 was closed (#247). | Fix them in Transition; they are fixes, not new use cases. **11/12:** fixes in review: #252 (#181, #182, #184; ADR-021 proposed) and #253 (#188). | Team | Before 14/12 |
 | F7 | UC-PHY-04 still has no client design class or sequence diagrams (It2 F6, It3 F7). | Add them and link them in the spec. | Antonio | Before 14/12 |
 | F8 | UC-PAT-06 lacks the activity and communication diagrams and the client design diagrams. The three diagrams it has are only `.puml`, with no exported `.png`. Its Analysis and Design boxes are ticked anyway. | Add the missing diagrams, export them as `.png` and link them in the spec. | Åsta | Before 14/12 |
 | F9 | Actual hours of Iteration 4 not logged. | Each member logs them in `Project_Budget_v2.xlsx`. | All | Before 14/12 |
@@ -75,7 +75,7 @@ Line coverage: common 82.5%, security 99.6%, catalogue 100%, schedules 99.5%, or
 | F3 | Module owners create the tags | Not met (F3) |
 | F4 | Build with JDK 21 | Open (F4) |
 | F5 | One Java package root | Improved, 36 → 29 files; open (F5) |
-| F6 | Security bugs and review follow-ups | #191 closed; #181, #182, #184, #188 open (F6) |
+| F6 | Security bugs and review follow-ups | #191 closed; #181, #182, #184, #188 open, fixes in review in #252 and #253 (F6) |
 | F7 | UC-PHY-04 client design diagrams | Open (F7) |
 | F8 | Unticked It2 criteria | PHY-01 and PAT-01 done 07/12 (#231); PHY-05 open (F13) |
 | F9 | Actual hours of Iteration 3 | Done 07/12 (#232) |
