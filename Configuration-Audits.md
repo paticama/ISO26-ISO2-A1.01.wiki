@@ -12,7 +12,7 @@ One configuration audit per iteration release, as the SCM plan says ([Planificat
 - **Actual date:** 11/12/2026
 - **Auditor:** Patricia Camacho Rivallo (coordinator)
 - **Baseline audited:** `main` at commit `069867f` (merge of PR #250, `release/it4`)
-- **Fixes after the release:** back-merge PR #251 (`main` → `develop`, shared modules to 1.0.0-SNAPSHOT), open when this audit was written
+- **Fixes after the release:** back-merge PR #251 (`main` → `develop`, shared modules to 1.0.0-SNAPSHOT), merged on 11/12 (`develop` commit `2641a1b`)
 - **References:** `PLAN18-11.md` §4–§8, `DECISIONS18-11.md` (ADR-013 to ADR-019), Wiki Planification, Configuration Audits of Iterations 1 to 3
 
 ### 1. Scope
@@ -38,7 +38,7 @@ Use cases of Iteration 4: UC-AAD-06, UC-ADM-05, UC-PHY-06, UC-PAT-04, UC-PAT-06.
 | 11 | Acceptance criteria in specs | Ticked when done | 5 of 5 It4 use cases complete. From It2: PHY-01 and PAT-01 complete (#231); PHY-05 still 4/5 (see F13) | ✓ It4 / ✗ It2 |
 | 12 | Analysis and design diagrams | Analysis, interaction and design diagrams (server and client) | AAD-06, ADM-05, PHY-06 and PAT-04 complete. **UC-PAT-06** only has the analysis class, server design class and server sequence diagrams, as `.puml` without `.png` (see F8). UC-PHY-04 (It2) still has no client design diagrams | ✗ Partial |
 | 13 | Issues | Closed, with their boxes ticked | The 5 parent issues (#24, #65, #89, #101, #104) and their sub-issues (#151–#160) are closed. #104 was still open with 2 boxes unticked; ticked and closed on 11/12. #191 and #239 closed | ✓ Fixed during audit |
-| 14 | Git Flow back-merge | `main` merged back into `develop` | PR #251 open (build OK, 1327 tests), needs a peer review | ✗ Pending |
+| 14 | Git Flow back-merge | `main` merged back into `develop` | Done (PR #251, approved by Rafa, merged 11/12); shared modules now 1.0.0-SNAPSHOT | ✓ |
 | 15 | Actual hours | Logged per member | Iteration 3 hours logged on 07/12 (#232). Iteration 4 hours not logged yet | ✗ Pending |
 | 16 | Wiki | Planification §5 matches the release | analytics, orders and communication matched. catalogue 1.0.1 was missing; added on 11/12 (footnote 5) | ✓ Fixed during audit |
 | 17 | Approval of earlier records | It2 and It3 audits approved by the team | Both still "PENDING APPROVAL". Meeting #9 (08/12) did not cover them | ✗ Pending |
@@ -60,7 +60,7 @@ Line coverage: common 82.5%, security 99.6%, catalogue 100%, schedules 99.5%, or
 | F7 | UC-PHY-04 still has no client design class or sequence diagrams (It2 F6, It3 F7). | Add them and link them in the spec. | Antonio | Before 14/12 |
 | F8 | UC-PAT-06 lacks the activity and communication diagrams and the client design diagrams. The three diagrams it has are only `.puml`, with no exported `.png`. Its Analysis and Design boxes are ticked anyway. | Add the missing diagrams, export them as `.png` and link them in the spec. | Åsta | Before 14/12 |
 | F9 | Actual hours of Iteration 4 not logged. | Each member logs them in `Project_Budget_v2.xlsx`. | All | Before 14/12 |
-| F10 | The back-merge (PR #251) is open. | Review and merge it before any other PR into `develop`. | Reviewer: any member | 12/12 |
+| F10 | The back-merge (PR #251) was still open when the audit was first written. | **Done 11/12:** merged (`2641a1b`). | Patricia | 11/12 |
 | F11 | The It2 and It3 audits are still not approved by the team. | Each member reads and approves the It2, It3 and It4 audits. | All | Before 14/12 |
 | F12 | No record of the Iteration 3 or Iteration 4 retrospective, or of actual vs estimated hours, in the minutes. Meeting #9 (08/12) was the last ordinary meeting. | Record them in the final minutes or in the wiki self-assessment. | Åsta (minutes) | Before 14/12 |
 | F13 | UC-PHY-05 criterion "Incident report linked to patient clinical history" is still unticked: incidents are stored and audited, but no clinical history view shows them. | Implement it in Transition, or record it as not delivered in the final audit. | Rafa (PHY-05) | Before 14/12 |
