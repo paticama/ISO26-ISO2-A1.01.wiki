@@ -216,7 +216,7 @@ All modules adhere to **Semantic Versioning (SemVer 2.0.0)**. Since 18/11 (`PLAN
 | Domain Module | Iteration 1 (20/11) | Iteration 2 (27/11) | Iteration 3 (04/12) | Iteration 4 (11/12) |
 | :--- | :---: | :---: | :---: | :---: |
 | `sescam-security` (C1) | `v1.1.0` (`ADM-02`, `ADM-03`) | — | — | — |
-| `sescam-catalogue` (C2) | `v1.0.0` (`ADM-01`) | — | — | — |
+| `sescam-catalogue` (C2) | `v1.0.0` (`ADM-01`) | — | — | `v1.0.1` (`PAT-04`)⁵ |
 | `sescam-schedules` (C3) | — | `v1.0.0` (`AAD-02`) | — | — |
 | `sescam-orders` (C4) | — | ~~`v1.0.0`~~ ~~`v1.0.2`~~ `v1.0.3` (`PHY-01`)¹ | ~~`v1.2.0`~~ `v1.2.1` (`PHY-02`, `PHY-03`)⁴ | `v1.3.0` (`PAT-04`) |
 | `sescam-admissions` (C5) | — | `v1.1.0` (`AAD-05`, `PAT-01`)³ | ~~`v1.3.0`~~ `v1.4.1` (`AAD-03`, `AAD-04`)⁴ | — |
@@ -230,6 +230,7 @@ All modules adhere to **Semantic Versioning (SemVer 2.0.0)**. Since 18/11 (`PLAN
 ² **[Updated 25/11]** UC-PHY-05 was delivered as `v1.0.0` (#176, #177) and patched to `v1.0.1` with the server points of its review (#190, part of #188). UC-PHY-04 still raises the module to `v1.1.0`.
 ³ **[Updated 28/11]** UC-AAD-05 was delivered as `v1.0.0` (#196, #198) and patched to `v1.0.1` with its review follow-ups and the connection with `sescam-patients` (#200, closes #199). UC-PAT-01 raised the module to `v1.1.0` (#201, #202).
 ⁴ **[Updated 04/12]** UC-AAD-04 raised `sescam-admissions` to `v1.3.0` (#210, #211) and UC-AAD-03 to `v1.4.0`, because its review changed C5 interfaces (#216, #217). The connection of C4, C5 and C7 (#225, It2 audit F5) added a patch to both modules: `sescam-orders` `v1.2.1` and `sescam-admissions` `v1.4.1`. See the Configuration Audit of Iteration 3 (F1).
+⁵ **[Updated 11/12]** UC-PAT-04 moved the clinical guidelines into `sescam-catalogue` (#243) and raised it to `v1.0.1` (not in the plan). `sescam-analytics` `v1.0.0` (`AAD-06`) and `v1.1.0` were not tagged on their own; the Iteration 4 release tags `v1.2.0` only. UC-ADM-05 was delivered inside `v1.2.0` (#234, #244). See the Configuration Audit of Iteration 4 (F1).
 
 <details>
 <summary><b>[DEPRECATED] Release calendar until 18/11 (0.x versions)</b></summary>
