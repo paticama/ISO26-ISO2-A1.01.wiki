@@ -189,7 +189,9 @@ I feel everything will go alright and we will have great results in this project
 ### Week 07/12/2026 – 13/12/2026
 
 #### Patricia Camacho Rivallo
-> *" "*
+> *"This week has been pretty tough, as exams are comming up and all assignments have concentrated the last days of the semester (surprising, right?). I am pretty proud of the work that we have done and I cannot feel anything but greatful for my team, altough we started on a pretty low point, we have been able to rise up to the challenge and wrap up everything right.
+
+On a lighter note, I am really looking forward to doing the presentation and go have dinner and celebrate with all my teammates!"*
 
 ---
 
