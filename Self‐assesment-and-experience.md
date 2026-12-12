@@ -279,8 +279,10 @@ To substantiate our engineering traceability, below is the complete trail for **
 ## Personal Self-Assessment
 
 ### Patricia Camacho Rivallo
-- **Proposed Individual Grade:** `[X.X / 10]`
-- **What I Learned & Improved:** *[To be completed by Patricia]*
+- **Proposed Individual Grade:** `[8 / 10]`
+- **What I Learned & Improved:** 
+  - In this project I have learnt how to successfully coordinate a team, how Software engineers usually work on their projects (minute meetings, branching, iterative and incremental mentality...) among many other things.
+
 
 ### Åsta Emilie Bergum
 - **Proposed Individual Grade:** `[7 / 10]`
