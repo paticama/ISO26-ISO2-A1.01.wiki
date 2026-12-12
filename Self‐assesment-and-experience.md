@@ -252,7 +252,7 @@ With this, I close my last emotional report."*
 
 ## Group Self-Assessment
 
-> **Proposed Group Grade:** `[X.X / 10]` *(to be agreed and finalized by all 6 team members before 15/12)*
+> **Proposed Group Grade:** `[8,5 / 10]`
 
 ### Justification
 1. **Full Lifecycle & Process Discipline:** Strict adherence to the Unified Process (Inception, Elaboration, Construction, Transition), formal RADIT deliverables across all **23/23 use cases (77/77 FRs)**, mandatory human peer review on every PR (`0` direct commits to `main`/`develop`), and formal Configuration Audits after every iteration (`It1`–`It4`).
