@@ -734,7 +734,7 @@ This section contains the formal minutes for all collaborative sessions conducte
 - Rafael Camilo Rubio Quintero
 
 <div align="center">
-  <img src="<img width="3840" height="2160" alt="PXL_20261208_092140494" src="https://github.com/user-attachments/assets/2b0b2568-2839-43d7-b4b9-505315536e00" />" alt="Final ordinary meeting at Dulce Tentación (08/12/2026)" width="600" />
+  <img src="https://github.com/user-attachments/assets/2b0b2568-2839-43d7-b4b9-505315536e00" alt="Final ordinary meeting at Dulce Tentación (08/12/2026)" width="550" />
   <br/>
   <sub><i>Final ordinary meeting — Dulce Tentación (08/12/2026)</i></sub>
 </div>
