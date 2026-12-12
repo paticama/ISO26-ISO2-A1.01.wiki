@@ -33,8 +33,7 @@
 | **`UC-PAT-04`** | `FR-PAT-16`..`19` | 4 | `sescam-orders` (`C4`, `v1.3.0`) + `C2` (`v1.0.1`) | `#101` | `PatientFollowUpServiceImpl`, `ClinicalGuidelineService` (`C2`), `PatientFollowUpRestController`, `PatientFollowUpViewController` (+ `#249` C5 link) | Released |
 | **`UC-PAT-06`** | `FR-PAT-15` | 4 | `sescam-communication` (`C8`, `v1.2.0`) | `#104` | `SatisfactionSurveyServiceImpl`, `SatisfactionSurveyRestController`, `SatisfactionSurveyViewController` | Released |
 
-> **Summary:** **23 / 23 Use Cases (100%)** and **77 / 77 Functional Requirements (100%)** are implemented, verified with automated tests, and released on `main` (`v1.0.1`).  
-> *Note on Authentication/Login:* Corporate SSO login is delegated to external actor `C9` (`UC-ADM-04`, `ADR-021`); no separate Login UC is part of the 23-UC scope. Unified RBAC against real C1 user accounts was completed in `PR #252` (`sescam-security v1.2.0`, `ADR-021`).
+> **Summary:** **23 / 23 Use Cases (100%)** and **77 / 77 Functional Requirements (100%)** are implemented, verified with automated tests, and released on `main` (`v1.0.1`).
 
 ---
 
