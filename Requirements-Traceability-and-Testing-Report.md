@@ -76,3 +76,7 @@ All domain modules depend **only** on `sescam-common` (`ADR-003`). Cross-module 
 | **C7 (`sescam-diagnostics`)** — Owner: Victoria | **C4 (`orders`)**, **C5 (`admissions`)**, **C8 (`communication`)**, **C9 (`integration`)** | Booked procedures enriched with C4 metadata (`BookingScheduledProcedureGateway`, `PR #225`), execution outcomes back to C4/C5 (`ExecutionOutcomeListener`), report notifications (C8), PACS/FHIR ports (C9). |
 | **C8 (`sescam-communication`)** — Owner: Alba | **C5 (`admissions`)**, **C7 (`diagnostics`)** | Subscribes to booking & report availability events; links patient incidents to appointments/procedures (`PatientCareItemGatewayAdapter`). |
 | **C10 (`sescam-analytics`)** — Owner: Alba | **C1 (`security`)**, **C3 (`schedules`)**, **C4 (`orders`)**, **C5 (`admissions`)** | Read-only operational reports (`UC-AAD-06`), audit-trail usage statistics (`UC-ADM-05`, `ADR-020`), and physician order metrics (`UC-PHY-06`). |
+
+<div align="center">
+  <sub>Software Engineering II • Superior School of Informatics (ESI) • University of Castilla-La Mancha (UCLM)</sub>
+</div>
