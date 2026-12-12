@@ -64,12 +64,11 @@ Navigate through the official pages of our project:
 * **[Minutes-of-meetings](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Minutes-of-meetings):** Chronological log of weekly coordination sessions, ratified decisions, and task delegations.
 * **[Templates](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Templates):** Standardized project templates for meeting minutes, use cases, and team check-ins.
 * **[Requirements-and-Use-Cases](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Requirements-and-Use-Cases):** Functional requirements inventory, prioritization criteria, and formal use case specifications.
+* **[Requirements-Traceability-and-Testing-Report](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Requirements-Traceability-and-Testing-Report):** Full 23-UC / 77-FR traceability matrix (with Issue links), 13-module Surefire & JaCoCo coverage report, and complete module dependency map.
 * **[Planification](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Planification):** RADIT effort estimation, project schedule, and milestone delivery calendar.
 * **[Decisions](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Decisions):** Architectural decision records (ADRs) governing the client-server multi-module architecture.
 * **[Configuration-Audits](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Configuration-Audits):** Configuration audit of each iteration release: versions, tags, build, findings and actions.
-* **[Self-assesment-and-experience](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Self-assesment-and-experience):** Individual self-appraisals and critical reflections on engineering performance.
-
----
+* **[Self-assesment-and-experience](https://github.com/paticama/ISO26-ISO2-A1.01/wiki/Self-assesment-and-experience):** Project diary, group & individual self-assessments, course evaluation, tips for future students, and weekly emotional reports.
 
 ---
 
