@@ -1,7 +1,6 @@
 # Requirements Traceability Matrix & Testing Report (v1.0.1)
 
 **Project:** SESCAM Comprehensive Radiodiagnostics and Medical Imaging Management System (`ISO26-ISO2-A1.01`)  
-**Baseline Verified:** `main` (`5ab5b5f`, Release `v1.0.1` — 12/12/2026)  
 **Scope:** All **23 Use Cases** realizing all **77 Functional Requirements** across **10 domain modules (`C1`–`C10`)**, `sescam-common`, `sescam-server-app`, and `sescam-client-app`.
 
 ---
