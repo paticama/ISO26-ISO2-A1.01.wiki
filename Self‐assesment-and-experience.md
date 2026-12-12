@@ -290,8 +290,10 @@ To substantiate our engineering traceability, below is the complete trail for **
   - I have learned more about the working and planning structure for developmental processes, understanding and working with naming conventions for branches, classes, files and iterations. Also applying a planned out structure in practice using modules and usecases.
 
 ### Antonio Natán Fechete Carpea
-- **Proposed Individual Grade:** `[X.X / 10]`
-- **What I Learned & Improved:** *[To be completed by Antonio]*
+- **Proposed Individual Grade:** `[8.75 / 10]`
+- **What I Learned & Improved:**
+  - I have learned how to properly manage Github repositories with standard software engineering methodologies and conventions, have learnt how to integrate agentic-powered development (Terminal based agents, git commands automations, bulk tasks to agent) to optimize the time I spend on tasks while maintaining good results, and learnt how to handle bigger projects managed by multiple people, where such knowledge may be used in other courses and future careers. 
+
 
 ### Alba De La Mata Domínguez
 - **Proposed Individual Grade:** `[X.X / 10]`
