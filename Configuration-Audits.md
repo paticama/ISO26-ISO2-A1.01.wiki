@@ -4,6 +4,169 @@ One configuration audit per iteration release, as the SCM plan says ([Planificat
 
 ---
 
+## Transition (release 1.0.1, audited 12/12)
+
+> **Status: PENDING APPROVAL** by the team. The actions, owners and dates in §3 are proposals.
+
+- **Planned date:** 14/12/2026 (final delivery)
+- **Audit date:** 12/12/2026
+- **Auditor:** Patricia Camacho Rivallo (coordinator), with AI assistance
+- **Baseline audited:** `main` at `5ab5b5f` (hotfix 1.0.1, PR #267). `develop` at `fb48115` was also checked.
+- **References:** `PLAN18-11.md`, `DECISIONS18-11.md`, Wiki Planification, Configuration Audits of Iterations 1 to 4
+- **Related:** ISO/IEC 25040 evaluation of the same baseline (#265)
+
+### 1. Scope
+
+The audit checks that the Transition release matches the plan: versions, tags, branches and PRs, build and tests, specifications, issues and documentation. It also follows up the findings of Iteration 4.
+
+Main PRs: release 1.0.0 (#254), security fixes (#252, #253), hotfix 1.0.1 (#267), back-merges (#251, #266, #268), and after the release #269 to #275.
+
+### 2. Results
+
+| # | Check | Expected | Found | Result |
+|---|-------|----------|-------|--------|
+| 1 | Release date | 14/12 | 1.0.0 merged on 12/12 (#254), hotfix 1.0.1 the same day (#267) | ✓ Early |
+| 2 | Version 1.0.0 builds from a clean machine | Yes | No: `server-app` depended on old module versions. Fixed in 1.0.1 | ✗ Fixed by hotfix |
+| 3 | Versions | parent, common, server-app, client-app at the final version | 1.0.1. security 1.2.0, catalogue 1.1.0 and schedules 1.1.0 also changed in Transition | ✓ |
+| 4 | Tags | One tag per module version | 7 tags on `57eeeb0`, 4 tags `v1.0.1` on `5ab5b5f` | ✓ |
+| 5 | Build of `main` | `mvn clean verify` passes with JDK 21 | JDK 21.0.12, empty Maven repository: BUILD SUCCESS | ✓ |
+| 6 | Tests | All pass | `main`: 1356 tests, 0 failures. `develop`: 1364, 0 failures | ✓ |
+| 7 | Coverage | ≥ 80% per module | 84.1% (common) to 100% (catalogue) | ✓ |
+| 8 | `main` has the final product | Fixes and documents of Transition are released | `develop` is ahead: #269 to #275 are not in `main`, but have the same version 1.0.1 | ✗ Pending |
+| 9 | One Java package root | No `es.uclm` | Fixed on `develop` (#270). `main` still has 44 Java files with `es.uclm`, two main classes, and the roles API of UC-ADM-02 does not load | ✗ on `main` |
+| 10 | Peer review | Every merged PR approved by another member | #251 to #254 and #266 to #275: all approved by another member | ✓ |
+| 11 | Branch names | `feature/<module>-<version>-<UC>-…`, `release/*`, `hotfix/*` | Also `chore/` and `docs/`, and `feature/` branches without module or version | ✗ Partial |
+| 12 | Back-merge | `main` merged into `develop` | Done (#266, #268) | ✓ |
+| 13 | Acceptance criteria | All ticked | All ticked except one of UC-PHY-05, recorded as not delivered (#261) | ✗ 1 open |
+| 14 | Diagrams | `.puml` and `.png` for each use case | UC-PHY-04 and UC-PAT-06 completed (#271, #272). UC-AAD-01, AAD-02, ADM-02, ADM-04 and PAT-03 have no `.png` of their analysis and design diagrams | ✗ Partial |
+| 15 | Decisions | All ADRs approved | ADR-021 is still PROPOSED, although its code is released | ✗ Pending |
+| 16 | Actual hours | Logged per member | Iteration 4 and Transition are empty in `Project_Budget_v2.xlsx` | ✗ Pending |
+| 17 | Retrospectives and self-assessment | It3 and It4 retrospectives, six final entries | No retrospective records. One field of Alba's entry is empty | ✗ Pending |
+| 18 | User manual | In the repository | PR #276 open, waiting for review | ✗ Pending |
+| 19 | Traceability report | Matches the release | It gives It4 test numbers and says all 77 FRs are implemented and verified; see check 13 and the ISO evaluation | ✗ Out of date |
+| 20 | Approval of earlier records | It2, It3, It4 approved | All three still PENDING APPROVAL. The End of Elaboration SCM review on the wiki has 1 of 6 approvals | ✗ Pending |
+
+### 3. Findings and actions
+
+| Id | Finding | Action | Who | When |
+|----|---------|--------|-----|------|
+| F1 | `develop` has changes that are not in `main`, with the same version 1.0.1. | Release them before delivery, with a new version (by SemVer at least client-app 1.1.0, because #269 and #275 add features), PR to `main`, tags and back-merge. | Patricia | 14/12 |
+| F2 | The ISO evaluation found that patient safety constraints are never checked in the running system (empty gateway). | Fix it, or record it as not delivered and correct UC-PHY-01, UC-PHY-02 and the traceability report. | Victoria | 14/12 |
+| F3 | ADR-021 is not approved. | Team approves or changes it. | Team | 14/12 |
+| F4 | Branch prefixes `docs/` and `chore/` are used but not in the plan (open since It2). | Add them to the plan. | Team | 14/12 |
+| F5 | The coordinator created all the tags; the plan says module owners (open since It1). | Change the rule in the plan. | Team | 14/12 |
+| F6 | Missing `.png` diagrams (check 14). | Export them. | Owner of each use case | 14/12 |
+| F7 | Hours not logged (#262). | Each member logs them. | All | 14/12 |
+| F8 | Retrospectives and self-assessment incomplete (#263). | Record them. | All | 14/12 |
+| F9 | Audits not approved (#256). | Each member reads and approves. | All | 14/12 |
+| F10 | User manual not merged (#264). | Review and merge #276. | Team | 14/12 |
+| F11 | Traceability and testing report is out of date. | Update the numbers and the open items. | Victoria (wiki) | 14/12 |
+| F12 | #257 (JDK 21) is done but still open. | Close it. | Patricia | 14/12 |
+
+### 4. Follow-up of Iteration 4 findings
+
+| It4 | Subject | Status |
+|-----|---------|--------|
+| F1 | catalogue 1.0.1 not in the plan | Done |
+| F2 | Branch names | Open (F4) |
+| F3 | Module owners create the tags | Open (F5) |
+| F4 | Build with JDK 21 | Done |
+| F5 | One package root | Done on `develop`, not released (F1) |
+| F6 | Security bugs #181, #182, #184, #188 | Closed (#252, #253); ADR-021 not approved (F3) |
+| F7 | UC-PHY-04 diagrams | Done (#271) |
+| F8 | UC-PAT-06 diagrams | Done (#272) |
+| F9 | Hours | Open (F7) |
+| F10 | Back-merge of It4 | Done |
+| F11 | Approval of audits | Open (F9) |
+| F12 | Retrospectives | Open (F8) |
+| F13 | UC-PHY-05 criterion | Recorded as not delivered (#261) |
+| F14 | Issue #104 | Done |
+
+### 5. Baseline: tags of Transition
+
+- On `57eeeb0`: `sescam-parent-v1.0.0`, `sescam-common-v1.0.0`, `sescam-server-app-v1.0.0`, `sescam-client-app-v1.0.0`, `sescam-security-v1.2.0`, `sescam-catalogue-v1.1.0`, `sescam-schedules-v1.1.0`
+- On `5ab5b5f`: `sescam-parent-v1.0.1`, `sescam-common-v1.0.1`, `sescam-server-app-v1.0.1`, `sescam-client-app-v1.0.1`
+
+Unchanged modules keep their tags: orders 1.3.0, admissions 1.4.1, patients 1.0.0, diagnostics 1.2.0, communication 1.2.0, integration 1.0.0, analytics 1.2.0.
+
+### 6. Conclusion
+
+**Not ready to close.** The released code builds with JDK 21, all tests pass and every module meets the coverage target. Before delivery the team must release what is on `develop` (F1), decide about the safety check (F2) and ADR-021 (F3), and complete the records (F7 to F10).
+
+---
+
+## ISO/IEC 25040 Quality Evaluation — End of Transition (12/12)
+
+> **Status: PENDING APPROVAL** by the team.
+
+### 1. Establish the evaluation requirements
+
+- **Purpose:** decide if the final product meets the quality targets of the SQA plan.
+- **Product:** the 14 Maven projects (parent and 13 modules). `main` `5ab5b5f` (1.0.1) was built; `develop` `fb48115` was built, run and inspected.
+- **Quality model:** ISO/IEC 25010:2023, with the characteristics, weights and targets of Planification §7.2 and §7.3.
+
+### 2. Specify the evaluation
+
+Each characteristic gets one result: **Met** (all its targets reached), **Partially met** (some reached) or **Not met** (the main target is not reached in the running system). No numeric score is calculated, because the plan does not define one.
+
+### 3. Design the evaluation
+
+- Build and tests: `mvn clean verify`, JDK 21.0.12, empty Maven repository.
+- Coverage: JaCoCo line coverage per module.
+- Code inspection: role checks, audit calls, safety wiring, storage.
+- Live checks: HTTP requests to the server, and the web client in a browser at desktop and mobile size.
+
+Limits: inspection was not exhaustive; no load, availability, accessibility or penetration tests; no real devices or real external systems.
+
+### 4. Execute the evaluation
+
+| Characteristic (weight) | Target | Evidence | Result |
+|---|---|---|:---:|
+| **Safety (30%)** | 100% of examination safety constraints checked | The rules exist and are unit-tested (`SafetyRules`; consent and contrast data in `ExecutionRules`). But the server wires `NoOpPatientSafetyGateway`, the only implementation, which always returns no constraints. So allergy, renal, pregnancy and implant alerts can never appear. Live: a contrast CT order was accepted for a patient id that does not exist. | **Not met** |
+| **Security (25%)** | 100% of clinical accesses and report changes audited | Services audit their actions, but order status changes that come from events (booked, cancelled, executed, report available) are saved without an audit entry in C4 (`OrderTrackingServiceImpl.apply`). | **Partially met** |
+| | 100% role checks on the API | Roles are now read from C1 (ADR-021). `GET /api/v1/orders/exam-types` answers without any identity. The user id comes from a header that the server trusts: there is no login, so anyone can act as another user. | |
+| **Functional suitability (20%)** | 100% of acceptance tests pass at release | All 1356 (`main`) and 1364 (`develop`) tests pass. These are unit and web-layer tests; there is no separate acceptance suite. One criterion of UC-PHY-05 is not delivered, and the safety step of UC-PHY-01/02 has no data. | **Partially met** |
+| **Compatibility (10%)** | ≥ 80% of external adapter tests pass | 45 tests of `sescam-integration` pass. The external systems (HL7, FHIR, DICOM, SSO) are simulated. | **Met** (simulated) |
+| **Maintainability (10%)** | ≥ 80% line coverage | 84.1% to 100% in all modules. Domain modules depend only on `sescam-common`. | **Met** |
+| **Flexibility (5%)** | 3 of 3: desktop, web, mobile | One responsive web client. Start page and order form fit at 375 px. The bookings page is wider than the screen (tables). Checked by browser emulation only. | **Met** (with observation) |
+
+**Other requirements** (not in the target table):
+
+| Requirement | Finding |
+|---|---|
+| Reliability (NFR-02, NFR-03) | All data is stored in memory (no database): it is lost when the server restarts. Availability was not measured. |
+| Performance (NFR-04, NFR-05) | Not measured. |
+| Accessibility (NFR-07, WCAG 2.1 AA) | Not evaluated. The two forms checked have labels on all fields. |
+| Encryption (NFR-08) | No TLS and no encryption at rest. |
+| Signature (NFR-10) | The "digital signature" of a report is a text field that the user types. |
+| Traceability of NFRs | Planification §7.2 cites NFR numbers that do not match the list in Requirements §4.1 (for example, Safety cites NFR-05, which is capacity). Safety has no NFR in the list. |
+
+### 5. Conclude the evaluation
+
+| Result | Characteristics | Total weight |
+|---|---|---:|
+| Met | Compatibility, Maintainability, Flexibility | 25% |
+| Partially met | Security, Functional suitability | 45% |
+| Not met | Safety | 30% |
+
+**Decision: NOT PASSED for clinical use.** The product is a sound academic prototype (modular design, high coverage, all tests pass), but the most important characteristic of the plan, Safety, does not work in the running system.
+
+This is stricter than the End of Elaboration evaluation, which marked Safety as met because the rules were tested and the external data source was still to be connected. It was never connected.
+
+**Improvement actions (PDCA):**
+
+| Priority | Action | Owner |
+|---|---|---|
+| 1 | Give the safety gateway real data (simulated EHR in C9 or patient data in C6), with an integration test in `server-app` | Victoria, Antonio |
+| 2 | Audit order status changes that come from events | Victoria |
+| 3 | Require a role for the exam types endpoint | Victoria |
+| 4 | Fix the NFR numbers in Planification §7.2 and add a safety NFR | Patricia |
+| 5 | Record as future work: SSO login, database, TLS and encryption, digital signature, performance and accessibility tests | Team |
+
+Actions 1 to 4 are small enough for a fix release before 14/12. If they are not done, record them as known limitations.
+
+---
+
 ## Iteration 4 (release of 11/12, audited 11/12)
 
 > **Status: PENDING APPROVAL** by the team. The actions, owners and dates in §3 are proposals.
