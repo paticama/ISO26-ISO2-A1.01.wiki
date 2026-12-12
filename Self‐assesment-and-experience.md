@@ -328,7 +328,7 @@ To substantiate our engineering traceability, below is the complete trail for **
 3. **Automate and enforce peer review + Configuration Audits:** Having a teammate review every PR and auditing tags, versions, and acceptance criteria at the end of each iteration catches bugs early and keeps `main` always releasable.
 4. **Pin your JDK version (e.g., JDK 21) from Day 1:** Make sure everyone on the team builds and runs tests with the exact same Java version to avoid Mockito/ByteBuddy surprises.
 5. **Log hours and diary entries weekly:** Leaving `Project_Budget`, meeting minutes, and self-assessments for the last week creates unnecessary stress—update them at the end of every weekly meeting.
-
+6. **Be careful with GitHub Flow** Branches can go out of control easily, it is fundamental to be mindful and establish correct branching rules from the start of the project
 ---
 
 <div align="center">
