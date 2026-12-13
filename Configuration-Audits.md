@@ -93,6 +93,20 @@ Unchanged modules keep their tags: orders 1.3.0, admissions 1.4.1, patients 1.0.
 
 **Not ready to close.** The released code builds with JDK 21, all tests pass and every module meets the coverage target. Before delivery the team must release what is on `develop` (F1), decide about the safety check (F2) and ADR-021 (F3), and complete the records (F7 to F10).
 
+### 7. Follow-up after the audit (13/12)
+
+Added after the approval; the results above describe release 1.0.1 and are not changed.
+
+| Id | Subject | Status |
+|----|---------|--------|
+| F1 | `develop` not released | Done: release 1.1.0 (#279), then 1.1.1 (#283) with the fix of #281. Back-merges #280 and #284; `develop` and `main` have the same content |
+| F2 | Patient safety check | Fixed (#277), released in 1.1.0 |
+| F10 | User manual | Merged (#276), released in 1.1.0 |
+
+Tags on `5bf1da1`: `sescam-parent-v1.1.0`, `sescam-common-v1.1.0`, `sescam-server-app-v1.1.0`, `sescam-client-app-v1.1.0`, `sescam-security-v1.2.1`. Tags on `4199dcd`: `sescam-parent-v1.1.1`, `sescam-common-v1.1.1`, `sescam-server-app-v1.1.1`, `sescam-client-app-v1.1.1`.
+
+1.1.0 and 1.1.1 were built with an empty Maven repository (1373 tests in 1.1.1, 0 failures) on JDK 27, not on JDK 21.
+
 ---
 
 ## ISO/IEC 25040 Quality Evaluation — End of Transition (12/12)

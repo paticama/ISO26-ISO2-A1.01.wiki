@@ -213,9 +213,9 @@ Effort is estimated per use case across all disciplines of the **RADIT** lifecyc
 
 All modules adhere to **Semantic Versioning (SemVer 2.0.0)**. Since 18/11 (`PLAN18-11.md` §5), every use case raises the version of one domain module: `v1.0.0` with its first use case, then one minor version per use case. `sescam-parent`, `sescam-common`, `sescam-server-app` and `sescam-client-app` go up once per iteration (`v0.1.0` … `v0.4.0`) and reach `v1.0.0` at the final release:
 
-| Domain Module | Iteration 1 (20/11) | Iteration 2 (27/11) | Iteration 3 (04/12) | Iteration 4 (11/12) | Transition (12/12)⁶ |
+| Domain Module | Iteration 1 (20/11) | Iteration 2 (27/11) | Iteration 3 (04/12) | Iteration 4 (11/12) | Transition (12/12 – 13/12)⁶ ⁷ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `sescam-security` (C1) | `v1.1.0` (`ADM-02`, `ADM-03`) | — | — | — | `v1.2.0` (#181, #182, #184)⁶ |
+| `sescam-security` (C1) | `v1.1.0` (`ADM-02`, `ADM-03`) | — | — | — | ~~`v1.2.0`~~ `v1.2.1` (#181, #182, #184)⁶ ⁷ |
 | `sescam-catalogue` (C2) | `v1.0.0` (`ADM-01`) | — | — | `v1.0.1` (`PAT-04`)⁵ | `v1.1.0` (#252)⁶ |
 | `sescam-schedules` (C3) | — | `v1.0.0` (`AAD-02`) | — | — | `v1.1.0` (#252)⁶ |
 | `sescam-orders` (C4) | — | ~~`v1.0.0`~~ ~~`v1.0.2`~~ `v1.0.3` (`PHY-01`)¹ | ~~`v1.2.0`~~ `v1.2.1` (`PHY-02`, `PHY-03`)⁴ | `v1.3.0` (`PAT-04`) | — |
@@ -232,6 +232,7 @@ All modules adhere to **Semantic Versioning (SemVer 2.0.0)**. Since 18/11 (`PLAN
 ⁴ **[Updated 04/12]** UC-AAD-04 raised `sescam-admissions` to `v1.3.0` (#210, #211) and UC-AAD-03 to `v1.4.0`, because its review changed C5 interfaces (#216, #217). The connection of C4, C5 and C7 (#225, It2 audit F5) added a patch to both modules: `sescam-orders` `v1.2.1` and `sescam-admissions` `v1.4.1`. See the Configuration Audit of Iteration 3 (F1).
 ⁵ **[Updated 11/12]** UC-PAT-04 moved the clinical guidelines into `sescam-catalogue` (#243) and raised it to `v1.0.1` (not in the plan). `sescam-analytics` `v1.0.0` (`AAD-06`) and `v1.1.0` were not tagged on their own; the Iteration 4 release tags `v1.2.0` only. UC-ADM-05 was delivered inside `v1.2.0` (#234, #244). See the Configuration Audit of Iteration 4 (F1).
 ⁶ **[Updated 12/12]** Final release (PR #254, `main` `57eeeb0`), done on 12/12 instead of 14/12. `sescam-parent`, `sescam-common`, `sescam-server-app` and `sescam-client-app` reach `v1.0.0`. C1 now decides every role check (#252, closes #181, #182, #184; ADR-021 still proposed), which raises `sescam-security` to `v1.2.0` and `sescam-catalogue` and `sescam-schedules` to `v1.1.0`. The other modules keep their last tag. See issue #255.
+⁷ **[Updated 13/12]** The final version of `sescam-parent`, `sescam-common`, `sescam-server-app` and `sescam-client-app` is `v1.1.1`, not `v1.0.0`. `v1.0.1` (#267) fixed the build on a clean machine. `v1.1.0` (#279) released what was still only on `develop` (web client start page and layout, one Java package root, patient safety check, user manual) and raised `sescam-security` to `v1.2.1`. `v1.1.1` (#283) fixed the 400 error on wrong filter values (#281).
 
 <details>
 <summary><b>[DEPRECATED] Release calendar until 18/11 (0.x versions)</b></summary>
