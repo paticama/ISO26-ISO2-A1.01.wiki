@@ -169,7 +169,7 @@ Actions 1 to 4 are small enough for a fix release before 14/12. If they are not 
 
 ## Iteration 4 (release of 11/12, audited 11/12)
 
-> **Status: PENDING APPROVAL** by the team. The actions, owners and dates in §3 are proposals.
+> **Status: APPROVED** by the team (13/12).
 
 - **Planned date:** 11/12/2026 (end of Iteration 4, feature freeze)
 - **Actual date:** 11/12/2026
@@ -269,7 +269,7 @@ The Iteration 4 baseline is in `main` with its tags, on the planned date. All fi
 
 ## Iteration 3 (release of 04/12, audited 04/12)
 
-> **Status: PENDING APPROVAL** by the team. The actions, owners and dates in §3 are proposals.
+> **Status: APPROVED** by the team (13/12).
 
 - **Planned date:** 04/12/2026 (end of Iteration 3)
 - **Actual date:** 04/12/2026
@@ -369,7 +369,7 @@ The Iteration 3 baseline is in `main` with its tags, on the planned date. The se
 
 ## Iteration 2 (release of 27/11, audited 28/11)
 
-> **Status: PENDING APPROVAL** by the team. The actions, owners and dates in §3 are proposals.
+> **Status: APPROVED** by the team (13/12).
 
 - **Planned date:** 27/11/2026 (end of Iteration 2)
 - **Actual date:** 28/11/2026
