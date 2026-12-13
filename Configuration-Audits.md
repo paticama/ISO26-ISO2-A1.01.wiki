@@ -6,7 +6,7 @@ One configuration audit per iteration release, as the SCM plan says ([Planificat
 
 ## Transition (release 1.0.1, audited 12/12)
 
-> **Status: PENDING APPROVAL** by the team. The actions, owners and dates in §3 are proposals.
+> **Status: APPROVED** by the team (13/12).
 
 - **Planned date:** 14/12/2026 (final delivery)
 - **Audit date:** 12/12/2026
@@ -97,7 +97,7 @@ Unchanged modules keep their tags: orders 1.3.0, admissions 1.4.1, patients 1.0.
 
 ## ISO/IEC 25040 Quality Evaluation — End of Transition (12/12)
 
-> **Status: PENDING APPROVAL** by the team.
+> **Status: APPROVED** by the team (13/12).
 
 ### 1. Establish the evaluation requirements
 
