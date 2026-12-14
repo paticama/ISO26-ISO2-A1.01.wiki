@@ -182,7 +182,7 @@ I feel everything will go alright and we will have great results in this project
 ---
 
 #### Alba de la Mata Domínguez
-> *" "*
+> *"It is great to see how the work is progressing and to observe that our coordination is steadily improving. Even so, this does not eliminate the stress I have felt in ensuring that every aspect or module of the project under my responsibility is correct. I hope we can complete the project on time and without any setbacks that might delay our progress."*
 
 ---
 
@@ -221,7 +221,7 @@ With this, I close my last emotional report."*
 ---
 
 #### Alba de la Mata Domínguez
-> *" "*
+> *"This week has, without a doubt, been a breath of fresh air. I’m not entirely sure how to describe how I feel about the project right now. On a personal level, my studies have been quite a challenge, but I’m glad I was able to contribute to the team and feel that I’ve truly done a good job. I’m pleased to have been part of the development of this project, and, honestly, I couldn’t have asked for better teammates. This course has, without question, been an emotional rollercoaster, but it has been well worth it."*
 
 ---
 
@@ -283,7 +283,6 @@ To substantiate our engineering traceability, below is the complete trail for **
 - **What I Learned & Improved:** 
   - In this project I have learnt how to successfully coordinate a team, how Software engineers usually work on their projects (minute meetings, branching, iterative and incremental mentality...) among many other things.
 
-
 ### Åsta Emilie Bergum
 - **Proposed Individual Grade:** `[7 / 10]`
 - **What I Learned & Improved:**
@@ -294,10 +293,13 @@ To substantiate our engineering traceability, below is the complete trail for **
 - **What I Learned & Improved:**
   - I have learned how to properly manage Github repositories with standard software engineering methodologies and conventions, have learnt how to integrate agentic-powered development (Terminal based agents, git commands automations, bulk tasks to agent) to optimize the time I spend on tasks while maintaining good results, and learnt how to handle bigger projects managed by multiple people, where such knowledge may be used in other courses and future careers. 
 
-
 ### Alba De La Mata Domínguez
-- **Proposed Individual Grade:** `[X.X / 10]`
-- **What I Learned & Improved:** *[To be completed by Alba]*
+- **Proposed Individual Grade:** `[8 / 10]`
+- **What I Learned & Improved:**
+  - Through this project, I have discovered what it truly means to work as part of a coordinated team. It is impressive to see how we managed to steer the project back on track after encountering various setbacks: we corrected our decisions and learned from what wasn’t working, allowing us to develop a new approach toward a solution. It has been highly rewarding to see us successfully complete each iteration; by breaking the project down into smaller components, we were able to make steady, step-by-step progress until we reached the final result, which integrates all the elements.
+I have come to see that mistakes are, quite simply, another starting point for moving toward a better solution(something that, in fact, is very difficult to perceive most of the time.).
+It has also been significant to observe how the proper use of an agent, tailored to a specific context and particular tasks, can serve as a valuable resource throughout the various stages of software development. Effectively leveraging artificial intelligence facilitates the achievement of robust results in a rewarding way.
+Personally, I would like to thank Ismael for supporting us throughout the development of the project and for teaching us that the problem does not lie in making mistakes or failing, but rather in getting stuck and failing to leverage those experiences as learning opportunities that drive us to improve.
 
 ### Victoria Rodríguez Álamo
 - **Proposed Individual Grade:** `[8,5 / 10]`
