@@ -583,12 +583,12 @@ Evaluated against the **ISO/IEC 25010:2023** quality model and thresholds define
   - Module tagging ownership (coordinator vs. module owners, Audit It2 **F8**) raised for team alignment.
   - All PRs reviewed and approved by non-authoring human teammates; no direct commits to `main` or `develop`.
 - **Team Approval:**
-  - [ ] Patricia Camacho Rivallo
-  - [ ] Åsta Emilie Bergum
-  - [ ] Antonio Natán Fechete Carpea
-  - [ ] Alba De La Mata Domínguez
+  - [x] Patricia Camacho Rivallo
+  - [x] Åsta Emilie Bergum
+  - [x] Antonio Natán Fechete Carpea
+  - [x] Alba De La Mata Domínguez
   - [x] Victoria Rodríguez Álamo
-  - [ ] Rafael Camilo Rubio Quintero
+  - [x] Rafael Camilo Rubio Quintero
 
 ---
 
